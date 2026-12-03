@@ -67,3 +67,117 @@ ${depoimentos.map(card).join('\n')}
   </div>
 </section>`
 }
+
+/* --------------------------------------------------------------------
+   Formatos de contratação. Mostra que a Camila pode ser contratada
+   para uma necessidade pontual ou para a condução completa do imóvel.
+   -------------------------------------------------------------------- */
+export function gradeFormatos (formatos, { olho = 'Formatos', fundo = 'bg-cream' } = {}) {
+  return `
+<section id="formatos" class="py-24 lg:py-32 px-6 lg:px-12 ${fundo}">
+  <div class="max-w-content mx-auto">
+    ${cabecalhoSecao({
+      olho,
+      titulo: 'Como podemos <em class="text-terracotta">trabalhar juntos.</em>',
+      lead: formatos.nota,
+      classe: 'mb-14'
+    })}
+    <div class="casc grid sm:grid-cols-2 xl:grid-cols-4 gap-px bg-sand/50 border border-sand/50">
+      ${formatos.itens.map(f => `
+      <article class="formato bg-cream p-8 lg:p-9 flex flex-col">
+        <p class="font-serif italic text-terracotta text-2xl leading-none mb-6" aria-hidden="true">${f.n}</p>
+        <h3 class="t-h3 font-serif text-darkbrown mb-2">${f.titulo}</h3>
+        <p class="text-[11px] tracking-[.16em] uppercase text-terracotta mb-5">${f.quando}</p>
+        <p class="t-small ink-70 mb-7 flex-1">${f.texto}</p>
+        <ul class="flex flex-wrap gap-2 mb-7">
+          ${f.exemplos.map(e => `<li class="tag-escopo">${e}</li>`).join('\n          ')}
+        </ul>
+        <a href="/contato" class="link-arrow mt-auto">Começar por aqui <span aria-hidden="true">&rarr;</span></a>
+      </article>`).join('')}
+    </div>
+  </div>
+</section>`
+}
+
+/* --------------------------------------------------------------------
+   Diferencial da gestão: os sete controles e o painel ilustrativo.
+   O painel é um modelo — nunca exibe dado real de cliente.
+   -------------------------------------------------------------------- */
+export function blocoGestao (metodo, { painel = true, olho } = {}) {
+  const g = metodo.gestao
+  const pin = {
+    aberta: ['Aberta', 'pin-aberta'],
+    aguardando: ['Aguardando cliente', 'pin-aguardando'],
+    resolvida: ['Resolvida', 'pin-resolvida']
+  }
+  return `
+<section id="gestao" class="py-24 lg:py-32 px-6 lg:px-12 bg-darkbrown text-cream relative overflow-hidden">
+  <img src="/assets/img/marca/monograma-claro-g.webp" alt="" aria-hidden="true" class="marca-dagua -left-28 bottom-0 hidden lg:block">
+  <div class="max-w-content mx-auto relative">
+    <div class="max-w-3xl mb-16 reveal">
+      <p class="eyebrow !text-terracotta mb-4">${olho || g.olho}</p>
+      <span class="rule rule-light mb-8"></span>
+      <h2 class="wipe t-h2 text-cream">${g.titulo}</h2>
+      <p class="t-lead text-cream/75 mt-6">${g.lead}</p>
+    </div>
+    <div class="casc grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-10 lg:gap-x-10">
+      ${g.controles.map(c => `
+      <div class="border-t border-cream/20 pt-5">
+        <p class="font-serif italic text-sand text-lg leading-none mb-3" aria-hidden="true">${c.n}</p>
+        <h3 class="font-serif text-lg lg:text-xl text-cream mb-2 leading-snug">${c.t}</h3>
+        <p class="t-small text-cream/65">${c.d}</p>
+      </div>`).join('')}
+    </div>
+    ${g.evidencias ? `
+    <div class="mt-20 lg:mt-24 grid lg:grid-cols-[minmax(0,320px)_minmax(0,1fr)] gap-10 lg:gap-16 items-center reveal">
+      <figure class="obra media aspect-[4/5]">
+        <img src="${g.evidencias.foto.src}" alt="${g.evidencias.foto.alt}" width="760" height="950" loading="lazy" decoding="async" class="w-full h-full object-cover">
+      </figure>
+      <div>
+        <h3 class="font-serif text-2xl lg:text-3xl text-cream mb-5">${g.evidencias.titulo}</h3>
+        <p class="t-lead text-cream/75 max-w-xl">${g.evidencias.texto}</p>
+        <p class="t-small text-cream/40 italic mt-6">${g.evidencias.legenda}</p>
+      </div>
+    </div>` : ''}
+    ${painel ? `
+    <div class="mt-20 lg:mt-24 reveal">
+      <div class="flex flex-wrap items-baseline justify-between gap-3 mb-6">
+        <h3 class="font-serif text-2xl lg:text-3xl text-cream">${g.painel.titulo}</h3>
+        <p class="t-small text-cream/45 italic max-w-md">${g.painel.aviso}</p>
+      </div>
+      <div class="painel grid lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+        <div class="painel-col">
+          <p class="painel-olho">Evolução das etapas</p>
+          ${g.painel.etapas.map(e => `
+          <div class="painel-etapa">
+            <div class="flex items-baseline justify-between gap-4 mb-2">
+              <p class="t-small text-cream/85">${e.t}</p>
+              <p class="painel-pct">${e.pct}%</p>
+            </div>
+            <div class="painel-trilha"><span class="painel-barra" style="--pct:${e.pct}%"></span></div>
+            <p class="painel-status">${e.s}</p>
+          </div>`).join('')}
+        </div>
+        <div class="painel-col painel-lateral">
+          <p class="painel-olho">Pendências em controle</p>
+          <ul class="mb-10 space-y-4">
+            ${g.painel.pendencias.map(d => `
+            <li class="flex items-start justify-between gap-4">
+              <span class="t-small text-cream/80">${d.t}<br><span class="text-cream/40 text-[11px]">Responsável: ${d.dono}</span></span>
+              <span class="pin ${pin[d.st][1]}">${pin[d.st][0]}</span>
+            </li>`).join('')}
+          </ul>
+          <p class="painel-olho">Decisões aprovadas</p>
+          <ul class="space-y-3">
+            ${g.painel.decisoes.map(d => `
+            <li class="border-l border-terracotta/70 pl-4">
+              <span class="t-small text-cream/80 block">${d.t}</span>
+              <span class="text-cream/45 text-[11px]">${d.efeito}</span>
+            </li>`).join('')}
+          </ul>
+        </div>
+      </div>
+    </div>` : ''}
+  </div>
+</section>`
+}

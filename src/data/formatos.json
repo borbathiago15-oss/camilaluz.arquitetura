@@ -1,0 +1,33 @@
+{
+  "nota": "Você não precisa contratar um projeto completo para contratar a Camila. Escolha o formato que resolve o seu problema agora — e amplie depois, se fizer sentido.",
+  "itens": [
+    {
+      "n": "01",
+      "titulo": "Serviço pontual",
+      "quando": "Você tem uma necessidade específica e delimitada.",
+      "texto": "Uma vistoria de recebimento, uma consultoria técnica, uma regularização ou a ambientação de um ambiente. Escopo fechado, prazo curto, entrega objetiva.",
+      "exemplos": ["Vistoria de recebimento", "Consultoria pontual", "Regularização", "Ambientação"]
+    },
+    {
+      "n": "02",
+      "titulo": "Projeto personalizado",
+      "quando": "Você precisa do projeto antes de executar.",
+      "texto": "Projeto de arquitetura ou de interiores com layout, materiais, iluminação e documentação técnica. Você sai com o desenho do resultado e com o que é preciso para chegar nele.",
+      "exemplos": ["Arquitetura", "Interiores", "Corporativo", "Airbnb"]
+    },
+    {
+      "n": "03",
+      "titulo": "Gestão de implantação",
+      "quando": "O projeto existe, o que falta é alguém conduzindo.",
+      "texto": "Compras, fornecedores, mobiliário, instalações, prazos e conferência final. Você acompanha o andamento em vez de administrar o canteiro.",
+      "exemplos": ["Compras e mobiliário", "Fornecedores", "Montagem", "Prazos"]
+    },
+    {
+      "n": "04",
+      "titulo": "Solução completa",
+      "quando": "Você quer entregar a chave e receber o imóvel pronto.",
+      "texto": "Do diagnóstico inicial à entrega do imóvel pronto para viver ou operar, com um único ponto de contato para projeto, execução, compras e decisão.",
+      "exemplos": ["Diagnóstico", "Projeto", "Execução", "Entrega"]
+    }
+  ]
+}

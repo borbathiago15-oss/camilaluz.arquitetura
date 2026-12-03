@@ -35,10 +35,12 @@ Requer Node 18 ou superior.
 ├── src/
 │   ├── data/              ← CONTEÚDO (é aqui que você edita)
 │   │   ├── site.json          dados da marca, contato, números
-│   │   ├── servicos.json      as 7 soluções
+│   │   ├── servicos.json      as 8 soluções
+│   │   ├── formatos.json      os 4 formatos de contratação
+│   │   ├── formulario.json    as opções do formulário de contato
 │   │   ├── projetos.json      portfólio
 │   │   ├── depoimentos.json   depoimentos de clientes
-│   │   └── metodo.json        etapas do atendimento
+│   │   └── metodo.json        etapas do atendimento e controles de gestão
 │   ├── templates/         ← estrutura das páginas (HTML em JS)
 │   │   ├── layout/base.js     documento, <head>, SEO
 │   │   ├── partials/          cabeçalho, rodapé, blocos reutilizáveis

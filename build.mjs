@@ -17,7 +17,9 @@ const servicos = dados('servicos')
 const projetos = dados('projetos')
 const depoimentos = dados('depoimentos')
 const metodo = dados('metodo')
-const ctx = { site, servicos, projetos, depoimentos, metodo }
+const formatos = dados('formatos')
+const formulario = dados('formulario')
+const ctx = { site, servicos, projetos, depoimentos, metodo, formatos, formulario }
 
 const DIST = join(raiz, 'dist')
 rmSync(DIST, { recursive: true, force: true })

@@ -1,5 +1,47 @@
 [
   {
+    "slug": "arquitetura-e-projetos",
+    "destaque": true,
+    "pagina": true,
+    "nome": "Arquitetura e Projetos",
+    "chamada": "Do primeiro traço ao detalhe final.",
+    "resumo": "Projetos arquitetônicos e de interiores para residências e empresas, com planejamento de layout, materiais, iluminação e documentação técnica.",
+    "entregas": [
+      "Levantamento do imóvel e do seu programa de uso",
+      "Estudo de layout e de circulação dos ambientes",
+      "Projeto de interiores, iluminação e marcenaria",
+      "Especificação de materiais, acabamentos e metragens",
+      "Compatibilização entre orçamento e ambição do projeto",
+      "Documentação técnica para execução e aprovações"
+    ],
+    "imagem": "/assets/img/projetos/residencial-01.webp",
+    "paraQuem": "Para quem vai construir, reformar ou reorganizar um imóvel e quer decidir com projeto na mão, não no improviso da obra.",
+    "resolve": "Troca decisão por impulso por decisão por projeto: você vê o resultado antes de gastar e evita refazer o que já foi pago.",
+    "seoTitle": "Projeto de Arquitetura e Interiores em João Pessoa",
+    "seoDesc": "Projeto de arquitetura e interiores em João Pessoa para residências e empresas: layout, iluminação, marcenaria, materiais e documentação técnica."
+  },
+  {
+    "slug": "ambientacao-e-interiores",
+    "destaque": true,
+    "pagina": true,
+    "nome": "Ambientação de Imóveis",
+    "chamada": "Transformação sem obra, sem quebra-quebra.",
+    "resumo": "Transformação de ambientes com mobiliário, iluminação e composição — inclusive em apartamento alugado, sem intervenção fixa nem reforma.",
+    "entregas": [
+      "Leitura do ambiente e do seu modo de viver",
+      "Composição de layout com o que já existe e o que falta",
+      "Curadoria de mobiliário, têxteis e objetos",
+      "Projeto de iluminação sem intervenção elétrica fixa",
+      "Lista de compras com onde comprar e quanto custa",
+      "Montagem e organização final dos ambientes"
+    ],
+    "imagem": "/assets/img/projetos/residencial-05.webp",
+    "paraQuem": "Para quem mora de aluguel, acabou de se mudar ou herdou um imóvel sem identidade — e não pode (ou não quer) fazer obra.",
+    "resolve": "Entrega ambiente novo sem romper parede e sem perder o investimento quando o contrato de locação terminar.",
+    "seoTitle": "Ambientação de Imóveis sem Obra em João Pessoa",
+    "seoDesc": "Ambientação de apartamentos e casas em João Pessoa sem reforma: mobiliário, iluminação, têxteis e montagem — inclusive em imóvel alugado."
+  },
+  {
     "slug": "gestao-de-implantacao",
     "destaque": true,
     "pagina": true,
@@ -37,7 +79,7 @@
       "Apoio na regularização junto aos órgãos competentes",
       "Acompanhamento até a resolução das pendências"
     ],
-    "seoTitle": "Vistoria de Imóvel e Regularização em João Pessoa",
+    "seoTitle": "Vistoria e Regularização de Imóvel em João Pessoa",
     "seoDesc": "Vistoria de recebimento de imóveis em João Pessoa com relatório técnico de não conformidades e apoio na regularização imobiliária.",
     "imagem": "/assets/img/projetos/residencial-03.webp"
   },
@@ -79,47 +121,17 @@
       "Coordenação da execução e dos fornecedores",
       "Entrega do espaço pronto para operar"
     ],
-    "seoTitle": "Arquitetura Corporativa e Projetos Comerciais em João Pessoa",
+    "seoTitle": "Arquitetura Corporativa em João Pessoa",
     "seoDesc": "Projetos corporativos em João Pessoa para escritórios, clínicas e consultórios: layout, identidade, iluminação e execução acompanhada.",
     "imagem": "/assets/img/projetos/corporativo-03.webp"
-  },
-  {
-    "slug": "arquitetura-e-projetos",
-    "destaque": false,
-    "pagina": false,
-    "nome": "Arquitetura e Projetos",
-    "chamada": "Do primeiro traço ao detalhe final.",
-    "resumo": "Projetos arquitetônicos e de interiores para ambientes residenciais e corporativos, com planejamento e desenvolvimento de soluções sob medida.",
-    "entregas": [
-      "Projeto arquitetônico e de interiores",
-      "Planejamento de layout, materiais e iluminação",
-      "Compatibilização entre orçamento e ambição",
-      "Documentação para aprovação nos órgãos competentes"
-    ],
-    "imagem": "/assets/img/projetos/residencial-01.webp"
-  },
-  {
-    "slug": "ambientacao-e-interiores",
-    "destaque": false,
-    "pagina": false,
-    "nome": "Ambientação e Interiores",
-    "chamada": "Transformação sem obra.",
-    "resumo": "Transformação de ambientes com escolha de mobiliário, decoração e composição de espaços — sem necessidade de intervenção estrutural.",
-    "entregas": [
-      "Curadoria de mobiliário e objetos",
-      "Composição de ambientes e paleta",
-      "Têxteis, iluminação e acessórios",
-      "Montagem e organização final"
-    ],
-    "imagem": "/assets/img/projetos/residencial-05.webp"
   },
   {
     "slug": "gestao-de-compras",
     "destaque": false,
     "pagina": false,
-    "nome": "Gestão de Compras",
+    "nome": "Gestão de Compras e Mobiliário",
     "chamada": "Alguém cuidando de cada item até chegar.",
-    "resumo": "Planejamento, cotação, aquisição e acompanhamento de móveis, equipamentos, materiais e insumos necessários para cada projeto.",
+    "resumo": "Planejamento, cotação, aquisição e acompanhamento de móveis, equipamentos, materiais e itens necessários para estruturar o imóvel.",
     "entregas": [
       "Planejamento do que precisa ser comprado",
       "Cotação e comparação entre fornecedores",
@@ -127,5 +139,20 @@
       "Conferência do que chega no imóvel"
     ],
     "imagem": "/assets/img/projetos/corporativo-05.webp"
+  },
+  {
+    "slug": "consultoria-pontual",
+    "destaque": false,
+    "pagina": false,
+    "nome": "Consultoria e Acompanhamento Pontual",
+    "chamada": "Uma hora de orientação técnica economiza meses de erro.",
+    "resumo": "Atendimento para quem precisa de orientação técnica, avaliação de uma proposta ou acompanhamento de uma etapa específica — sem contratar o projeto inteiro.",
+    "entregas": [
+      "Visita técnica ao imóvel com leitura do que é possível",
+      "Avaliação de projeto, orçamento ou proposta de terceiros",
+      "Orientação sobre materiais, layout e ordem de execução",
+      "Acompanhamento de uma etapa específica da obra"
+    ],
+    "imagem": "/assets/img/projetos/corporativo-02.webp"
   }
 ]

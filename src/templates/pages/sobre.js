@@ -2,7 +2,7 @@ import { ctaFinal, cabecalhoSecao } from '../partials/blocos.js'
 
 export const meta = {
   rota: '/sobre',
-  titulo: 'Sobre a Camila Luz | Arquiteta, Urbanista e Designer de Interiores em João Pessoa',
+  titulo: 'Camila Luz, arquiteta e urbanista em João Pessoa',
   descricao: 'Camila Luz é arquiteta, urbanista e designer de interiores em João Pessoa. Conheça a visão de trabalho e o cuidado em cada etapa, do conceito à entrega.',
   og: '/assets/img/camila-retrato.webp'
 }
@@ -18,8 +18,8 @@ export function render ({ site }) {
         </div>
         <div class="grid grid-cols-2 gap-px bg-sand/60 mt-px">
           <div class="bg-warm px-4 py-4">
-            <p class="font-serif text-lg text-terracotta leading-none">${site.registro}</p>
-            <p class="text-[10px] tracking-[.2em] uppercase ink-60 mt-1.5">Registro profissional</p>
+            <p class="font-serif text-lg text-terracotta leading-none">${site.registro}${site.registroNumero ? ' ' + site.registroNumero : ''}</p>
+            <p class="text-[10px] tracking-[.2em] uppercase ink-60 mt-1.5">Arquiteta e urbanista</p>
           </div>
           <div class="bg-warm px-4 py-4">
             <p class="font-serif text-lg text-terracotta leading-none">Desde ${site.desde}</p>

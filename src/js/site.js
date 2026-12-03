@@ -112,20 +112,32 @@
   }))
 
   /* ---------------- formulário → WhatsApp ---------------- */
+  /* Monta uma mensagem legível e ignora o que ficou em branco.
+     Nada é armazenado: o envio abre direto a conversa no WhatsApp. */
   const form = $('#form')
   if (form) form.addEventListener('submit', e => {
     e.preventDefault()
     const fd = new FormData(form)
-    const linhas = [
-      'Olá Camila, vim pelo site.', '',
-      '*Nome:* ' + fd.get('nome'),
-      '*WhatsApp:* ' + fd.get('whatsapp'),
-      '*E-mail:* ' + fd.get('email'),
-      '*Preciso de:* ' + fd.get('objetivo'),
-      '*Como conheceu:* ' + (fd.get('origem') || 'Não informado'), '',
-      '*Sobre o imóvel:*', fd.get('mensagem')
-    ].join('\n')
-    window.open(`https://wa.me/${form.dataset.wa || '5579998298323'}?text=` + encodeURIComponent(linhas), '_blank', 'noopener')
+    const v = k => (fd.get(k) || '').toString().trim()
+    const linhas = ['Olá Camila, vim pelo site.', '']
+    const campo = (rotulo, valor) => { if (valor) linhas.push('*' + rotulo + ':* ' + valor) }
+
+    campo('Nome', v('nome'))
+    campo('WhatsApp', v('whatsapp'))
+    campo('E-mail', v('email'))
+    linhas.push('')
+    campo('Como posso ajudar', v('formato'))
+    campo('Preciso de', v('objetivo'))
+    linhas.push('')
+    campo('Tipo de imóvel', v('imovel'))
+    campo('Situação do imóvel', v('situacao'))
+    campo('Cidade e bairro', v('local'))
+    campo('Como conheci o escritório', v('origem'))
+    if (v('mensagem')) linhas.push('', '*Sobre a necessidade:*', v('mensagem'))
+
+    const numero = form.dataset.wa
+    if (!numero) return
+    window.open('https://wa.me/' + numero + '?text=' + encodeURIComponent(linhas.join('\n')), '_blank', 'noopener')
   })
 
   /* ---------------- títulos palavra a palavra ---------------- */
@@ -182,6 +194,20 @@
     })
   }, { threshold: 0.14, rootMargin: '0px 0px -4% 0px' })
   $$('.media').forEach(el => ioImg.observe(el))
+
+  /* ---------------- barras do painel ilustrativo ---------------- */
+  const paineis = $$('.painel')
+  if (paineis.length) {
+    const encher = raiz => $$('.painel-barra', raiz).forEach((b, n) =>
+      setTimeout(() => b.classList.add('cheia'), REDUZIR ? 0 : 120 + n * 140))
+    if (REDUZIR) paineis.forEach(encher)
+    else {
+      const ioBar = new IntersectionObserver((es, obs) => {
+        es.forEach(e => { if (!e.isIntersecting) return; encher(e.target); obs.unobserve(e.target) })
+      }, { threshold: 0.2 })
+      paineis.forEach(el => ioBar.observe(el))
+    }
+  }
 
   /* ---------------- antes / depois ---------------- */
   const ba = $('#ba1')

@@ -2,7 +2,7 @@ import { heroInterno, ctaFinal, cabecalhoSecao, gradeDepoimentos } from '../part
 
 export const meta = {
   rota: '/projetos',
-  titulo: 'Projetos | Portfólio de Arquitetura e Interiores em João Pessoa — Camila Luz',
+  titulo: 'Portfólio de Arquitetura e Interiores | Camila Luz',
   descricao: 'Portfólio de projetos residenciais, corporativos e de investimento entregues em João Pessoa pela arquiteta Camila Luz.',
   og: '/assets/img/projetos/corporativo-03.webp'
 }

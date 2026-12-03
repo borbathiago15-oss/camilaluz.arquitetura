@@ -1,30 +1,166 @@
 {
   "nota": "Nem todo serviço passa por todas as etapas. O atendimento é adaptado à necessidade de cada cliente.",
   "etapas": [
-    { "n": 1, "titulo": "Entendimento da necessidade",
+    {
+      "n": 1,
+      "titulo": "Entendimento da necessidade",
       "o_que": "Conhecer o imóvel, o objetivo e o que você espera do resultado.",
-      "voce_ganha": "Uma conversa que começa pelo seu problema, não por um catálogo de serviços." },
-    { "n": 2, "titulo": "Diagnóstico e planejamento",
+      "voce_ganha": "Uma conversa que começa pelo seu problema, não por um catálogo de serviços."
+    },
+    {
+      "n": 2,
+      "titulo": "Diagnóstico e planejamento",
       "o_que": "Avaliar a situação real do imóvel e definir qual solução faz sentido.",
-      "voce_ganha": "Clareza do potencial e do caminho antes de assumir qualquer compromisso." },
-    { "n": 3, "titulo": "Proposta personalizada",
+      "voce_ganha": "Clareza do potencial e do caminho antes de assumir qualquer compromisso."
+    },
+    {
+      "n": 3,
+      "titulo": "Proposta personalizada",
       "o_que": "Apresentar escopo, etapas, investimento e o que será entregue.",
-      "voce_ganha": "Você aprova o que está contratando — sem escopo aberto e sem surpresa." },
-    { "n": 4, "titulo": "Execução e acompanhamento",
+      "voce_ganha": "Você aprova o que está contratando — sem escopo aberto e sem surpresa."
+    },
+    {
+      "n": 4,
+      "titulo": "Execução e acompanhamento",
       "o_que": "Conduzir atividades, compras, fornecedores e aprovações conforme o contratado.",
-      "voce_ganha": "Um único responsável por prazo, qualidade e decisão durante todo o processo." },
-    { "n": 5, "titulo": "Entrega",
+      "voce_ganha": "Um único ponto de contato conduzindo prazo, qualidade e decisão dentro do escopo contratado."
+    },
+    {
+      "n": 5,
+      "titulo": "Entrega",
       "o_que": "Apresentar o resultado e concluir as etapas previstas.",
-      "voce_ganha": "O imóvel pronto para viver ou operar, com as pendências encerradas." }
+      "voce_ganha": "O imóvel pronto para viver ou operar, com as pendências encerradas."
+    }
   ],
   "acompanhamento": {
     "titulo": "Você acompanha sem precisar cobrar",
     "texto": "Cada projeto é conduzido com ferramentas digitais de acompanhamento: atividades, compras, fornecedores e aprovações ficam registrados e organizados ao longo do trabalho. Na prática, você sabe em que etapa está, o que já foi decidido e o que vem a seguir — sem precisar perguntar.",
     "itens": [
-      { "t": "Atividades e etapas", "d": "O que está em andamento e o que já foi concluído." },
-      { "t": "Compras e fornecedores", "d": "O que foi cotado, aprovado e o que está a caminho." },
-      { "t": "Aprovações registradas", "d": "Cada decisão fica documentada, com data e contexto." },
-      { "t": "Evolução do serviço", "d": "O andamento real, sem depender de memória ou de conversa solta." }
+      {
+        "t": "Atividades e etapas",
+        "d": "O que está em andamento e o que já foi concluído."
+      },
+      {
+        "t": "Compras e fornecedores",
+        "d": "O que foi cotado, aprovado e o que está a caminho."
+      },
+      {
+        "t": "Aprovações registradas",
+        "d": "Cada decisão fica documentada, com data e contexto."
+      },
+      {
+        "t": "Evolução do serviço",
+        "d": "O andamento real, sem depender de memória ou de conversa solta."
+      }
     ]
+  },
+  "gestao": {
+    "olho": "O diferencial",
+    "titulo": "Projeto não se acompanha por memória.",
+    "lead": "A diferença entre uma obra que atrasa e uma obra que entrega raramente está no desenho. Está em quem controla atividade, compra, fornecedor, pendência e decisão — e deixa tudo registrado.",
+    "controles": [
+      {
+        "n": "01",
+        "t": "Planejamento das atividades",
+        "d": "Cada etapa com responsável, ordem de execução e prazo definido antes de começar."
+      },
+      {
+        "n": "02",
+        "t": "Organização de compras e fornecedores",
+        "d": "O que cotar, com quem, por quanto e quando precisa estar no imóvel."
+      },
+      {
+        "n": "03",
+        "t": "Acompanhamento de execução",
+        "d": "Visita, conferência do que foi feito e correção antes de a etapa seguinte começar."
+      },
+      {
+        "n": "04",
+        "t": "Registro de evolução",
+        "d": "O andamento documentado com data e evidência — não com 'está quase pronto'."
+      },
+      {
+        "n": "05",
+        "t": "Controle de pendências",
+        "d": "Toda pendência tem dono e prazo. Nada se resolve por insistência de última hora."
+      },
+      {
+        "n": "06",
+        "t": "Aprovação de decisões com o cliente",
+        "d": "Você decide o que muda, sabendo o impacto em prazo e em custo antes de aprovar."
+      },
+      {
+        "n": "07",
+        "t": "Conferência e entrega",
+        "d": "Checagem final item por item, com as pendências encerradas antes da entrega."
+      }
+    ],
+    "painel": {
+      "titulo": "Como isso aparece na prática",
+      "aviso": "Modelo ilustrativo do formato de acompanhamento. Nenhum dado real de cliente é exibido.",
+      "etapas": [
+        {
+          "t": "Planejamento e cronograma",
+          "pct": 100,
+          "s": "Concluído"
+        },
+        {
+          "t": "Compras e fornecedores",
+          "pct": 100,
+          "s": "Concluído"
+        },
+        {
+          "t": "Execução e instalações",
+          "pct": 65,
+          "s": "Em andamento"
+        },
+        {
+          "t": "Montagem e ambientação",
+          "pct": 20,
+          "s": "Em andamento"
+        },
+        {
+          "t": "Conferência e entrega",
+          "pct": 0,
+          "s": "Previsto"
+        }
+      ],
+      "pendencias": [
+        {
+          "t": "Ajuste de acabamento — ambiente 02",
+          "dono": "Fornecedor",
+          "st": "aberta"
+        },
+        {
+          "t": "Definição de tecido do estofado",
+          "dono": "Cliente",
+          "st": "aguardando"
+        },
+        {
+          "t": "Conferência de iluminação técnica",
+          "dono": "Camila",
+          "st": "resolvida"
+        }
+      ],
+      "decisoes": [
+        {
+          "t": "Troca de porcelanato do piso social",
+          "efeito": "Sem impacto no prazo"
+        },
+        {
+          "t": "Antecipação da marcenaria",
+          "efeito": "Reduz 1 semana"
+        }
+      ]
+    },
+    "evidencias": {
+      "titulo": "Isso acontece no canteiro, não no papel",
+      "texto": "Visita, conferência e registro em obra. O acompanhamento não é um relatório montado no escritório — é presença, anotação e correção antes de a etapa seguinte começar.",
+      "legenda": "Acompanhamento de execução em obra, em João Pessoa.",
+      "foto": {
+        "src": "/assets/img/obra/obra-01-acompanhamento.webp",
+        "alt": "Camila Luz com capacete, registrando o andamento durante visita técnica à obra em João Pessoa"
+      }
+    }
   }
 }

@@ -1,13 +1,13 @@
-import { heroInterno, ctaFinal, cabecalhoSecao } from '../partials/blocos.js'
+import { heroInterno, ctaFinal, cabecalhoSecao, gradeFormatos, blocoGestao } from '../partials/blocos.js'
 
 export const meta = {
   rota: '/como-trabalhamos',
-  titulo: 'Como Trabalhamos | Método e Acompanhamento — Camila Luz Arquitetura',
-  descricao: 'As cinco etapas do atendimento: entendimento, diagnóstico, proposta, execução e entrega — adaptadas ao que cada imóvel precisa.',
+  titulo: 'Como trabalhamos: formatos e método | Camila Luz',
+  descricao: 'Os formatos de contratação, as cinco etapas do atendimento e os sete controles de gestão que mantêm cada projeto no prazo — em João Pessoa.',
   og: '/assets/img/projetos/residencial-01.webp'
 }
 
-export function render ({ site, metodo }) {
+export function render ({ site, metodo, formatos }) {
   return `
 ${heroInterno({
   olho: 'Como trabalhamos',
@@ -15,6 +15,8 @@ ${heroInterno({
   lead: metodo.nota,
   imagem: '/assets/img/projetos/residencial-01.webp'
 })}
+
+${gradeFormatos(formatos, { olho: 'Formatos de contratação', fundo: 'bg-cream' })}
 
 <section class="py-24 lg:py-32 px-6 lg:px-12">
   <div class="max-w-content mx-auto">
@@ -37,25 +39,7 @@ ${heroInterno({
   </div>
 </section>
 
-<section class="py-24 lg:py-32 px-6 lg:px-12 bg-darkbrown text-cream">
-  <div class="max-w-content mx-auto">
-    <div class="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] gap-14 lg:gap-20 items-start">
-      <div class="reveal">
-        <p class="eyebrow !text-terracotta mb-4">Transparência</p>
-        <span class="rule rule-light mb-8"></span>
-        <h2 class="wipe t-h2 text-cream">${metodo.acompanhamento.titulo}</h2>
-        <p class="t-lead text-cream/75 mt-6">${metodo.acompanhamento.texto}</p>
-      </div>
-      <div class="casc grid sm:grid-cols-2 gap-8 lg:gap-10">
-        ${metodo.acompanhamento.itens.map(i => `
-        <div class="border-t border-cream/20 pt-6">
-          <h3 class="t-h3 font-serif text-cream mb-2">${i.t}</h3>
-          <p class="t-small text-cream/70">${i.d}</p>
-        </div>`).join('')}
-      </div>
-    </div>
-  </div>
-</section>
+${blocoGestao(metodo)}
 
 <section class="py-24 lg:py-32 px-6 lg:px-12 bg-warm">
   <div class="max-w-content mx-auto">

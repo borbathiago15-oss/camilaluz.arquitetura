@@ -1,0 +1,25 @@
+{
+  "formatos": [
+    "Preciso de um serviço específico",
+    "Preciso de um projeto",
+    "Preciso de acompanhamento e gestão",
+    "Quero uma solução completa",
+    "Ainda não sei exatamente o que preciso"
+  ],
+  "necessidades": [
+    "Projeto arquitetônico",
+    "Projeto de interiores",
+    "Vistoria de recebimento de imóvel",
+    "Regularização imobiliária",
+    "Gestão de compras e mobiliário",
+    "Ambientação de ambientes",
+    "Montagem e implantação de imóvel",
+    "Preparação de imóvel para Airbnb ou locação",
+    "Projeto corporativo",
+    "Consultoria ou acompanhamento pontual",
+    "Outro serviço"
+  ],
+  "tiposImovel": ["Apartamento", "Casa", "Imóvel comercial", "Escritório", "Outro"],
+  "situacoes": ["Novo (ainda não recebido)", "Novo (recebido)", "Usado", "Em construção", "Em reforma"],
+  "origens": ["Instagram", "Indicação", "Google", "Cartão / QR Code", "Outro"]
+}
