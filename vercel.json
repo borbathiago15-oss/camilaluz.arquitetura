@@ -1,0 +1,32 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/wpp",
+      "destination": "https://wa.me/5579998298323?text=Ol%C3%A1%20Camila%2C%20vim%20pelo%20cart%C3%A3o%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto.",
+      "permanent": false
+    },
+    { "source": "/whatsapp", "destination": "/wpp", "permanent": false },
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/servicos", "destination": "/solucoes", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+      ]
+    }
+  ]
+}

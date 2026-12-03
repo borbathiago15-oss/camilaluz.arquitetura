@@ -1,0 +1,131 @@
+[
+  {
+    "slug": "gestao-de-implantacao",
+    "destaque": true,
+    "pagina": true,
+    "nome": "Gestão de Implantação",
+    "chamada": "Do planejamento à entrega, com um único responsável.",
+    "resumo": "Acompanhamento do imóvel desde o planejamento até a entrega: organização de fornecedores, compras, serviços e etapas de execução.",
+    "paraQuem": "Para quem tem o imóvel e o objetivo, mas não tem tempo nem estrutura para conduzir fornecedores, prazos e compras.",
+    "resolve": "Elimina o trabalho de orquestrar gente, prazo e material. Você acompanha o andamento em vez de administrar o canteiro.",
+    "entregas": [
+      "Planejamento das etapas e do cronograma",
+      "Seleção e coordenação de fornecedores",
+      "Gestão das compras e dos prazos de entrega",
+      "Acompanhamento da execução e controle de qualidade",
+      "Registro das aprovações e das decisões tomadas",
+      "Entrega do imóvel pronto para uso ou operação"
+    ],
+    "seoTitle": "Gestão de Implantação de Imóveis em João Pessoa",
+    "seoDesc": "Gestão completa da implantação do seu imóvel em João Pessoa: planejamento, fornecedores, compras, execução e entrega, com acompanhamento próximo.",
+    "imagem": "/assets/img/projetos/corporativo-01.webp"
+  },
+  {
+    "slug": "vistoria-e-regularizacao",
+    "destaque": true,
+    "pagina": true,
+    "nome": "Vistorias e Regularização",
+    "chamada": "Receba seu imóvel sabendo exatamente o que está entregue.",
+    "resumo": "Vistoria de recebimento, identificação de não conformidades, relatório técnico e apoio nos processos de regularização imobiliária.",
+    "paraQuem": "Para quem vai receber um imóvel novo, comprar um usado ou precisa resolver pendências em prefeitura e cartório.",
+    "resolve": "Transforma 'parece que está tudo certo' em um documento técnico que você pode usar para cobrar a construtora ou decidir a compra.",
+    "entregas": [
+      "Vistoria técnica de recebimento",
+      "Identificação e registro de não conformidades",
+      "Relatório técnico com evidências fotográficas",
+      "Orientação sobre o que exigir da construtora",
+      "Apoio na regularização junto aos órgãos competentes",
+      "Acompanhamento até a resolução das pendências"
+    ],
+    "seoTitle": "Vistoria de Imóvel e Regularização em João Pessoa",
+    "seoDesc": "Vistoria de recebimento de imóveis em João Pessoa com relatório técnico de não conformidades e apoio na regularização imobiliária.",
+    "imagem": "/assets/img/projetos/residencial-03.webp"
+  },
+  {
+    "slug": "imoveis-para-locacao-e-airbnb",
+    "destaque": true,
+    "pagina": true,
+    "nome": "Imóveis para Locação e Airbnb",
+    "chamada": "Imóvel que cobra mais é projeto, não sorte.",
+    "resumo": "Preparação, ambientação e estruturação de imóveis para locação de curta e longa temporada, com foco em funcionalidade, atratividade e valorização comercial.",
+    "paraQuem": "Para investidores e gestoras que querem transformar um imóvel parado em um ativo que gera receita.",
+    "resolve": "Ajusta o imóvel para a plataforma e para o hóspede: layout, fotogenia, materiais resistentes ao giro e operação simples de manter.",
+    "entregas": [
+      "Diagnóstico do imóvel e da concorrência na região",
+      "Projeto de ambientação pensado para as plataformas",
+      "Curadoria de mobiliário, enxoval e utensílios",
+      "Materiais escolhidos para alto giro de hóspedes",
+      "Montagem e organização final dos ambientes",
+      "Imóvel pronto para a primeira reserva"
+    ],
+    "seoTitle": "Preparação de Imóveis para Airbnb em João Pessoa",
+    "seoDesc": "Projeto e ambientação de imóveis para Airbnb e locação em João Pessoa: layout, mobiliário, enxoval e entrega pronto para operar.",
+    "imagem": "/assets/img/projetos/airbnb-01.webp"
+  },
+  {
+    "slug": "solucoes-corporativas",
+    "destaque": true,
+    "pagina": true,
+    "nome": "Soluções Corporativas",
+    "chamada": "O espaço comunica a empresa antes da primeira palavra.",
+    "resumo": "Projetos e soluções para empresas, escritórios, clínicas, consultórios e ambientes comerciais.",
+    "paraQuem": "Para empresas que recebem clientes, equipes que passam o dia no espaço e marcas que precisam ser reconhecidas no ambiente físico.",
+    "resolve": "Traduz a identidade da empresa em ambiente e organiza o fluxo de trabalho: atendimento, reunião, operação e descanso.",
+    "entregas": [
+      "Leitura da operação e da identidade da marca",
+      "Layout pensado para o fluxo real de trabalho",
+      "Projeto de interiores, iluminação e mobiliário",
+      "Comunicação visual integrada ao ambiente",
+      "Coordenação da execução e dos fornecedores",
+      "Entrega do espaço pronto para operar"
+    ],
+    "seoTitle": "Arquitetura Corporativa e Projetos Comerciais em João Pessoa",
+    "seoDesc": "Projetos corporativos em João Pessoa para escritórios, clínicas e consultórios: layout, identidade, iluminação e execução acompanhada.",
+    "imagem": "/assets/img/projetos/corporativo-03.webp"
+  },
+  {
+    "slug": "arquitetura-e-projetos",
+    "destaque": false,
+    "pagina": false,
+    "nome": "Arquitetura e Projetos",
+    "chamada": "Do primeiro traço ao detalhe final.",
+    "resumo": "Projetos arquitetônicos e de interiores para ambientes residenciais e corporativos, com planejamento e desenvolvimento de soluções sob medida.",
+    "entregas": [
+      "Projeto arquitetônico e de interiores",
+      "Planejamento de layout, materiais e iluminação",
+      "Compatibilização entre orçamento e ambição",
+      "Documentação para aprovação nos órgãos competentes"
+    ],
+    "imagem": "/assets/img/projetos/residencial-01.webp"
+  },
+  {
+    "slug": "ambientacao-e-interiores",
+    "destaque": false,
+    "pagina": false,
+    "nome": "Ambientação e Interiores",
+    "chamada": "Transformação sem obra.",
+    "resumo": "Transformação de ambientes com escolha de mobiliário, decoração e composição de espaços — sem necessidade de intervenção estrutural.",
+    "entregas": [
+      "Curadoria de mobiliário e objetos",
+      "Composição de ambientes e paleta",
+      "Têxteis, iluminação e acessórios",
+      "Montagem e organização final"
+    ],
+    "imagem": "/assets/img/projetos/residencial-05.webp"
+  },
+  {
+    "slug": "gestao-de-compras",
+    "destaque": false,
+    "pagina": false,
+    "nome": "Gestão de Compras",
+    "chamada": "Alguém cuidando de cada item até chegar.",
+    "resumo": "Planejamento, cotação, aquisição e acompanhamento de móveis, equipamentos, materiais e insumos necessários para cada projeto.",
+    "entregas": [
+      "Planejamento do que precisa ser comprado",
+      "Cotação e comparação entre fornecedores",
+      "Acompanhamento de prazos e entregas",
+      "Conferência do que chega no imóvel"
+    ],
+    "imagem": "/assets/img/projetos/corporativo-05.webp"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "marca": "Camila Luz Arquitetura & Interiores",
+  "marcaCurta": "Camila Luz",
+  "assinatura": "Arquitetura & Interiores",
+  "posicionamento": "Arquitetura, interiores e soluções imobiliárias",
+  "dominio": "https://www.camilaluzarquitetura.com.br",
+  "cidade": "João Pessoa",
+  "estado": "PB",
+  "regiao": "João Pessoa e região",
+  "registro": "CAU · CREA-PB",
+  "desde": 2016,
+  "contato": {
+    "whatsapp": "5579998298323",
+    "whatsappExibicao": "(79) 99829-8323",
+    "instagram": "camilaluzarquitetura",
+    "instagramUrl": "https://www.instagram.com/camilaluzarquitetura"
+  },
+  "numeros": [
+    { "valor": 200, "prefixo": "+", "sufixo": "", "rotulo": "Projetos entregues" },
+    { "valor": 10, "prefixo": "", "sufixo": "", "rotulo": "Anos de atuação" },
+    { "valor": 10, "prefixo": "+", "sufixo": " mil", "rotulo": "m² projetados" }
+  ],
+  "verificacaoGoogle": "googlec49bafaf986f798b.html"
+}

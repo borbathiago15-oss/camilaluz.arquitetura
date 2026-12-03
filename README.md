@@ -1,0 +1,106 @@
+# Camila Luz Arquitetura & Interiores — site
+
+Site institucional de **Camila Luz Arquitetura & Interiores**, João Pessoa / PB.
+
+🌐 **Produção:** https://www.camilaluzarquitetura.com.br
+
+---
+
+## O que é este repositório
+
+Um site estático gerado a partir de arquivos de dados. Todo o **conteúdo** vive em
+`src/data/*.json` — projetos, serviços, depoimentos e textos do método.
+Quem for publicar um projeto novo mexe **só em JSON**, não em HTML.
+
+A cada `git push` na branch `main`, a Vercel faz o build e publica sozinha.
+Não existe "subir arquivo por FTP" nem editar HTML no servidor.
+
+---
+
+## Começando
+
+```bash
+npm install      # uma vez
+npm run build    # gera o site em dist/
+npm run serve    # gera e abre em http://localhost:4000
+```
+
+Requer Node 18 ou superior.
+
+---
+
+## Estrutura
+
+```
+├── src/
+│   ├── data/              ← CONTEÚDO (é aqui que você edita)
+│   │   ├── site.json          dados da marca, contato, números
+│   │   ├── servicos.json      as 7 soluções
+│   │   ├── projetos.json      portfólio
+│   │   ├── depoimentos.json   depoimentos de clientes
+│   │   └── metodo.json        etapas do atendimento
+│   ├── templates/         ← estrutura das páginas (HTML em JS)
+│   │   ├── layout/base.js     documento, <head>, SEO
+│   │   ├── partials/          cabeçalho, rodapé, blocos reutilizáveis
+│   │   └── pages/             uma página por arquivo
+│   ├── css/input.css      ← sistema visual (Tailwind)
+│   └── js/site.js         ← comportamento e animações
+├── public/                ← arquivos copiados direto para o site
+│   └── assets/
+│       ├── img/               imagens (marca, projetos)
+│       └── qr/                QR Code do cartão
+├── build.mjs              ← o gerador
+├── vercel.json            ← redirecionamentos, cache e cabeçalhos
+└── dist/                  ← saída do build (não versionado)
+```
+
+---
+
+## Páginas geradas
+
+| Rota | Página |
+|---|---|
+| `/` | Início |
+| `/solucoes` | Todas as soluções |
+| `/solucoes/gestao-de-implantacao` | Gestão de Implantação |
+| `/solucoes/vistoria-e-regularizacao` | Vistorias e Regularização |
+| `/solucoes/imoveis-para-locacao-e-airbnb` | Locação e Airbnb |
+| `/solucoes/solucoes-corporativas` | Soluções Corporativas |
+| `/como-trabalhamos` | Método e acompanhamento |
+| `/projetos` | Portfólio |
+| `/sobre` | Sobre a Camila |
+| `/contato` | Contato |
+
+Serviços com `"pagina": true` em `servicos.json` ganham página própria
+automaticamente. Os demais aparecem na home e em `/solucoes`.
+
+---
+
+## Rota especial: `/wpp`
+
+`https://camilaluzarquitetura.com.br/wpp` redireciona para o WhatsApp com
+mensagem pronta. É o destino do **QR Code do cartão impresso**.
+
+Por que não apontar o QR direto para o `wa.me`: se o número mudar, basta
+editar o destino em `vercel.json` — o cartão já impresso continua funcionando.
+O QR anterior usava um encurtador de terceiros (`getqr.com`) que foi
+desativado e levou o cartão a uma página de erro. Esse risco não se repete
+porque o redirecionamento agora é do próprio domínio.
+
+---
+
+## Documentação
+
+- [Como adicionar um projeto ao portfólio](docs/COMO-ADICIONAR-PROJETO.md)
+- [Como editar conteúdo (serviços, depoimentos, textos)](docs/CONTEUDO.md)
+- [Marca: paleta, tipografia e regras de uso](docs/MARCA.md)
+- [Deploy e domínio](docs/DEPLOY.md)
+
+---
+
+## Regras do projeto
+
+1. **Paleta e logotipo não mudam** sem autorização expressa.
+2. Não inventar projetos, clientes, depoimentos, números ou certificações.
+3. Todo texto novo precisa ter função — sem frase de efeito sem objetivo.
+4. Antes de publicar, rodar `npm run build` e conferir em desktop e celular.

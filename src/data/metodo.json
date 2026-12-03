@@ -1,0 +1,30 @@
+{
+  "nota": "Nem todo serviço passa por todas as etapas. O atendimento é adaptado à necessidade de cada cliente.",
+  "etapas": [
+    { "n": 1, "titulo": "Entendimento da necessidade",
+      "o_que": "Conhecer o imóvel, o objetivo e o que você espera do resultado.",
+      "voce_ganha": "Uma conversa que começa pelo seu problema, não por um catálogo de serviços." },
+    { "n": 2, "titulo": "Diagnóstico e planejamento",
+      "o_que": "Avaliar a situação real do imóvel e definir qual solução faz sentido.",
+      "voce_ganha": "Clareza do potencial e do caminho antes de assumir qualquer compromisso." },
+    { "n": 3, "titulo": "Proposta personalizada",
+      "o_que": "Apresentar escopo, etapas, investimento e o que será entregue.",
+      "voce_ganha": "Você aprova o que está contratando — sem escopo aberto e sem surpresa." },
+    { "n": 4, "titulo": "Execução e acompanhamento",
+      "o_que": "Conduzir atividades, compras, fornecedores e aprovações conforme o contratado.",
+      "voce_ganha": "Um único responsável por prazo, qualidade e decisão durante todo o processo." },
+    { "n": 5, "titulo": "Entrega",
+      "o_que": "Apresentar o resultado e concluir as etapas previstas.",
+      "voce_ganha": "O imóvel pronto para viver ou operar, com as pendências encerradas." }
+  ],
+  "acompanhamento": {
+    "titulo": "Você acompanha sem precisar cobrar",
+    "texto": "Cada projeto é conduzido com ferramentas digitais de acompanhamento: atividades, compras, fornecedores e aprovações ficam registrados e organizados ao longo do trabalho. Na prática, você sabe em que etapa está, o que já foi decidido e o que vem a seguir — sem precisar perguntar.",
+    "itens": [
+      { "t": "Atividades e etapas", "d": "O que está em andamento e o que já foi concluído." },
+      { "t": "Compras e fornecedores", "d": "O que foi cotado, aprovado e o que está a caminho." },
+      { "t": "Aprovações registradas", "d": "Cada decisão fica documentada, com data e contexto." },
+      { "t": "Evolução do serviço", "d": "O andamento real, sem depender de memória ou de conversa solta." }
+    ]
+  }
+}

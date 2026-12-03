@@ -1,0 +1,16 @@
+{
+  "name": "camilaluz-arquitetura",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Site institucional da Camila Luz Arquitetura & Interiores — João Pessoa / PB",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs && npm run css",
+    "css": "tailwindcss -i src/css/input.css -o dist/assets/css/site.css --minify",
+    "dev": "node build.mjs && tailwindcss -i src/css/input.css -o dist/assets/css/site.css --watch",
+    "serve": "node --run build && npx serve dist -l 4000"
+  },
+  "devDependencies": {
+    "tailwindcss": "3.4.17"
+  }
+}
