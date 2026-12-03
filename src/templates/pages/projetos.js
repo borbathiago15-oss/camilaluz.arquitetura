@@ -60,7 +60,7 @@ ${heroInterno({
   <button class="lb-close" aria-label="Fechar galeria">×</button>
   <div class="lb-content">
     <p id="lb-title" class="lb-title">Galeria</p>
-    <div class="lb-img-wrap"><img id="lb-img" src="" alt="Foto do projeto"></div>
+    <div class="lb-img-wrap"><img id="lb-img" alt="Foto do projeto"></div>
     <p id="lb-counter" class="lb-counter">1 / 1</p>
     <div id="lb-thumbs" class="lb-thumbs"></div>
     <button class="lb-nav lb-prev" aria-label="Foto anterior">‹</button>
