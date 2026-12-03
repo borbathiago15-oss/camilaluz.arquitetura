@@ -268,6 +268,10 @@
   .pin-aguardando { color: #D8C1AD; }
   .pin-resolvida { color: #9DB08A; }
 
+  /* ---------- QR da página de contato ---------- */
+  .qr-contato { flex-shrink: 0; width: 150px; height: 150px;
+                border: 1px solid rgba(216,193,173,.7); padding: .4rem; background: #FFF3E5; }
+
   /* ---------- registros de obra ---------- */
   .obra { border: 1px solid rgba(255,243,229,.14); }
   .obra img { filter: saturate(.92) contrast(1.03); transition: transform .7s cubic-bezier(.16,.84,.24,1); }

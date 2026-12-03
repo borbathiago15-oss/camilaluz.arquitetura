@@ -64,13 +64,25 @@ ${heroInterno({
           'Atendimento', site.regiao)}
       </div>
 
-      <div class="border border-sand/60 bg-warm p-7">
+      <div class="border border-sand/60 bg-warm p-7 mb-6">
         <p class="eyebrow mb-4 text-[10px]">Prefere ir direto ao ponto?</p>
         <p class="t-small ink-70 mb-6">
           O formulário ao lado organiza as informações para a Camila já chegar na conversa
           entendendo o seu caso. Mas se preferir, chame no WhatsApp e explique com suas palavras.
         </p>
         <a href="${wa}?text=Ol%C3%A1%20Camila%2C%20vim%20pelo%20site%20e%20gostaria%20de%20conversar" target="_blank" rel="noopener" class="btn btn-dark">Abrir conversa no WhatsApp</a>
+      </div>
+
+      <!-- No celular o visitante não escaneia a própria tela: o QR só aparece a partir do desktop. -->
+      <div class="hidden lg:flex items-center gap-6 border border-sand/60 p-6">
+        <img src="/assets/qr/qr-whatsapp-creme.svg" alt="QR Code para abrir a conversa no WhatsApp da Camila Luz" width="150" height="150" loading="lazy" decoding="async" class="qr-contato">
+        <div>
+          <p class="eyebrow mb-3 text-[10px]">Continuar no celular</p>
+          <p class="t-small ink-70">
+            Aponte a câmera do celular e a conversa abre direto no WhatsApp da Camila —
+            sem precisar digitar o número.
+          </p>
+        </div>
       </div>
     </div>
 
