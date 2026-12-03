@@ -18,8 +18,11 @@ export function render ({ site }) {
         </div>
         <div class="grid grid-cols-2 gap-px bg-sand/60 mt-px">
           <div class="bg-warm px-4 py-4">
-            <p class="font-serif text-lg text-terracotta leading-none">${site.registro}${site.registroNumero ? ' ' + site.registroNumero : ''}</p>
-            <p class="text-[10px] tracking-[.2em] uppercase ink-60 mt-1.5">Arquiteta e urbanista</p>
+            ${site.registro
+              ? `<p class="font-serif text-lg text-terracotta leading-none">${site.registro}${site.registroNumero ? ' ' + site.registroNumero : ''}</p>
+            <p class="text-[10px] tracking-[.2em] uppercase ink-60 mt-1.5">Registro profissional</p>`
+              : `<p class="font-serif text-lg text-terracotta leading-none">${site.regiao}</p>
+            <p class="text-[10px] tracking-[.2em] uppercase ink-60 mt-1.5">Atendimento</p>`}
           </div>
           <div class="bg-warm px-4 py-4">
             <p class="font-serif text-lg text-terracotta leading-none">Desde ${site.desde}</p>

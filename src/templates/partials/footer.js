@@ -36,7 +36,7 @@ export function footer (site) {
     </div>
     <div class="pt-7 border-t border-cream/15 flex flex-wrap items-center justify-between gap-3 text-[11px] text-cream/50 tracking-wider pr-0 lg:pr-24">
       <p>© ${ano} ${site.marca} · Todos os direitos reservados.</p>
-      <p>Arquiteta e urbanista · ${site.registro}${site.registroNumero ? ' ' + site.registroNumero : ''} · ${site.cidade}</p>
+      <p>Arquiteta e urbanista${site.registro ? ' · ' + site.registro + (site.registroNumero ? ' ' + site.registroNumero : '') : ''} · ${site.cidade}</p>
     </div>
   </div>
 </footer>`
