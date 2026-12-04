@@ -131,7 +131,7 @@ export function blocoGestao (metodo, { painel = true, olho } = {}) {
     ${g.evidencias ? `
     <div class="mt-20 lg:mt-24 grid lg:grid-cols-[minmax(0,320px)_minmax(0,1fr)] gap-10 lg:gap-16 items-center reveal">
       <figure class="obra media aspect-[4/5]">
-        <img src="${g.evidencias.foto.src}" alt="${g.evidencias.foto.alt}" width="760" height="950" loading="lazy" decoding="async" class="w-full h-full object-cover">
+        <img src="${g.evidencias.foto.src}" alt="${g.evidencias.foto.alt}" width="900" height="1125" loading="lazy" decoding="async" class="w-full h-full object-cover">
       </figure>
       <div>
         <h3 class="font-serif text-2xl lg:text-3xl text-cream mb-5">${g.evidencias.titulo}</h3>
