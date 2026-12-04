@@ -279,34 +279,34 @@
               color: #3C1C05; transition: color .35s, padding-left .45s cubic-bezier(.16,.84,.24,1); }
   .sol-n { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: .95rem;
            color: #D8C1AD; flex-shrink: 0; width: 1.6rem; transition: color .35s; }
-  .sol-nome { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.5rem, 3.1vw, 2.35rem);
+  .sol-nome { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.45rem, 3.1vw, 2.35rem);
               line-height: 1.12; flex: 1; }
   .sol-seta { opacity: 0; transform: translateX(-8px); color: #9E7758;
               transition: opacity .35s, transform .45s cubic-bezier(.16,.84,.24,1); }
   .sol-resumo { display: none; }
 
-  /* o palco só existe onde há cursor */
-  .sol-palco { display: none; position: relative; }
+  .sol-palco { position: relative; aspect-ratio: 3 / 2; }
   .sol-palco img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
                    opacity: 0; transform: scale(1.04);
                    transition: opacity .7s ease, transform 1.2s cubic-bezier(.16,.84,.24,1); }
   .sol-palco img.ativa { opacity: 1; transform: scale(1); }
   .sol-legenda { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
-                 padding: 2.5rem 1.75rem 1.5rem; color: #FFF3E5; font-size: .875rem; line-height: 1.6;
-                 background: linear-gradient(to top, rgba(42,22,6,.82), rgba(42,22,6,0)); }
+                 padding: 2.5rem 1.5rem 1.35rem; color: #FFF3E5; font-size: .85rem; line-height: 1.6;
+                 background: linear-gradient(to top, rgba(42,22,6,.84), rgba(42,22,6,0)); }
 
+  @media (max-width: 1023px) {
+    /* sem cursor não há troca: uma imagem só, antes da lista, e o resumo em texto */
+    .sol-bloco > .sol-palco { order: -1; margin-bottom: 2rem; }
+    .sol-resumo { display: block; font-size: .875rem; line-height: 1.65;
+                  color: rgba(42,22,6,.7); padding-bottom: 1.3rem; margin-top: -.35rem; }
+    .sol-item { padding-bottom: .55rem; }
+    .sol-seta { opacity: 1; transform: none; }
+  }
   @media (min-width: 1024px) {
-    .sol-palco { display: block; }
-    .sol-movel { display: none; }
+    .sol-palco { aspect-ratio: 4 / 5; }
     .sol-item:hover, .sol-item:focus-visible { color: #9E7758; padding-left: .9rem; }
     .sol-item:hover .sol-n, .sol-item:focus-visible .sol-n { color: #9E7758; }
     .sol-item:hover .sol-seta, .sol-item:focus-visible .sol-seta { opacity: 1; transform: translateX(0); }
-  }
-  @media (max-width: 1023px) {
-    .sol-movel { margin: .25rem 0 1rem; }
-    .sol-resumo { display: block; font-size: .875rem; line-height: 1.65;
-                  color: rgba(42,22,6,.7); padding-bottom: 1.4rem; }
-    .sol-seta { opacity: 1; transform: none; }
   }
 
   /* ---------- portfólio editorial ---------- */

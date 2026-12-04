@@ -209,14 +209,11 @@ export function listaSolucoes (servicos, site, { olho = 'Soluções' } = {}) {
             <span class="sol-nome">${s.nome}</span>
             <span class="sol-seta" aria-hidden="true">&rarr;</span>
           </a>
-          <div class="sol-movel media aspect-[4/5]">
-            <img src="${s.imagem}" alt="${s.nome} — ${site.marca}" loading="lazy" decoding="async" class="w-full h-full object-cover">
-          </div>
           <p class="sol-resumo">${s.resumo}</p>
         </li>`).join('')}
       </ol>
 
-      <div class="sol-palco media aspect-[4/5]" aria-hidden="true">
+      <div class="sol-palco media" aria-hidden="true">
         ${servicos.map((s, i) => `
         <img src="${s.imagem}" alt="" loading="lazy" decoding="async" data-palco="${i}" class="${i === 0 ? 'ativa' : ''}">`).join('')}
         <p class="sol-legenda"><span data-legenda>${servicos[0].resumo}</span></p>
