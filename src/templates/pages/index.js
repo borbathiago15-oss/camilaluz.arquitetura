@@ -21,7 +21,7 @@ const PRECISO = [
 export function render ({ site, servicos, projetos, depoimentos, metodo, formatos }) {
   const destaques = servicos.filter(s => s.destaque)
   const demais = servicos.filter(s => !s.destaque)
-  const amostra = ['NB Hotéis', 'Suíte mobiliada', 'Residência 01', 'Áreas comuns']
+  const amostra = ['NB Hotéis', 'Suíte mobiliada', 'Dojo Whirlpool', 'Residência 01']
     .map(n => projetos.find(p => p.titulo === n)).filter(Boolean)
 
   return `

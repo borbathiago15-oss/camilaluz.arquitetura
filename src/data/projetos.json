@@ -2,7 +2,7 @@
   {
     "titulo": "NB Hotéis",
     "categoria": "corporativo",
-    "local": "João Pessoa",
+    "local": "Aracaju",
     "ano": 2025,
     "descricao": "Lobby, recepção e lounge de hotel: pé-direito duplo aproveitado em cheio, estar desenhado para a espera e circulação que organiza a chegada do hóspede.",
     "imagens": [
@@ -19,10 +19,17 @@
     "categoria": "corporativo",
     "local": "João Pessoa",
     "ano": 2025,
-    "descricao": "Sala de treinamentos corporativa com layout flexível, estações temáticas e área de descompressão.",
+    "descricao": "Sala de treinamento de segurança para a Whirlpool, com o Grupo Trino: estações temáticas, War Room para discussão de ideias e área de espera que recebe quem chega para o treinamento.",
     "imagens": [
-      "/assets/img/projetos/corporativo-01.webp",
-      "/assets/img/projetos/corporativo-02.webp"
+      "/assets/img/projetos/dojo-01.webp",
+      "/assets/img/projetos/dojo-02.webp",
+      "/assets/img/projetos/dojo-03.webp",
+      "/assets/img/projetos/dojo-04.webp",
+      "/assets/img/projetos/dojo-05.webp",
+      "/assets/img/projetos/dojo-06.webp",
+      "/assets/img/projetos/dojo-07.webp",
+      "/assets/img/projetos/corporativo-06.webp",
+      "/assets/img/projetos/corporativo-07.webp"
     ]
   },
   {
@@ -37,15 +44,13 @@
     ]
   },
   {
-    "titulo": "Recepção corporativa",
+    "titulo": "Escritório corporativo",
     "categoria": "corporativo",
     "local": "João Pessoa",
     "ano": 2025,
-    "descricao": "Hall de entrada e área de espera pensados para a primeira impressão de quem chega.",
+    "descricao": "Escritório com marcenaria sob medida, iluminação embutida nas prateleiras e estações de trabalho integradas à área de reunião.",
     "imagens": [
-      "/assets/img/projetos/corporativo-05.webp",
-      "/assets/img/projetos/corporativo-06.webp",
-      "/assets/img/projetos/corporativo-07.webp"
+      "/assets/img/projetos/corporativo-05.webp"
     ]
   },
   {
