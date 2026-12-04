@@ -4,7 +4,7 @@ export const meta = {
   rota: '/como-trabalhamos',
   titulo: 'Como trabalhamos: formatos e método | Camila Luz',
   descricao: 'Os formatos de contratação, as cinco etapas do atendimento e os sete controles de gestão que mantêm cada projeto no prazo — em João Pessoa.',
-  og: '/assets/img/projetos/residencial-01.webp'
+  og: '/assets/img/camila-projeto.webp'
 }
 
 export function render ({ site, metodo, formatos }) {
@@ -13,7 +13,7 @@ ${heroInterno({
   olho: 'Como trabalhamos',
   titulo: 'Um processo que se adapta ao seu caso.',
   lead: metodo.nota,
-  imagem: '/assets/img/projetos/residencial-01.webp'
+  imagem: '/assets/img/camila-projeto.webp'
 })}
 
 ${gradeFormatos(formatos, { olho: 'Formatos de contratação', fundo: 'bg-cream' })}

@@ -1,4 +1,4 @@
-import { cabecalhoSecao, ctaFinal, gradeDepoimentos, gradeFormatos, blocoGestao } from '../partials/blocos.js'
+import { cabecalhoSecao, ctaFinal, gradeDepoimentos, gradeFormatos, blocoGestao, listaSolucoes } from '../partials/blocos.js'
 
 export const meta = {
   rota: '/',
@@ -21,7 +21,8 @@ const PRECISO = [
 export function render ({ site, servicos, projetos, depoimentos, metodo, formatos }) {
   const destaques = servicos.filter(s => s.destaque)
   const demais = servicos.filter(s => !s.destaque)
-  const amostra = [projetos[0], projetos[6], projetos[3], projetos[1]].filter(Boolean)
+  const amostra = ['NB Hotéis', 'Suíte mobiliada', 'Residência 01', 'Áreas comuns']
+    .map(n => projetos.find(p => p.titulo === n)).filter(Boolean)
 
   return `
 <section id="home" class="relative min-h-[92svh] flex items-end overflow-hidden" aria-label="Apresentação">
@@ -75,34 +76,11 @@ export function render ({ site, servicos, projetos, depoimentos, metodo, formato
   </div>
 </section>
 
-<section id="solucoes" class="py-24 lg:py-32 px-6 lg:px-12 bg-warm relative overflow-hidden">
-  <img src="/assets/img/marca/monograma-cobre.webp" alt="" aria-hidden="true" class="marca-dagua -right-24 top-10 hidden lg:block">
-  <div class="max-w-content mx-auto">
-    ${cabecalhoSecao({ olho: '02 · Soluções', titulo: 'Muito além do projeto.', lead: 'Oito frentes que cobrem o imóvel do diagnóstico à operação. Uma vistoria isolada vale tanto quanto a condução completa — você contrata o que precisa agora.', classe: 'mb-14' })}
-    <div class="casc grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
-      ${destaques.map(s => `
-      <a href="/solucoes/${s.slug}" class="area-card card group text-left flex flex-col">
-        <div class="media aspect-[16/10] sm:aspect-[4/5]">
-          <img src="${s.imagem}" alt="${s.nome} — ${site.marca}" loading="lazy" decoding="async" class="w-full h-full object-cover">
-        </div>
-        <div class="p-7 flex flex-col flex-1">
-          <h3 class="t-h3 font-serif text-darkbrown mb-3">${s.nome}</h3>
-          <p class="t-small ink-70 mb-6 flex-1">${s.resumo}</p>
-          <span class="link-arrow">Conhecer <span aria-hidden="true">→</span></span>
-        </div>
-      </a>`).join('')}
-    </div>
-    <div class="casc grid sm:grid-cols-2 gap-px bg-sand/50 border border-sand/50">
-      ${demais.map(s => `
-      <div id="${s.slug}" class="bg-warm p-7 lg:p-8 flex flex-col">
-        <h3 class="t-h3 font-serif text-darkbrown mb-3">${s.nome}</h3>
-        <p class="t-small ink-70 mb-6 flex-1">${s.resumo}</p>
-        <a href="/contato" class="link-arrow">Falar sobre este serviço <span aria-hidden="true">&rarr;</span></a>
-      </div>`).join('')}
-    </div>
-    <div class="mt-12 text-center reveal">
-      <a href="/solucoes" class="btn btn-ghost">Ver todas as soluções em detalhe</a>
-    </div>
+${listaSolucoes(servicos, site, { olho: '02 · Soluções' })}
+
+<section class="px-6 lg:px-12 -mt-8 lg:-mt-12">
+  <div class="max-w-content mx-auto text-center reveal">
+    <a href="/solucoes" class="btn btn-ghost">Ver todas as soluções em detalhe</a>
   </div>
 </section>
 
@@ -139,16 +117,16 @@ ${blocoGestao(metodo, { painel: false, olho: '05 · O diferencial' })}
 
 <section class="py-24 lg:py-32 px-6 lg:px-12 bg-warm">
   <div class="max-w-content mx-auto">
-    ${cabecalhoSecao({ olho: '06 · Projetos', titulo: 'Trabalhos entregues.', lead: 'Uma seleção entre residenciais, corporativos e imóveis de investimento.', classe: 'mb-14' })}
-    <div class="casc grid sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
+    ${cabecalhoSecao({ olho: '06 · Projetos', titulo: 'Trabalhos entregues.', lead: 'Hotelaria, corporativo, residencial e imóveis de investimento — uma seleção do que foi entregue.', classe: 'mb-14' })}
+    <div class="pf-edit">
       ${amostra.map(p => `
       <a href="/projetos#${p.categoria}" class="card group block">
         <div class="media aspect-[4/5]">
           <img src="${p.imagens[0]}" alt="${p.titulo} — ${p.categoria} em ${p.local}" loading="lazy" decoding="async" class="w-full h-full object-cover">
         </div>
-        <div class="pt-5">
-          <p class="eyebrow mb-2">${p.categoria}</p>
-          <h3 class="font-serif text-xl text-darkbrown">${p.titulo}</h3>
+        <div class="pf-legenda">
+          <h3 class="pf-titulo">${p.titulo}</h3>
+          <span class="pf-ano">${p.ano}</span>
         </div>
       </a>`).join('')}
     </div>
