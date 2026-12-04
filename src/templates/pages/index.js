@@ -7,17 +7,6 @@ export const meta = {
   og: '/assets/img/hero.webp'
 }
 
-const PRECISO = [
-  { t: 'Vou receber um imóvel novo', d: 'Vistoria de recebimento com relatório técnico das não conformidades.', r: '/solucoes/vistoria-e-regularizacao' },
-  { t: 'Quero transformar meu espaço', d: 'Projeto de arquitetura e interiores, com ou sem obra.', r: '/solucoes/arquitetura-e-projetos' },
-  { t: 'Moro de aluguel e quero mudar', d: 'Ambientação sem intervenção fixa — o investimento sai com você.', r: '/solucoes/ambientacao-e-interiores' },
-  { t: 'Não tenho tempo de tocar a obra', d: 'Gestão da implantação: fornecedores, compras, prazos e execução.', r: '/solucoes/gestao-de-implantacao' },
-  { t: 'Quero rentabilizar um imóvel', d: 'Preparação e ambientação para locação e curta temporada.', r: '/solucoes/imoveis-para-locacao-e-airbnb' },
-  { t: 'Preciso resolver pendências', d: 'Regularização junto à prefeitura e ao cartório.', r: '/solucoes/vistoria-e-regularizacao' },
-  { t: 'Minha empresa precisa de espaço', d: 'Escritórios, clínicas, consultórios e ambientes comerciais.', r: '/solucoes/solucoes-corporativas' },
-  { t: 'Só preciso de uma orientação', d: 'Consultoria técnica ou avaliação de proposta, sem contratar projeto.', r: '/contato' }
-]
-
 export function render ({ site, servicos, projetos, depoimentos, metodo, formatos }) {
   const destaques = servicos.filter(s => s.destaque)
   const demais = servicos.filter(s => !s.destaque)
@@ -62,16 +51,24 @@ export function render ({ site, servicos, projetos, depoimentos, metodo, formato
   </div>
 </section>
 
-<section id="preciso" class="py-24 lg:py-32 px-6 lg:px-12">
+
+<section class="py-24 lg:py-32 px-6 lg:px-12">
   <div class="max-w-content mx-auto">
-    ${cabecalhoSecao({ olho: '01 · Por onde começar', titulo: 'O que você precisa resolver?', lead: 'Cada situação pede um caminho diferente. Comece pelo seu problema — a solução vem depois.', classe: 'mb-14' })}
-    <div class="casc grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-sand/50 border border-sand/50">
-      ${PRECISO.map(p => `
-      <a href="${p.r}" class="precisa bg-cream p-7 lg:p-8 block group">
-        <h3 class="t-h3 font-serif text-darkbrown mb-3">${p.t}</h3>
-        <p class="t-small ink-70 mb-6">${p.d}</p>
-        <span class="link-arrow">Ver solução <span aria-hidden="true">→</span></span>
+    ${cabecalhoSecao({ olho: '01 · Projetos', titulo: 'Trabalhos entregues.', lead: 'Hotelaria, corporativo, residencial e imóveis de investimento — uma seleção do que foi entregue.', classe: 'mb-14' })}
+    <div class="pf-edit">
+      ${amostra.map(p => `
+      <a href="/projetos#${p.categoria}" class="card group block">
+        <div class="media aspect-[4/5]">
+          <img src="${p.imagens[0]}" alt="${p.titulo} — ${p.categoria} em ${p.local}" loading="lazy" decoding="async" class="w-full h-full object-cover">
+        </div>
+        <div class="pf-legenda">
+          <h3 class="pf-titulo">${p.titulo}</h3>
+          <span class="pf-ano">${p.ano}</span>
+        </div>
       </a>`).join('')}
+    </div>
+    <div class="mt-12 text-center reveal">
+      <a href="/projetos" class="btn btn-dark">Ver o portfólio completo</a>
     </div>
   </div>
 </section>
@@ -115,28 +112,8 @@ ${blocoGestao(metodo, { painel: false, olho: '05 · O diferencial' })}
   </div>
 </section>
 
-<section class="py-24 lg:py-32 px-6 lg:px-12 bg-warm">
-  <div class="max-w-content mx-auto">
-    ${cabecalhoSecao({ olho: '06 · Projetos', titulo: 'Trabalhos entregues.', lead: 'Hotelaria, corporativo, residencial e imóveis de investimento — uma seleção do que foi entregue.', classe: 'mb-14' })}
-    <div class="pf-edit">
-      ${amostra.map(p => `
-      <a href="/projetos#${p.categoria}" class="card group block">
-        <div class="media aspect-[4/5]">
-          <img src="${p.imagens[0]}" alt="${p.titulo} — ${p.categoria} em ${p.local}" loading="lazy" decoding="async" class="w-full h-full object-cover">
-        </div>
-        <div class="pf-legenda">
-          <h3 class="pf-titulo">${p.titulo}</h3>
-          <span class="pf-ano">${p.ano}</span>
-        </div>
-      </a>`).join('')}
-    </div>
-    <div class="mt-12 text-center reveal">
-      <a href="/projetos" class="btn btn-dark">Ver o portfólio completo</a>
-    </div>
-  </div>
-</section>
 
-${gradeDepoimentos(depoimentos, { olho: '07 · Depoimentos' })}
+${gradeDepoimentos(depoimentos, { olho: '06 · Depoimentos', limite: 3 })}
 
 ${ctaFinal(site)}`
 }

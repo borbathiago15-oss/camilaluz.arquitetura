@@ -41,7 +41,8 @@ export function ctaFinal (site, { titulo, texto, botao = 'Falar com a Camila' } 
 </section>`
 }
 
-export function gradeDepoimentos (depoimentos, { olho = '09 · Depoimentos', titulo = 'Quem já passou <em class="text-terracotta">por esse processo.</em>' } = {}) {
+export function gradeDepoimentos (depoimentos, { olho = '09 · Depoimentos', titulo = 'Quem já passou <em class="text-terracotta">por esse processo.</em>', limite = 0 } = {}) {
+  if (limite) depoimentos = depoimentos.slice(0, limite)
   const card = d => `
       <blockquote class="dep bg-cream border border-sand/60 p-7 lg:p-8 flex flex-col reveal">
         <p class="font-serif text-5xl text-terracotta leading-[.55] mb-5" aria-hidden="true">&ldquo;</p>
@@ -61,7 +62,7 @@ export function gradeDepoimentos (depoimentos, { olho = '09 · Depoimentos', tit
 <section id="depoimentos" class="py-24 lg:py-32 px-6 lg:px-12 bg-warm">
   <div class="max-w-content mx-auto">
     ${cabecalhoSecao({ olho, titulo, lead: 'Clientes corporativos, residenciais e investidores — nas palavras deles.', classe: 'mb-14' })}
-    <div class="casc grid sm:grid-cols-2 xl:grid-cols-4 gap-5 lg:gap-6 items-stretch">
+    <div class="casc grid sm:grid-cols-2 ${depoimentos.length > 3 ? 'xl:grid-cols-4' : 'lg:grid-cols-3'} gap-5 lg:gap-6 items-stretch">
 ${depoimentos.map(card).join('\n')}
     </div>
   </div>
@@ -196,7 +197,7 @@ export function listaSolucoes (servicos, site, { olho = 'Soluções' } = {}) {
     ${cabecalhoSecao({
       olho,
       titulo: 'Muito além <em class="text-terracotta">do projeto.</em>',
-      lead: 'Oito frentes que cobrem o imóvel do diagnóstico à operação. Uma vistoria isolada vale tanto quanto a condução completa — você contrata o que precisa agora.',
+      lead: 'Comece pelo seu problema — a frente de trabalho vem depois. Uma vistoria isolada vale tanto quanto a condução completa.',
       classe: 'mb-16'
     })}
 
@@ -206,7 +207,10 @@ export function listaSolucoes (servicos, site, { olho = 'Soluções' } = {}) {
         <li>
           <a href="${alvo(s)}" class="sol-item" data-sol="${i}">
             <span class="sol-n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
-            <span class="sol-nome">${s.nome}</span>
+            <span class="sol-texto">
+              <span class="sol-nome">${s.nome}</span>
+              <span class="sol-problema">&ldquo;${s.problema}&rdquo;</span>
+            </span>
             <span class="sol-seta" aria-hidden="true">&rarr;</span>
           </a>
           <p class="sol-resumo">${s.resumo}</p>

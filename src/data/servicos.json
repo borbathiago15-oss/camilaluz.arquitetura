@@ -18,7 +18,8 @@
     "paraQuem": "Para quem vai construir, reformar ou reorganizar um imóvel e quer decidir com projeto na mão, não no improviso da obra.",
     "resolve": "Troca decisão por impulso por decisão por projeto: você vê o resultado antes de gastar e evita refazer o que já foi pago.",
     "seoTitle": "Projeto de Arquitetura e Interiores em João Pessoa",
-    "seoDesc": "Projeto de arquitetura e interiores em João Pessoa para residências e empresas: layout, iluminação, marcenaria, materiais e documentação técnica."
+    "seoDesc": "Projeto de arquitetura e interiores em João Pessoa para residências e empresas: layout, iluminação, marcenaria, materiais e documentação técnica.",
+    "problema": "Quero transformar meu espaço"
   },
   {
     "slug": "ambientacao-e-interiores",
@@ -39,7 +40,8 @@
     "paraQuem": "Para quem mora de aluguel, acabou de se mudar ou herdou um imóvel sem identidade — e não pode (ou não quer) fazer obra.",
     "resolve": "Entrega ambiente novo sem romper parede e sem perder o investimento quando o contrato de locação terminar.",
     "seoTitle": "Ambientação de Imóveis sem Obra em João Pessoa",
-    "seoDesc": "Ambientação de apartamentos e casas em João Pessoa sem reforma: mobiliário, iluminação, têxteis e montagem — inclusive em imóvel alugado."
+    "seoDesc": "Ambientação de apartamentos e casas em João Pessoa sem reforma: mobiliário, iluminação, têxteis e montagem — inclusive em imóvel alugado.",
+    "problema": "Moro de aluguel e quero mudar"
   },
   {
     "slug": "gestao-de-implantacao",
@@ -60,7 +62,8 @@
     ],
     "seoTitle": "Gestão de Implantação de Imóveis em João Pessoa",
     "seoDesc": "Gestão completa da implantação do seu imóvel em João Pessoa: planejamento, fornecedores, compras, execução e entrega, com acompanhamento próximo.",
-    "imagem": "/assets/img/solucoes/gestao-de-implantacao.webp"
+    "imagem": "/assets/img/solucoes/gestao-de-implantacao.webp",
+    "problema": "Não tenho tempo de tocar a obra"
   },
   {
     "slug": "vistoria-e-regularizacao",
@@ -81,7 +84,8 @@
     ],
     "seoTitle": "Vistoria e Regularização de Imóvel em João Pessoa",
     "seoDesc": "Vistoria de recebimento de imóveis em João Pessoa com relatório técnico de não conformidades e apoio na regularização imobiliária.",
-    "imagem": "/assets/img/solucoes/vistoria-e-regularizacao.webp"
+    "imagem": "/assets/img/solucoes/vistoria-e-regularizacao.webp",
+    "problema": "Vou receber um imóvel novo"
   },
   {
     "slug": "imoveis-para-locacao-e-airbnb",
@@ -102,7 +106,8 @@
     ],
     "seoTitle": "Preparação de Imóveis para Airbnb em João Pessoa",
     "seoDesc": "Projeto e ambientação de imóveis para Airbnb e locação em João Pessoa: layout, mobiliário, enxoval e entrega pronto para operar.",
-    "imagem": "/assets/img/solucoes/imoveis-para-locacao-e-airbnb.webp"
+    "imagem": "/assets/img/solucoes/imoveis-para-locacao-e-airbnb.webp",
+    "problema": "Quero rentabilizar um imóvel"
   },
   {
     "slug": "solucoes-corporativas",
@@ -123,7 +128,8 @@
     ],
     "seoTitle": "Arquitetura Corporativa em João Pessoa",
     "seoDesc": "Projetos corporativos em João Pessoa para escritórios, clínicas e consultórios: layout, identidade, iluminação e execução acompanhada.",
-    "imagem": "/assets/img/solucoes/solucoes-corporativas.webp"
+    "imagem": "/assets/img/solucoes/solucoes-corporativas.webp",
+    "problema": "Minha empresa precisa de espaço"
   },
   {
     "slug": "gestao-de-compras",
@@ -138,7 +144,8 @@
       "Acompanhamento de prazos e entregas",
       "Conferência do que chega no imóvel"
     ],
-    "imagem": "/assets/img/solucoes/gestao-de-compras.webp"
+    "imagem": "/assets/img/solucoes/gestao-de-compras.webp",
+    "problema": "Não quero garimpar fornecedor"
   },
   {
     "slug": "consultoria-pontual",
@@ -153,6 +160,7 @@
       "Orientação sobre materiais, layout e ordem de execução",
       "Acompanhamento de uma etapa específica da obra"
     ],
-    "imagem": "/assets/img/solucoes/consultoria-pontual.webp"
+    "imagem": "/assets/img/solucoes/consultoria-pontual.webp",
+    "problema": "Só preciso de uma orientação"
   }
 ]
