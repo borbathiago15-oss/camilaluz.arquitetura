@@ -5,7 +5,7 @@
   "description": "Site institucional da Camila Luz Arquitetura & Interiores — João Pessoa / PB",
   "type": "module",
   "scripts": {
-    "build": "node build.mjs && npm run css",
+    "build": "node build.mjs && npm run css && node hash.mjs",
     "css": "tailwindcss -i src/css/input.css -o dist/assets/css/site.css --minify",
     "dev": "node build.mjs && tailwindcss -i src/css/input.css -o dist/assets/css/site.css --watch",
     "serve": "node --run build && npx serve dist -l 4000"

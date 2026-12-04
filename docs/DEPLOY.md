@@ -52,3 +52,18 @@ refazer o build.
 
 Ao mudar uma imagem, troque o nome do arquivo ou o cache antigo continua
 sendo servido por até um ano.
+
+
+---
+
+## Cache dos arquivos estáticos
+
+`/assets/*` é servido com `max-age=31536000, immutable`. Isso só é seguro
+porque `hash.mjs` coloca o hash do conteúdo no nome do CSS e do JS a cada
+build — `site.de012ab0.css`, por exemplo. Mudou o arquivo, muda o nome,
+e o navegador busca a versão nova.
+
+**Nunca tire o `node hash.mjs` do script de build.** Sem ele, quem já
+visitou o site recebe HTML novo com CSS de até um ano atrás, e o layout
+quebra só para esses visitantes — quem chega pela primeira vez não vê
+problema nenhum, o que torna a falha difícil de perceber.
