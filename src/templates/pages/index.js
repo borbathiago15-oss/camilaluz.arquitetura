@@ -30,14 +30,14 @@ export function render ({ site, servicos, projetos, depoimentos, metodo, formato
     <img id="hero-media" src="/assets/img/hero.webp" alt="Projeto de interiores assinado por ${site.marca} em ${site.cidade}" width="1170" height="837" fetchpriority="high" decoding="async" class="w-full h-full object-cover">
     <div class="absolute inset-0 hero-shade"></div>
   </div>
-  <div id="hero-conteudo" class="relative w-full max-w-content mx-auto px-6 lg:px-12 pt-32 pb-24 lg:pb-14">
+  <div id="hero-conteudo" class="relative w-full max-w-content mx-auto px-6 lg:px-12 pt-28 pb-14 sm:pt-32 sm:pb-24 lg:pb-14">
     <div class="max-w-3xl">
       <span class="trust-badge mb-7 hero-in">${site.cidade} · ${site.estado === 'PB' ? 'Paraíba' : site.estado}</span>
       <h1 class="t-display font-serif text-cream mb-6 hero-in">
         Seu imóvel precisa de uma solução.<br class="hidden sm:block">
         <em class="text-sand">Pontual ou completa.</em>
       </h1>
-      <p class="t-lead text-cream/85 max-w-xl mb-9 hero-in">
+      <p class="t-lead text-cream/85 max-w-xl mb-7 sm:mb-9 hero-in">
         Arquitetura, interiores, vistoria, regularização, ambientação, compras e gestão de
         implantação. Contrate uma frente só — ou a condução do imóvel do diagnóstico à entrega.
       </p>
@@ -47,7 +47,7 @@ export function render ({ site, servicos, projetos, depoimentos, metodo, formato
       </div>
       <p class="text-cream/60 text-xs mt-6 tracking-wide hero-in">Resposta em até 24h · Sem compromisso</p>
     </div>
-    <div class="grid grid-cols-3 gap-3 sm:gap-4 max-w-2xl mt-10 lg:mt-16 pt-7 lg:pt-8 border-t border-cream/15">
+    <div class="grid grid-cols-3 gap-3 sm:gap-4 max-w-2xl mt-6 sm:mt-10 lg:mt-16 pt-5 sm:pt-7 lg:pt-8 border-t border-cream/15">
       ${site.numeros.map((n, i) => `
       <div class="hero-kpi kpi ${i === 0 ? 'pl-0' : 'pl-3 sm:pl-4 lg:pl-7'}">
         <p class="font-serif text-2xl sm:text-3xl lg:text-[2.75rem] text-cream leading-none whitespace-nowrap"><span class="kpi-num" data-count="${n.valor}" data-pre="${n.prefixo}" data-pos="${n.sufixo}">${n.prefixo}${n.valor}${n.sufixo}</span></p>
