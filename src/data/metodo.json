@@ -154,12 +154,12 @@
       ]
     },
     "evidencias": {
-      "titulo": "Isso acontece no canteiro, não no papel",
-      "texto": "Visita, conferência e registro em obra. O acompanhamento não é um relatório montado no escritório — é presença, anotação e correção antes de a etapa seguinte começar.",
-      "legenda": "Acompanhamento de execução em obra, em João Pessoa.",
+      "titulo": "Acompanhar é estar presente",
+      "texto": "Visita, conferência e registro em cada etapa. O acompanhamento não é um relatório montado no escritório — é presença, anotação e correção antes de a etapa seguinte começar.",
+      "legenda": "Camila em projeto entregue, em João Pessoa.",
       "foto": {
-        "src": "/assets/img/obra/obra-01-acompanhamento.webp",
-        "alt": "Camila Luz com capacete, registrando o andamento durante visita técnica à obra em João Pessoa"
+        "src": "/assets/img/camila-acompanhamento.webp",
+        "alt": "Camila Luz percorrendo um projeto entregue em João Pessoa durante a conferência final"
       }
     }
   }

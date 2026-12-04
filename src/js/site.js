@@ -195,6 +195,27 @@
   }, { threshold: 0.14, rootMargin: '0px 0px -4% 0px' })
   $$('.media').forEach(el => ioImg.observe(el))
 
+  /* ---------------- lista de soluções: imagem segue o cursor ---------------- */
+  const palco = $('.sol-palco')
+  if (palco) {
+    const fotos = $$('[data-palco]', palco)
+    const legenda = $('[data-legenda]', palco)
+    const resumos = $$('.sol-resumo').map(e => e.textContent)
+    let atual = 0
+    const mostrar = i => {
+      if (i === atual) return
+      fotos[atual].classList.remove('ativa')
+      fotos[i].classList.add('ativa')
+      if (legenda && resumos[i]) legenda.textContent = resumos[i]
+      atual = i
+    }
+    $$('.sol-item').forEach(a => {
+      const i = +a.dataset.sol
+      a.addEventListener('pointerenter', () => mostrar(i))
+      a.addEventListener('focus', () => mostrar(i))
+    })
+  }
+
   /* ---------------- barras do painel ilustrativo ---------------- */
   const paineis = $$('.painel')
   if (paineis.length) {

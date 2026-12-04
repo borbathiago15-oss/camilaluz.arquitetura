@@ -14,7 +14,7 @@ export function render ({ site }) {
     <div class="grid lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)] gap-12 lg:gap-20 items-start">
       <div class="reveal">
         <div class="media aspect-[4/5] shadow-[0_40px_90px_-40px_rgba(60,28,5,.6)]">
-          <img src="/assets/img/camila-retrato.webp" alt="Camila Luz, arquiteta, urbanista e designer de interiores em ${site.cidade}" width="960" height="1200" loading="eager" decoding="async" class="w-full h-full object-cover object-[50%_18%]">
+          <img src="/assets/img/camila-retrato-2.webp" alt="Camila Luz, arquiteta, urbanista e designer de interiores em ${site.cidade}" width="1126" height="1397" loading="eager" decoding="async" class="w-full h-full object-cover object-[50%_28%]">
         </div>
         <div class="grid grid-cols-2 gap-px bg-sand/60 mt-px">
           <div class="bg-warm px-4 py-4">

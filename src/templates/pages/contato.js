@@ -4,7 +4,7 @@ export const meta = {
   rota: '/contato',
   titulo: 'Fale com a Camila Luz | Arquitetura em João Pessoa',
   descricao: 'Conte o que o seu imóvel precisa em João Pessoa: projeto, vistoria, regularização, ambientação, compras ou implantação. A conversa começa no WhatsApp.',
-  og: '/assets/img/projetos/residencial-02.webp'
+  og: '/assets/img/camila-entrega.webp'
 }
 
 /* Campo de seleção. Obrigatório só quando marcado — formulário curto converte mais. */
@@ -36,7 +36,7 @@ ${heroInterno({
   olho: 'Contato',
   titulo: 'Vamos encontrar a melhor solução para o seu imóvel?',
   lead: 'Conte um pouco sobre o que você precisa. A Camila entende a sua necessidade e indica o melhor caminho — seja um serviço específico ou uma solução completa.',
-  imagem: '/assets/img/projetos/residencial-02.webp'
+  imagem: '/assets/img/camila-entrega.webp'
 })}
 
 <section class="py-24 lg:py-32 px-6 lg:px-12">

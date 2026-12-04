@@ -4,7 +4,7 @@ export const meta = {
   rota: '/projetos',
   titulo: 'Portfólio de Arquitetura e Interiores | Camila Luz',
   descricao: 'Portfólio de projetos residenciais, corporativos e de investimento entregues em João Pessoa pela arquiteta Camila Luz.',
-  og: '/assets/img/projetos/corporativo-03.webp'
+  og: '/assets/img/projetos/nb-03.webp'
 }
 
 const ROTULO = { residencial: 'Residencial', corporativo: 'Corporativo', airbnb: 'Airbnb · Investimento' }
@@ -16,7 +16,7 @@ ${heroInterno({
   olho: 'Projetos',
   titulo: 'Trabalhos entregues em João Pessoa.',
   lead: 'Residenciais, corporativos e imóveis de investimento. Clique em qualquer imagem para ampliar.',
-  imagem: '/assets/img/projetos/corporativo-03.webp'
+  imagem: '/assets/img/projetos/nb-03.webp'
 })}
 
 <section class="py-24 lg:py-32 px-6 lg:px-12">

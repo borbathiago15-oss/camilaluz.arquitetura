@@ -4,7 +4,7 @@ export const meta = {
   rota: '/solucoes',
   titulo: 'Soluções para o seu imóvel em João Pessoa | Camila Luz',
   descricao: 'Sete frentes de trabalho para o seu imóvel em João Pessoa: arquitetura, interiores, vistoria, regularização, gestão de implantação, compras, Airbnb e corporativo.',
-  og: '/assets/img/projetos/corporativo-01.webp'
+  og: '/assets/img/projetos/nb-01.webp'
 }
 
 export function render ({ site, servicos }) {
@@ -31,7 +31,7 @@ ${heroInterno({
   olho: 'Soluções',
   titulo: 'Do diagnóstico à operação do imóvel.',
   lead: 'A Camila não vende apenas projetos. Cada frente abaixo pode ser contratada isolada ou combinada — conforme o que o seu imóvel precisa agora.',
-  imagem: '/assets/img/projetos/corporativo-01.webp'
+  imagem: '/assets/img/projetos/nb-01.webp'
 })}
 
 <section class="py-24 lg:py-32 px-6 lg:px-12">

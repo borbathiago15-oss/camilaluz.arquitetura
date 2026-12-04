@@ -131,7 +131,7 @@ export function blocoGestao (metodo, { painel = true, olho } = {}) {
     ${g.evidencias ? `
     <div class="mt-20 lg:mt-24 grid lg:grid-cols-[minmax(0,320px)_minmax(0,1fr)] gap-10 lg:gap-16 items-center reveal">
       <figure class="obra media aspect-[4/5]">
-        <img src="${g.evidencias.foto.src}" alt="${g.evidencias.foto.alt}" width="760" height="950" loading="lazy" decoding="async" class="w-full h-full object-cover">
+        <img src="${g.evidencias.foto.src}" alt="${g.evidencias.foto.alt}" width="900" height="1125" loading="lazy" decoding="async" class="w-full h-full object-cover">
       </figure>
       <div>
         <h3 class="font-serif text-2xl lg:text-3xl text-cream mb-5">${g.evidencias.titulo}</h3>
@@ -178,6 +178,47 @@ export function blocoGestao (metodo, { painel = true, olho } = {}) {
         </div>
       </div>
     </div>` : ''}
+  </div>
+</section>`
+}
+
+/* --------------------------------------------------------------------
+   Soluções como lista tipográfica. Uma imagem só, grande, que troca
+   conforme o cursor percorre a lista — no lugar de oito cards.
+   No celular não existe hover: vira lista empilhada com a foto de cada
+   frente acima do texto.
+   -------------------------------------------------------------------- */
+export function listaSolucoes (servicos, site, { olho = 'Soluções' } = {}) {
+  const alvo = s => s.pagina ? `/solucoes/${s.slug}` : '/contato'
+  return `
+<section id="solucoes" class="py-24 lg:py-32 px-6 lg:px-12 bg-warm">
+  <div class="max-w-content mx-auto">
+    ${cabecalhoSecao({
+      olho,
+      titulo: 'Muito além <em class="text-terracotta">do projeto.</em>',
+      lead: 'Oito frentes que cobrem o imóvel do diagnóstico à operação. Uma vistoria isolada vale tanto quanto a condução completa — você contrata o que precisa agora.',
+      classe: 'mb-16'
+    })}
+
+    <div class="sol-bloco grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] gap-10 lg:gap-16 items-center">
+      <ol class="sol-lista reveal">
+        ${servicos.map((s, i) => `
+        <li>
+          <a href="${alvo(s)}" class="sol-item" data-sol="${i}">
+            <span class="sol-n" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
+            <span class="sol-nome">${s.nome}</span>
+            <span class="sol-seta" aria-hidden="true">&rarr;</span>
+          </a>
+          <p class="sol-resumo">${s.resumo}</p>
+        </li>`).join('')}
+      </ol>
+
+      <div class="sol-palco media" aria-hidden="true">
+        ${servicos.map((s, i) => `
+        <img src="${s.imagem}" alt="" loading="lazy" decoding="async" data-palco="${i}" class="${i === 0 ? 'ativa' : ''}">`).join('')}
+        <p class="sol-legenda"><span data-legenda>${servicos[0].resumo}</span></p>
+      </div>
+    </div>
   </div>
 </section>`
 }
