@@ -1,4 +1,5 @@
 import { cabecalhoSecao, ctaFinal, gradeDepoimentos, gradeFormatos, blocoGestao, listaSolucoes } from '../partials/blocos.js'
+import { marca } from '../partials/marcas.js'
 
 export const meta = {
   rota: '/',
@@ -8,14 +9,14 @@ export const meta = {
 }
 
 const PRECISO = [
-  { t: 'Vou receber um imóvel novo', d: 'Vistoria de recebimento com relatório técnico das não conformidades.', r: '/solucoes/vistoria-e-regularizacao' },
-  { t: 'Quero transformar meu espaço', d: 'Projeto de arquitetura e interiores, com ou sem obra.', r: '/solucoes/arquitetura-e-projetos' },
-  { t: 'Moro de aluguel e quero mudar', d: 'Ambientação sem intervenção fixa — o investimento sai com você.', r: '/solucoes/ambientacao-e-interiores' },
-  { t: 'Não tenho tempo de tocar a obra', d: 'Gestão da implantação: fornecedores, compras, prazos e execução.', r: '/solucoes/gestao-de-implantacao' },
-  { t: 'Quero rentabilizar um imóvel', d: 'Preparação e ambientação para locação e curta temporada.', r: '/solucoes/imoveis-para-locacao-e-airbnb' },
-  { t: 'Preciso resolver pendências', d: 'Regularização junto à prefeitura e ao cartório.', r: '/solucoes/vistoria-e-regularizacao' },
-  { t: 'Minha empresa precisa de espaço', d: 'Escritórios, clínicas, consultórios e ambientes comerciais.', r: '/solucoes/solucoes-corporativas' },
-  { t: 'Só preciso de uma orientação', d: 'Consultoria técnica ou avaliação de proposta, sem contratar projeto.', r: '/contato' }
+  { i: 'chave', t: 'Vou receber um imóvel novo', d: 'Vistoria de recebimento com relatório técnico das não conformidades.', r: '/solucoes/vistoria-e-regularizacao' },
+  { i: 'planta', t: 'Quero transformar meu espaço', d: 'Projeto de arquitetura e interiores, com ou sem obra.', r: '/solucoes/arquitetura-e-projetos' },
+  { i: 'poltrona', t: 'Moro de aluguel e quero mudar', d: 'Ambientação sem intervenção fixa — o investimento sai com você.', r: '/solucoes/ambientacao-e-interiores' },
+  { i: 'cronograma', t: 'Não tenho tempo de tocar a obra', d: 'Gestão da implantação: fornecedores, compras, prazos e execução.', r: '/solucoes/gestao-de-implantacao' },
+  { i: 'rendimento', t: 'Quero rentabilizar um imóvel', d: 'Preparação e ambientação para locação e curta temporada.', r: '/solucoes/imoveis-para-locacao-e-airbnb' },
+  { i: 'carimbo', t: 'Preciso resolver pendências', d: 'Regularização junto à prefeitura e ao cartório.', r: '/solucoes/vistoria-e-regularizacao' },
+  { i: 'corporativo', t: 'Minha empresa precisa de espaço', d: 'Escritórios, clínicas, consultórios e ambientes comerciais.', r: '/solucoes/solucoes-corporativas' },
+  { i: 'bussola', t: 'Só preciso de uma orientação', d: 'Consultoria técnica ou avaliação de proposta, sem contratar projeto.', r: '/contato' }
 ]
 
 export function render ({ site, servicos, projetos, depoimentos, metodo, formatos }) {
@@ -68,6 +69,7 @@ export function render ({ site, servicos, projetos, depoimentos, metodo, formato
     <div class="casc grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-sand/50 border border-sand/50">
       ${PRECISO.map(p => `
       <a href="${p.r}" class="precisa bg-cream p-7 lg:p-8 block group">
+        <span class="precisa-marca">${marca(p.i)}</span>
         <h3 class="t-h3 font-serif text-darkbrown mb-3">${p.t}</h3>
         <p class="t-small ink-70 mb-6">${p.d}</p>
         <span class="link-arrow">Ver solução <span aria-hidden="true">→</span></span>

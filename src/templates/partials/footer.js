@@ -3,9 +3,9 @@ import { NAV } from './header.js'
 export function footer (site) {
   const ano = new Date().getFullYear()
   return `
-<footer class="bg-darkbrown text-cream pt-20 pb-10 px-6 lg:px-12">
+<footer class="bg-darkbrown text-cream pt-14 lg:pt-16 pb-8 px-6 lg:px-12">
   <div class="max-w-content mx-auto">
-    <div class="grid lg:grid-cols-4 gap-12 lg:gap-10 mb-14">
+    <div class="grid lg:grid-cols-4 gap-12 lg:gap-10 mb-10 lg:mb-11">
       <div>
         <img src="/assets/img/marca/lockup-vertical-claro.webp" alt="${site.marca}" width="400" height="267" loading="lazy" class="w-[220px] h-auto mb-6">
         <p class="t-small text-cream/60 max-w-xs">
@@ -34,7 +34,7 @@ export function footer (site) {
         </p>
       </div>
     </div>
-    <div class="pt-7 border-t border-cream/15 flex flex-wrap items-center justify-between gap-3 text-[11px] text-cream/50 tracking-wider pr-0 lg:pr-24">
+    <div class="pt-6 border-t border-cream/15 flex flex-wrap items-center justify-between gap-3 text-[11px] text-cream/50 tracking-wider pr-0 lg:pr-24">
       <p>© ${ano} ${site.marca} · Todos os direitos reservados.</p>
       <p>Arquiteta e urbanista${site.registro ? ' · ' + site.registro + (site.registroNumero ? ' ' + site.registroNumero : '') : ''} · ${site.cidade}</p>
     </div>

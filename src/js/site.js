@@ -23,11 +23,32 @@
     nav.classList.toggle('over-hero', !passou && !!topoEscuro)
   }
 
+  /* O cabeçalho é fixo: no fim da página ele cobria o título do bloco verde.
+     Na descida ele recolhe; volta ao primeiro gesto de subida ou perto do topo. */
+  let ultimoY = scrollY
+  function recolherNav () {
+    if (!nav) return
+    const y = Math.max(0, scrollY)
+    if (Math.abs(y - ultimoY) < 5) return
+    const descendo = y > ultimoY
+    ultimoY = y
+    if (descendo && y > 420 && !document.body.classList.contains('locked')) nav.classList.add('recolhido')
+    else if (!descendo || y < 160) nav.classList.remove('recolhido')
+  }
+  let navPendente = false
+  addEventListener('scroll', () => {
+    if (navPendente) return
+    navPendente = true
+    requestAnimationFrame(() => { navPendente = false; atualizarNav(); recolherNav() })
+  }, { passive: true })
+  atualizarNav()
+
   /* ---------------- menu lateral ---------------- */
   const drawer = $('#drawer')
   const fundo = $('#drawer-back')
   const btnMenu = $('#menu-btn')
   function abrirMenu () {
+    nav && nav.classList.remove('recolhido')
     drawer.classList.add('open'); drawer.setAttribute('aria-hidden', 'false')
     fundo.classList.add('active'); btnMenu.setAttribute('aria-expanded', 'true')
     document.body.classList.add('locked')
@@ -167,10 +188,16 @@
     if (REDUZIR) return
     const alvo = parseFloat(el.dataset.count)
     const pre = el.dataset.pre || '', pos = el.dataset.pos || ''
-    const t0 = performance.now() + (el.closest('#home') ? 850 : 0)
+    /* No hero o número já está escrito no HTML e tem de continuar legível:
+       a contagem parte de perto do alvo e é curta, nunca de "0". */
+    const noHero = !!el.closest('#home')
+    const base = noHero ? alvo * 0.58 : 0
+    const dur = noHero ? 1100 : 2200
+    const t0 = performance.now()
     const passo = t => {
-      const p = Math.max(0, Math.min(1, (t - t0) / 2200))
-      el.textContent = pre + Math.round(alvo * (1 - Math.pow(1 - p, 4))).toLocaleString('pt-BR') + pos
+      const p = Math.max(0, Math.min(1, (t - t0) / dur))
+      const v = base + (alvo - base) * (1 - Math.pow(1 - p, 4))
+      el.textContent = pre + Math.round(v).toLocaleString('pt-BR') + pos
       if (p < 1) requestAnimationFrame(passo)
     }
     requestAnimationFrame(passo)
@@ -257,7 +284,7 @@
   }
 
   /* ---------------- parallax ---------------- */
-  if (REDUZIR) { document.body.classList.add('lit'); atualizarNav(); return }
+  if (REDUZIR) { atualizarNav(); return }
 
   function envolver (sel) {
     $$(sel).forEach(img => {
@@ -315,11 +342,7 @@
   addEventListener('resize', agendar)
   desenhar()
 
-  /* aba em segundo plano não executa rAF — o hero não pode ficar preso em opacity:0 */
-  const acender = () => document.body.classList.add('lit')
-  requestAnimationFrame(acender)
-  setTimeout(acender, 1400)
-  document.addEventListener('visibilitychange', acender, { once: true })
+  /* o hero não espera mais por este script: a entrada é animação de CSS */
 
   /* inclinação 3D nos cartões */
   if (matchMedia('(hover:hover) and (pointer:fine)').matches) {

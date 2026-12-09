@@ -27,13 +27,13 @@ export function heroInterno ({ olho, titulo, lead, imagem, alt }) {
 
 export function ctaFinal (site, { titulo, texto, botao = 'Falar com a Camila' } = {}) {
   return `
-<section class="px-6 lg:px-12 pb-24 lg:pb-32 pt-4">
+<section class="px-6 lg:px-12 pb-12 lg:pb-14 pt-4">
   <div class="max-w-content mx-auto">
-    <div class="bg-sage text-cream px-8 py-16 lg:px-16 lg:py-24 reveal">
+    <div class="bg-sage text-cream px-8 py-12 lg:px-16 lg:py-16 reveal">
       <div class="max-w-3xl mx-auto text-center flex flex-col items-center">
-        <img src="/assets/img/marca/monograma-claro-g.webp" alt="" aria-hidden="true" width="285" height="200" class="h-16 w-auto mb-8 opacity-95">
-        <h2 class="wipe t-h2 text-cream mb-5">${titulo || 'Conte o que você precisa.<br><em class="text-cream/80">Encontramos a melhor solução para o seu imóvel.</em>'}</h2>
-        <p class="t-lead text-cream/85 max-w-2xl mb-10">${texto || 'A primeira conversa é objetiva, gratuita e sem compromisso. Avaliamos o que faz sentido para o seu caso — e você decide se quer seguir.'}</p>
+        <img src="/assets/img/marca/monograma-claro-g.webp" alt="" aria-hidden="true" width="285" height="200" class="h-11 lg:h-12 w-auto mb-5 opacity-95">
+        <h2 class="wipe t-h2 text-cream mb-4">${titulo || 'Conte o que você precisa.<br><em class="text-cream/80">Encontramos a melhor solução para o seu imóvel.</em>'}</h2>
+        <p class="t-lead text-cream/85 max-w-2xl mb-9">${texto || 'A primeira conversa é objetiva, gratuita e sem compromisso. Avaliamos o que faz sentido para o seu caso — e você decide se quer seguir.'}</p>
         <a href="/contato" class="btn btn-cream">${botao}</a>
       </div>
     </div>
