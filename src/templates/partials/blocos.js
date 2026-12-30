@@ -53,7 +53,7 @@ export function gradeDepoimentos (depoimentos, { olho = '09 · Depoimentos', tit
           </div>
         </details>
         <footer class="mt-auto pt-6 border-t border-sand/70">
-          <p class="font-serif text-lg text-darkbrown leading-tight">${d.nome}</p>
+          <p class="font-serif text-lg text-darkbrown leading-tight">${d.perfil}</p>
           <p class="text-[10px] tracking-[.22em] uppercase text-terracotta mt-2">${d.papel}</p>
         </footer>
       </blockquote>`

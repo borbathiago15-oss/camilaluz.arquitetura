@@ -49,11 +49,6 @@ const negocio = {
   makesOffer: servicos.map(s => ({
     '@type': 'Offer',
     itemOffered: { '@type': 'Service', name: s.nome, description: s.resumo }
-  })),
-  review: depoimentos.map(d => ({
-    '@type': 'Review',
-    author: { '@type': 'Person', name: d.nome },
-    reviewBody: d.trecho
   }))
 }
 

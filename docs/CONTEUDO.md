@@ -51,16 +51,18 @@ e entra no `sitemap.xml` sozinha.
 
 ```json
 {
-  "nome": "Nome do cliente",
-  "papel": "Corporativo · Nome do projeto",
+  "perfil": "Cliente corporativo",
+  "papel": "Escritório",
   "trecho": "O trecho curto que aparece no card.",
   "completo": ["Parágrafo 1.", "Parágrafo 2."]
 }
 ```
 
 `trecho` é o resumo visível; `completo` abre no "Ler completo".
-Os depoimentos também entram no JSON-LD da home, que é o que permite ao
-Google exibir avaliações no resultado de busca.
+**Sem identificação:** não publique nome de cliente nem de empresa, em nenhum
+campo nem dentro do texto. Se o trecho citar um nome, substitua por uma
+indicação entre colchetes, como `[da empresa]`. Os depoimentos não entram nos
+dados estruturados (JSON-LD).
 
 **Nunca escreva um depoimento que o cliente não disse.**
 Use as palavras dele, cortando se precisar — sem reescrever.
