@@ -12,13 +12,12 @@
     "botao": "Vistoriar meu imóvel novo",
     "mensagem": "Olá Camila, recebi as chaves e quero uma vistoria de imóvel novo.",
     "visual": {
-      "tipo": "foto-camila",
-      "arquivo": "/assets/img/vistoria/imovel-novo.webp",
+      "tipo": "foto",
+      "src": "/assets/img/vistoria/imovel-novo.webp",
       "largura": 1000,
       "altura": 1250,
-      "alt": "",
-      "posicao": "50% 50%",
-      "pedido": "Camila conferindo piso, esquadria ou parede em imóvel novo"
+      "alt": "Camila Luz, de costas, conferindo o quadro elétrico em um apartamento novo",
+      "posicao": "50% 15%"
     },
     "paraQuem": [
       "Quem recebeu as chaves de apartamento ou casa nova e ainda não se mudou",
@@ -30,31 +29,39 @@
     "itens": [
       {
         "t": "Pisos e revestimentos",
-        "d": "Peças soltas ou com som oco, desníveis, trincas, lascas e rejunte."
+        "d": "Percussão em piso e parede para achar som cavo, além de trincas, lascas, desníveis e rejunte."
       },
       {
         "t": "Paredes e tetos",
-        "d": "Fissuras, manchas, sinais de umidade, pintura, forro e alinhamento aparente."
+        "d": "Planeza, prumo e nivelamento, fissuras, manchas, sinais de umidade, pintura e forro."
       },
       {
-        "t": "Portas, janelas e vidros",
-        "d": "Abertura, fechamento, vedação, ferragens, riscos e trincas."
+        "t": "Portas, janelas e ferragens",
+        "d": "Abertura, fechamento, vedação, vidros, riscos e trincas."
       },
       {
         "t": "Parte hidráulica",
-        "d": "Torneiras, registros, descargas, ralos, escoamento e vazamentos aparentes."
+        "d": "Vazão, estanqueidade e escoamento de torneiras, registros, descargas e ralos."
       },
       {
         "t": "Parte elétrica",
-        "d": "Funcionamento de tomadas, interruptores e pontos de luz, e identificação do quadro."
+        "d": "Teste de tomadas, interruptores, pontos de iluminação e circuitos do quadro de distribuição."
+      },
+      {
+        "t": "Áreas molhadas e varanda",
+        "d": "Lâmina de água para conferir o caimento e a estanqueidade."
       },
       {
         "t": "Louças, metais e bancadas",
         "d": "Fixação, acabamento e vedação."
       },
       {
-        "t": "Comparação com o que foi vendido",
-        "d": "Planta, memorial descritivo e acabamentos entregues, quando você tiver os documentos."
+        "t": "Memorial descritivo",
+        "d": "Planta e acabamentos entregues comparados com o que foi prometido, quando você tiver os documentos."
+      },
+      {
+        "t": "Referências técnicas",
+        "d": "Apontamentos apoiados em normas ABNT e no memorial do empreendimento."
       }
     ],
     "entregaveis": [
@@ -106,7 +113,7 @@
       }
     ],
     "limites": [
-      "É uma inspeção visual e de funcionamento: não quebra revestimento nem abre parede. Defeito oculto pode não aparecer no dia.",
+      "É inspeção visual com testes que não destroem nada: não quebra revestimento nem abre parede. Defeito oculto pode não aparecer no dia.",
       "Não é laudo estrutural nem projeto de instalações.",
       "Não garante que a construtora aceite ou corrija. O relatório é a sua evidência técnica.",
       "Não é assessoria jurídica: notificação, ação e disputa de contrato não são serviços da Camila.",
@@ -122,8 +129,12 @@
         "r": "Melhor não. Uma intervenção pode afetar a garantia e apagar a evidência do problema. Consulte o manual do proprietário antes de mexer."
       },
       {
+        "p": "Como os testes são feitos?",
+        "r": "Com inspeção visual e testes não destrutivos: percussão em piso e parede, planeza, prumo e nivelamento, lâmina de água nas áreas molhadas e na varanda, elétrica, hidráulica, portas e janelas, com referência em normas ABNT."
+      },
+      {
         "p": "O que preciso separar?",
-        "r": "Planta, memorial descritivo, manual do proprietário e termo de entrega, se você tiver. Sem eles a vistoria acontece, mas a comparação com o que foi vendido fica limitada."
+        "r": "Planta, memorial descritivo, manual do proprietário e termo de entrega, se você tiver. Sem eles a vistoria acontece, mas a comparação com o que foi vendido fica limitada. Para testar elétrica e hidráulica, a unidade precisa estar com água e energia ligadas."
       },
       {
         "p": "Preciso estar presente?",
@@ -142,7 +153,9 @@
       "Recebi as chaves e ainda não entrei",
       "Já estou morando e vi problemas",
       "Vou mobiliar ou reformar"
-    ]
+    ],
+    "og": "/assets/img/hero.webp",
+    "amostra": true
   },
   {
     "slug": "regularizacao-tecnica-imovel-joao-pessoa",
@@ -321,13 +334,12 @@
     "botao": "Vistoria antes de receber",
     "mensagem": "Olá Camila, vou receber um imóvel e quero uma vistoria técnica de entrega.",
     "visual": {
-      "tipo": "foto-camila",
-      "arquivo": "/assets/img/vistoria/entrega.webp",
+      "tipo": "foto",
+      "src": "/assets/img/vistoria/entrega.webp",
       "largura": 1000,
       "altura": 1250,
-      "alt": "",
-      "posicao": "50% 50%",
-      "pedido": "Camila em vistoria de entrega, com o checklist na mão"
+      "alt": "Camila Luz, de costas, conversando com a equipe da construtora durante a vistoria de entrega de um apartamento",
+      "posicao": "50% 6%"
     },
     "paraQuem": [
       "Quem tem a entrega das chaves marcada ou prestes a ser marcada",
@@ -346,20 +358,20 @@
         "d": "Ambientes, tomadas, pontos de água e de luz conforme o projeto entregue a você."
       },
       {
-        "t": "Acabamentos",
-        "d": "Pisos, revestimentos, pintura, rodapés e forro."
+        "t": "Pisos, paredes e tetos",
+        "d": "Percussão para som cavo, planeza, prumo e nivelamento, pintura, rodapés e forro."
       },
       {
-        "t": "Esquadrias",
-        "d": "Portas, janelas, vidros, ferragens e vedação."
+        "t": "Portas, janelas e ferragens",
+        "d": "Operação, vedação, vidros e ferragens."
       },
       {
         "t": "Instalações",
-        "d": "Funcionamento básico da parte hidráulica e elétrica, se água e energia estiverem ligadas."
+        "d": "Tomadas, interruptores, iluminação e quadro; vazão, estanqueidade e escoamento, com água e energia ligadas."
       },
       {
-        "t": "Áreas molhadas",
-        "d": "Caimento, escoamento e vedação em banheiros, cozinha, serviço e varanda."
+        "t": "Áreas molhadas e varanda",
+        "d": "Lâmina de água para caimento e estanqueidade em banheiros, cozinha, serviço e varanda."
       }
     ],
     "entregaveis": [
@@ -411,7 +423,7 @@
       }
     ],
     "limites": [
-      "É uma inspeção visual e de funcionamento, sem quebrar nada. Defeito oculto pode não aparecer no dia.",
+      "É inspeção visual com testes que não destroem nada. Defeito oculto pode não aparecer no dia.",
       "Sem água ou energia ligadas, os testes ficam registrados como pendentes para a revistoria.",
       "Não decide por você se assina ou recusa o termo. O relatório informa; a decisão é sua.",
       "Não é assessoria jurídica: contrato, prazo e indenização não são serviços da Camila.",
@@ -425,6 +437,10 @@
       {
         "p": "A construtora já faz uma vistoria comigo. Preciso de outra?",
         "r": "A da construtora é conduzida por quem está entregando. A vistoria técnica é uma conferência feita para você, com registro próprio."
+      },
+      {
+        "p": "Como os testes são feitos?",
+        "r": "Com inspeção visual e testes não destrutivos: percussão em piso e parede, planeza, prumo e nivelamento, lâmina de água nas áreas molhadas e na varanda, elétrica, hidráulica, portas e janelas, com referência em normas ABNT."
       },
       {
         "p": "Posso levar uma profissional na entrega?",
@@ -452,7 +468,9 @@
       "Aguardando a construtora marcar",
       "Apontei problemas e quero conferir os reparos"
     ],
-    "perguntaData": "Previsão da entrega"
+    "perguntaData": "Previsão da entrega",
+    "og": "/assets/img/hero.webp",
+    "amostra": true
   },
   {
     "slug": "fiscalizacao-obra-reforma-joao-pessoa",

@@ -1,0 +1,34 @@
+{
+  "aviso": "Modelo anonimizado, com ocorrências fictícias para mostrar o formato. Não contém dados de cliente, imóvel ou construtora.",
+  "titulo": "Relatório técnico de vistoria de recebimento de imóvel",
+  "identificacao": [
+    ["Imóvel", "Apartamento (exemplo)"],
+    ["Cliente e endereço", "Omitidos nesta amostra"],
+    ["Responsável pela vistoria", "Camila Luz"],
+    ["Data", "A do dia da vistoria"]
+  ],
+  "objetivo": "Registrar as condições da unidade, apontar não conformidades aparentes e apoiar o pedido de reparo à construtora.",
+  "metodologia": "Inspeção visual e testes não destrutivos, com a unidade desocupada e água e energia ligadas: percussão em piso e parede, planeza, prumo e nivelamento, lâmina de água, tomadas, interruptores, iluminação e quadro, vazão, estanqueidade e escoamento, portas, janelas e ferragens. Conferência com o memorial descritivo e referências ABNT.",
+  "gravidades": [
+    { "nome": "Crítico", "total": 0, "criterio": "Impede o uso ou gera risco: vazamento, falta de energia, infiltração." },
+    { "nome": "Médio", "total": 1, "criterio": "Dano estético relevante ou funcionamento parcial: porta raspando, piso com som cavo." },
+    { "nome": "Leve", "total": 2, "criterio": "Acabamento simples: retoque de pintura, rejunte." }
+  ],
+  "ambientes": [
+    { "nome": "Banheiro", "situacao": "1 médio", "detalhe": "Piso com som cavo. Demais itens conformes." },
+    { "nome": "Cozinha", "situacao": "1 leve", "detalhe": "Rejunte falho na parede. Demais itens conformes." },
+    { "nome": "Quarto", "situacao": "1 leve", "detalhe": "Retoque de pintura. Demais itens conformes." },
+    { "nome": "Varanda", "situacao": "Conforme", "detalhe": "Caimento e escoamento sem apontamento." }
+  ],
+  "fotos": "Cada ambiente recebe fotos numeradas de vista geral, e cada ocorrência, foto de detalhe.",
+  "legendas": ["Foto 1: Banheiro, vista geral", "Foto 2: Banheiro, detalhe da NC-01"],
+  "ocorrencia": [
+    ["Local", "Banheiro, piso junto à porta"],
+    ["Gravidade", "Médio"],
+    ["Descrição técnica", "Peças cerâmicas com som cavo no teste de percussão, indício de falha de aderência."],
+    ["Referência", "ABNT NBR 13753 (revestimento cerâmico de piso) e ABNT NBR 15575 (desempenho)."],
+    ["Ação corretiva", "Remover e reassentar as peças afetadas e refazer o rejunte."]
+  ],
+  "conclusao": "Recebimento com ressalvas. Os reparos vão listados para a construtora e são conferidos em nova vistoria.",
+  "limites": "Registra os vícios aparentes na data da vistoria. Não alcança vícios ocultos, não substitui as garantias legais e contratuais e não é assessoria jurídica."
+}

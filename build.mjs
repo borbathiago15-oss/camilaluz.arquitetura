@@ -88,21 +88,10 @@ for (const s of servicos.filter(x => x.pagina)) {
 const local = await import('./src/templates/pages/local.js')
 for (const p of publicadas) {
   local.validar(p)
-  const v = p.visual
-  if (v.tipo === 'foto-camila') {
-    if (existsSync(join(raiz, 'public', v.arquivo))) {
-      if (!v.alt) throw new Error(`paginas-locais.json: "${p.slug}" já tem a foto ${v.arquivo}, mas falta o "alt" descrevendo a imagem`)
-      v.src = v.arquivo
-    } else if (process.env.VERCEL_ENV === 'production') {
-      throw new Error(`Publicação bloqueada: falta a foto real ${v.arquivo} (página /${p.slug})`)
-    } else {
-      console.warn(`  ! foto pendente: public${v.arquivo}`)
-    }
-  }
   const html = base({
     site,
     meta: local.metaDe(p, site),
-    corpo: local.render({ site, pagina: p, outras: publicadas.filter(x => x.slug !== p.slug) }),
+    corpo: local.render({ site, pagina: p, outras: publicadas.filter(x => x.slug !== p.slug), amostra: dados('amostra-relatorio') }),
     jsonLd: local.jsonLdDe(p, site)
   })
   escrever(`/${p.slug}`, html)

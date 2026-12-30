@@ -11,7 +11,7 @@ export function render ({ site, servicos }) {
   const card = s => `
       <article class="bg-cream border border-sand/60 p-0 overflow-hidden flex flex-col reveal">
         <div class="media aspect-[16/10]">
-          <img src="${s.imagem}" alt="${s.nome}, ${site.marca}" loading="lazy" decoding="async" class="w-full h-full object-cover">
+          <img src="${s.imagem}" alt="${s.imagemAlt || `${s.nome}, ${site.marca}`}" loading="lazy" decoding="async" class="w-full h-full object-cover">
         </div>
         <div class="p-8 lg:p-10 flex flex-col flex-1">
           <h3 class="t-h3 font-serif text-darkbrown mb-2">${s.nome}</h3>

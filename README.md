@@ -89,12 +89,13 @@ Todo o conteúdo está em `src/data/paginas-locais.json`. As entradas com
 **não geram página**: só mude para `true` depois que a Camila validar o serviço
 e os campos forem preenchidos — o build falha se faltar algum.
 
-**Fotos de vistoria (pendentes).** As páginas de vistoria têm um espaço
-reservado até chegarem as fotos reais. Para trocar: salve o arquivo em
-`public/assets/img/vistoria/` (`imovel-novo.webp` e `entrega.webp`, 1000×1250)
-e preencha o `alt` em `paginas-locais.json`. Enquanto faltar foto, o build de
-**produção** falha de propósito (o preview funciona), para o espaço vazio não ir
-ao ar.
+**Fotos de vistoria.** Ficam em `public/assets/img/vistoria/` (1000×1250,
+`.webp`), com o texto alternativo em `paginas-locais.json`. Ao trocar uma foto
+já publicada, use um nome novo de arquivo: `/assets` tem cache de um ano. Nunca
+entra foto com rosto ou marca de terceiro legível, endereço ou documento.
+
+**Amostra do relatório.** O texto está em `src/data/amostra-relatorio.json` e é
+ilustrativo. Não copie para lá dados de um relatório real.
 
 Cidades atendidas: `cidadesAtendidas` e `regiao` em `src/data/site.json`.
 

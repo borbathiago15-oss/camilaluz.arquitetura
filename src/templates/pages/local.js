@@ -1,5 +1,6 @@
 import { ctaFinal, cabecalhoSecao } from '../partials/blocos.js'
 import { linkWhatsapp } from '../partials/whatsapp.js'
+import { amostraRelatorio } from '../partials/amostra.js'
 
 /* Páginas de serviço por intenção de busca (src/data/paginas-locais.json).
    Só as com "publicado": true são geradas. */
@@ -66,14 +67,6 @@ export function jsonLdDe (p, site) {
 }
 
 function visual (v) {
-  if (v.tipo === 'foto-camila' && !v.src) {
-    return `
-      <div class="local-vaga" data-foto-pendente="${v.arquivo}">
-        <p class="eyebrow !text-sand mb-3">Espaço reservado</p>
-        <p class="font-serif text-2xl text-cream mb-3">Foto real de vistoria da Camila</p>
-        <p class="t-small text-cream/80">${v.pedido}.</p>
-      </div>`
-  }
   return `
       <figure>
         <img src="${v.src}" alt="${v.alt}" width="${v.largura}" height="${v.altura}" fetchpriority="high" decoding="async" class="local-foto" style="object-position:${v.posicao || '50% 50%'}">
@@ -112,7 +105,7 @@ function formulario (p, site) {
     </form>`
 }
 
-export function render ({ site, pagina: p, outras }) {
+export function render ({ site, pagina: p, outras, amostra }) {
   const wa = linkWhatsapp(site, p.mensagem)
   const lista = itens => itens.map(i => `
         <li class="flex gap-4 py-4"><span class="text-terracotta" aria-hidden="true">•</span><span class="t-small ink-70">${i}</span></li>`).join('')
@@ -167,6 +160,7 @@ export function render ({ site, pagina: p, outras }) {
     </ul>
   </div>
 </section>
+${p.amostra ? amostraRelatorio(amostra) : ''}
 ${p.separacao ? `
 <section class="px-6 lg:px-12 pb-20 lg:pb-28">
   <div class="max-w-content mx-auto">
