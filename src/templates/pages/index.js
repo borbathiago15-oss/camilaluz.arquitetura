@@ -3,7 +3,7 @@ import { marca } from '../partials/marcas.js'
 
 export const meta = {
   rota: '/',
-  titulo: 'Arquitetura e Soluções Imobiliárias em João Pessoa | Camila Luz',
+  titulo: 'Arquitetura em Recife, João Pessoa e Aracaju | Camila Luz',
   descricao: 'Arquitetura, vistoria, regularização técnica, interiores e gestão de implantação. Atendimento em Recife, João Pessoa e Aracaju.',
   og: '/assets/img/hero.webp'
 }
@@ -37,7 +37,7 @@ export function render ({ site, servicos, projetos, depoimentos, metodo, formato
   return `
 <section id="home" class="relative min-h-[92svh] flex items-end overflow-hidden" aria-label="Apresentação">
   <div class="absolute inset-0">
-    <img id="hero-media" src="/assets/img/hero.webp" alt="Projeto de interiores assinado por ${site.marca} em ${site.cidade}" width="1170" height="837" fetchpriority="high" decoding="async" class="w-full h-full object-cover">
+    <img id="hero-media" src="/assets/img/hero.webp" alt="Projeto de interiores assinado por ${site.marca}" width="1170" height="837" fetchpriority="high" decoding="async" class="w-full h-full object-cover">
     <div class="absolute inset-0 hero-shade"></div>
   </div>
   <div id="hero-conteudo" class="relative w-full max-w-content mx-auto px-6 lg:px-12 pt-28 pb-14 sm:pt-32 sm:pb-24 lg:pb-14">

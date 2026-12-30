@@ -156,10 +156,10 @@
     "evidencias": {
       "titulo": "Acompanhar é estar presente",
       "texto": "Visita, conferência e registro em cada etapa. O acompanhamento não é um relatório montado no escritório — é presença, anotação e correção antes de a etapa seguinte começar.",
-      "legenda": "Camila em projeto entregue, em João Pessoa.",
+      "legenda": "Camila em projeto entregue.",
       "foto": {
         "src": "/assets/img/camila-acompanhamento.webp",
-        "alt": "Camila Luz percorrendo um projeto entregue em João Pessoa durante a conferência final"
+        "alt": "Camila Luz percorrendo um projeto entregue durante a conferência final"
       }
     }
   }

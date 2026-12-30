@@ -2,7 +2,7 @@ import { heroInterno } from '../partials/blocos.js'
 
 export const meta = {
   rota: '/contato',
-  titulo: 'Fale com a Camila Luz | Arquitetura em João Pessoa',
+  titulo: 'Contato | Arquitetura em Recife, João Pessoa e Aracaju',
   descricao: 'Atendimento em Recife, João Pessoa e Aracaju: projeto, vistoria, regularização, ambientação, compras ou implantação. A conversa começa no WhatsApp.',
   og: '/assets/img/camila-entrega.webp'
 }

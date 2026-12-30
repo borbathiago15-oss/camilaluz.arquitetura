@@ -2,7 +2,7 @@ import { heroInterno, ctaFinal, cabecalhoSecao } from '../partials/blocos.js'
 
 export const meta = {
   rota: '/solucoes',
-  titulo: 'Soluções para o seu imóvel em João Pessoa | Camila Luz',
+  titulo: 'Soluções em Recife, João Pessoa e Aracaju | Camila Luz',
   descricao: 'Frentes de trabalho em Recife, João Pessoa e Aracaju: arquitetura, interiores, vistoria, regularização, gestão de implantação, compras, Airbnb e corporativo.',
   og: '/assets/img/projetos/nb-01.webp'
 }

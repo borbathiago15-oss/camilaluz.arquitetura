@@ -2,8 +2,8 @@ import { ctaFinal, cabecalhoSecao } from '../partials/blocos.js'
 
 export const meta = {
   rota: '/sobre',
-  titulo: 'Camila Luz, arquiteta e urbanista em João Pessoa',
-  descricao: 'Camila Luz é arquiteta, urbanista e designer de interiores em João Pessoa. Atendimento em Recife, João Pessoa e Aracaju. Conheça o trabalho, do conceito à entrega.',
+  titulo: 'Camila Luz, arquiteta em Recife, João Pessoa e Aracaju',
+  descricao: 'Camila Luz é arquiteta, urbanista e designer de interiores, com atendimento em Recife, João Pessoa e Aracaju. Conheça o trabalho, do conceito à entrega.',
   og: '/assets/img/camila-retrato.webp'
 }
 
@@ -14,7 +14,7 @@ export function render ({ site }) {
     <div class="grid lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)] gap-12 lg:gap-20 items-start">
       <div class="reveal">
         <div class="media aspect-[4/5] shadow-[0_40px_90px_-40px_rgba(60,28,5,.6)]">
-          <img src="/assets/img/camila-retrato-2.webp" alt="Camila Luz, arquiteta, urbanista e designer de interiores em ${site.cidade}" width="1126" height="1397" loading="eager" decoding="async" class="w-full h-full object-cover object-[50%_28%]">
+          <img src="/assets/img/camila-retrato-2.webp" alt="Camila Luz, arquiteta, urbanista e designer de interiores" width="1126" height="1397" loading="eager" decoding="async" class="w-full h-full object-cover object-[50%_28%]">
         </div>
         <div class="grid grid-cols-2 gap-px bg-sand/60 mt-px">
           <div class="bg-warm px-4 py-4">
@@ -36,7 +36,7 @@ export function render ({ site }) {
         <span class="rule mb-8"></span>
         <h1 class="t-h2 font-serif text-darkbrown mb-3">Camila Luz.</h1>
         <p class="font-serif italic text-terracotta text-xl lg:text-2xl mb-9">
-          Arquiteta, urbanista e designer de interiores · ${site.cidade} / ${site.estado}
+          Arquiteta, urbanista e designer de interiores · ${site.regiao}
         </p>
 
         <p class="font-serif text-darkbrown text-[clamp(1.45rem,2.3vw,2rem)] leading-[1.25] mb-8 border-l border-terracotta pl-6 lg:pl-7">
