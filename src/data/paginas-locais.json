@@ -1,0 +1,520 @@
+[
+  {
+    "slug": "vistoria-imovel-novo-joao-pessoa",
+    "publicado": true,
+    "momento": "Recebeu as chaves",
+    "nome": "Vistoria de imóvel novo",
+    "titulo": "Vistoria de imóvel novo em João Pessoa",
+    "seoTitle": "Vistoria de Imóvel Novo em João Pessoa",
+    "seoDesc": "Vistoria de imóvel novo em João Pessoa, com atendimento também em Recife e Aracaju: fotos, não conformidades e relatório técnico.",
+    "problema": "Você recebeu as chaves e não sabe se o que está ali é o que foi vendido, nem como cobrar o que está errado.",
+    "beneficio": "O imóvel é conferido ambiente por ambiente e você recebe um relatório com fotos para pedir o reparo à construtora com base no que foi visto.",
+    "botao": "Vistoriar meu imóvel novo",
+    "mensagem": "Olá Camila, recebi as chaves e quero uma vistoria de imóvel novo.",
+    "visual": {
+      "tipo": "foto",
+      "src": "/assets/img/vistoria/imovel-novo.webp",
+      "largura": 1000,
+      "altura": 1250,
+      "alt": "Camila Luz, de costas, conferindo o quadro elétrico em um apartamento novo",
+      "posicao": "50% 15%"
+    },
+    "paraQuem": [
+      "Quem recebeu as chaves de apartamento ou casa nova e ainda não se mudou",
+      "Quem já está morando e percebeu problema de acabamento ou de funcionamento",
+      "Quem vai mobiliar ou reformar e quer registrar o estado do imóvel antes de mexer",
+      "Quem não tem segurança para separar sozinho o que é defeito do que é normal"
+    ],
+    "itensTitulo": "O que é verificado, item a item.",
+    "itens": [
+      {
+        "t": "Pisos e revestimentos",
+        "d": "Percussão em piso e parede para achar som cavo, além de trincas, lascas, desníveis e rejunte."
+      },
+      {
+        "t": "Paredes e tetos",
+        "d": "Planeza, prumo e nivelamento, fissuras, manchas, sinais de umidade, pintura e forro."
+      },
+      {
+        "t": "Portas, janelas e ferragens",
+        "d": "Abertura, fechamento, vedação, vidros, riscos e trincas."
+      },
+      {
+        "t": "Parte hidráulica",
+        "d": "Vazão, estanqueidade e escoamento de torneiras, registros, descargas e ralos."
+      },
+      {
+        "t": "Parte elétrica",
+        "d": "Teste de tomadas, interruptores, pontos de iluminação e circuitos do quadro de distribuição."
+      },
+      {
+        "t": "Áreas molhadas e varanda",
+        "d": "Lâmina de água para conferir o caimento e a estanqueidade."
+      },
+      {
+        "t": "Louças, metais e bancadas",
+        "d": "Fixação, acabamento e vedação."
+      },
+      {
+        "t": "Memorial descritivo",
+        "d": "Planta e acabamentos entregues comparados com o que foi prometido, quando você tiver os documentos."
+      },
+      {
+        "t": "Referências técnicas",
+        "d": "Apontamentos apoiados em normas ABNT e no memorial do empreendimento."
+      }
+    ],
+    "entregaveis": [
+      {
+        "t": "Checklist por ambiente",
+        "d": "O que foi conferido e a situação de cada item."
+      },
+      {
+        "t": "Registro fotográfico",
+        "d": "Fotos identificadas por ambiente e por item."
+      },
+      {
+        "t": "Lista de não conformidades",
+        "d": "Cada problema descrito e localizado."
+      },
+      {
+        "t": "Relatório técnico",
+        "d": "O documento que reúne checklist, fotos e não conformidades."
+      },
+      {
+        "t": "O que exigir da construtora",
+        "d": "Orientação sobre o pedido de reparo para cada apontamento."
+      },
+      {
+        "t": "Revistoria (opcional)",
+        "d": "Nova conferência depois dos reparos, para ver o que foi de fato resolvido."
+      }
+    ],
+    "passos": [
+      {
+        "t": "Você chama no WhatsApp",
+        "d": "Diz o tipo de imóvel e em que momento está."
+      },
+      {
+        "t": "Recebe a proposta",
+        "d": "Escopo, valor e prazo do relatório, antes de confirmar."
+      },
+      {
+        "t": "Vistoria no imóvel",
+        "d": "Conferência ambiente por ambiente, com planta e memorial quando houver."
+      },
+      {
+        "t": "Recebe o relatório",
+        "d": "Checklist, fotos, não conformidades e o que exigir."
+      },
+      {
+        "t": "Aciona a construtora",
+        "d": "Com o relatório em mãos. Se quiser, pede a revistoria depois."
+      }
+    ],
+    "limites": [
+      "É inspeção visual com testes que não destroem nada: não quebra revestimento nem abre parede. Defeito oculto pode não aparecer no dia.",
+      "Não é laudo estrutural nem projeto de instalações.",
+      "Não garante que a construtora aceite ou corrija. O relatório é a sua evidência técnica.",
+      "Não é assessoria jurídica: notificação, ação e disputa de contrato não são serviços da Camila.",
+      "Não é vistoria de locação para imobiliária (entrada e saída de inquilino)."
+    ],
+    "faq": [
+      {
+        "p": "Já recebi as chaves. Ainda vale fazer a vistoria?",
+        "r": "Vale, e quanto antes melhor. Há prazo para reclamar de defeito, e depois de mudança ou obra fica mais difícil mostrar que o problema veio da entrega. Confira o contrato e o manual do proprietário."
+      },
+      {
+        "p": "Posso começar a reforma antes da vistoria?",
+        "r": "Melhor não. Uma intervenção pode afetar a garantia e apagar a evidência do problema. Consulte o manual do proprietário antes de mexer."
+      },
+      {
+        "p": "Como os testes são feitos?",
+        "r": "Com inspeção visual e testes não destrutivos: percussão em piso e parede, planeza, prumo e nivelamento, lâmina de água nas áreas molhadas e na varanda, elétrica, hidráulica, portas e janelas, com referência em normas ABNT."
+      },
+      {
+        "p": "O que preciso separar?",
+        "r": "Planta, memorial descritivo, manual do proprietário e termo de entrega, se você tiver. Sem eles a vistoria acontece, mas a comparação com o que foi vendido fica limitada. Para testar elétrica e hidráulica, a unidade precisa estar com água e energia ligadas."
+      },
+      {
+        "p": "Preciso estar presente?",
+        "r": "É recomendável, para você apontar o que já incomodou e entender os achados. Se não puder, combine pelo WhatsApp quem dará o acesso."
+      },
+      {
+        "p": "Em quais cidades a Camila atende?",
+        "r": "Recife, João Pessoa e Aracaju. Informe a cidade do imóvel no formulário ou na conversa."
+      },
+      {
+        "p": "Quanto custa e quanto demora?",
+        "r": "Depende do tipo e do tamanho do imóvel. Valor e prazo vêm na proposta, antes de você confirmar."
+      }
+    ],
+    "momentos": [
+      "Recebi as chaves e ainda não entrei",
+      "Já estou morando e vi problemas",
+      "Vou mobiliar ou reformar"
+    ],
+    "og": "/assets/img/hero.webp",
+    "amostra": true
+  },
+  {
+    "slug": "regularizacao-tecnica-imovel-joao-pessoa",
+    "publicado": true,
+    "momento": "Precisa regularizar",
+    "nome": "Regularização técnica de imóvel",
+    "titulo": "Regularização técnica de imóvel em João Pessoa",
+    "seoTitle": "Regularização Técnica de Imóvel em João Pessoa",
+    "seoDesc": "Regularização técnica de imóvel em João Pessoa, com atendimento em Recife e Aracaju: diagnóstico, levantamento e planta. Sem serviço jurídico.",
+    "problema": "O que está construído não bate com o que está no papel, e isso aparece na hora de vender, financiar ou alugar.",
+    "beneficio": "Você fica sabendo o que falta do lado técnico, o que dá para regularizar e quais documentos cabem à arquiteta.",
+    "botao": "Regularizar meu imóvel",
+    "mensagem": "Olá Camila, preciso de regularização técnica de um imóvel.",
+    "visual": {
+      "tipo": "foto",
+      "src": "/assets/img/obra/obra-01-acompanhamento.webp",
+      "largura": 760,
+      "altura": 950,
+      "alt": "Camila Luz, de capacete, anotando diante de uma parede durante visita a uma obra",
+      "posicao": "50% 30%",
+      "legenda": "Camila em visita a uma obra."
+    },
+    "paraQuem": [
+      "Quem construiu ou ampliou sem projeto aprovado",
+      "Quem mudou área ou layout na reforma e não atualizou os documentos",
+      "Quem recebeu exigência da prefeitura ou precisa do habite-se",
+      "Quem precisa de planta atualizada para venda, financiamento ou averbação"
+    ],
+    "itensTitulo": "O que é analisado e executado.",
+    "itens": [
+      {
+        "t": "Documentos que você já tem",
+        "d": "Matrícula, IPTU, projeto, alvará e habite-se: o que existir."
+      },
+      {
+        "t": "Levantamento no local",
+        "d": "Medidas e registro do que está de fato construído."
+      },
+      {
+        "t": "Comparação",
+        "d": "O que está construído diante do projeto aprovado e do cadastro."
+      },
+      {
+        "t": "Diagnóstico técnico",
+        "d": "O que as normas municipais permitem regularizar, o que exige adaptação e o que depende de outro profissional."
+      },
+      {
+        "t": "Peças técnicas",
+        "d": "Planta do imóvel existente, memorial descritivo e demais desenhos exigidos para o caso."
+      },
+      {
+        "t": "Prefeitura",
+        "d": "Protocolo e acompanhamento das exigências, quando contratado."
+      }
+    ],
+    "entregaveis": [
+      {
+        "t": "Checklist de documentos",
+        "d": "O que você já tem, o que falta e onde se obtém."
+      },
+      {
+        "t": "Diagnóstico por escrito",
+        "d": "A situação do imóvel e o caminho indicado."
+      },
+      {
+        "t": "Registro fotográfico",
+        "d": "O estado atual do que foi levantado."
+      },
+      {
+        "t": "Levantamento e planta",
+        "d": "O desenho do imóvel como ele é hoje."
+      },
+      {
+        "t": "Pendências e próximos passos",
+        "d": "Cada não conformidade com o que precisa ser feito e por quem."
+      },
+      {
+        "t": "Memorial descritivo",
+        "d": "A descrição do imóvel, quando o caso exigir."
+      }
+    ],
+    "passos": [
+      {
+        "t": "Você chama no WhatsApp",
+        "d": "Conta a situação e o que motivou a regularização."
+      },
+      {
+        "t": "Recebe a proposta",
+        "d": "Escopo e valor, antes de confirmar."
+      },
+      {
+        "t": "Documentos e visita",
+        "d": "Análise do que existe no papel e levantamento no local."
+      },
+      {
+        "t": "Recebe o diagnóstico",
+        "d": "O caminho, as peças necessárias e o que depende de terceiros."
+      },
+      {
+        "t": "Peças e protocolo",
+        "d": "Elaboração dos documentos e acompanhamento das exigências, quando contratado."
+      }
+    ],
+    "limites": [
+      "A aprovação é decisão da prefeitura: não há garantia de deferimento nem de prazo de órgão público.",
+      "Nem tudo é regularizável. Pode ser exigida adaptação física no imóvel.",
+      "Estrutura e projetos de engenharia não fazem parte deste serviço.",
+      "Taxas, multas, certidões e custas de cartório não fazem parte dos honorários.",
+      "Usucapião, adjudicação compulsória, inventário e disputa de posse ou propriedade não são serviços da Camila."
+    ],
+    "separacao": {
+      "tecnica": {
+        "t": "Regularização técnica e documental",
+        "quem": "Arquiteta",
+        "itens": [
+          "Levantamento do imóvel",
+          "Planta e memorial descritivo",
+          "Documentos técnicos para a prefeitura"
+        ]
+      },
+      "juridica": {
+        "t": "Regularização jurídica",
+        "quem": "Não é serviço da Camila",
+        "itens": [
+          "Usucapião",
+          "Adjudicação compulsória",
+          "Inventário e partilha",
+          "Disputas, contratos e registro de propriedade"
+        ]
+      }
+    },
+    "faq": [
+      {
+        "p": "Vocês fazem usucapião ou adjudicação compulsória?",
+        "r": "Não, não são serviços da Camila. O trabalho dela é a parte técnica e documental do imóvel construído."
+      },
+      {
+        "p": "Regularização técnica resolve a escritura?",
+        "r": "Não necessariamente. A parte técnica cuida do imóvel construído e dos documentos de obra. Escritura, propriedade e contratos são questões jurídicas e de cartório."
+      },
+      {
+        "p": "Tenho uma planta antiga. Ela serve?",
+        "r": "Ajuda como ponto de partida, mas precisa ser conferida no local, porque o imóvel pode ter mudado."
+      },
+      {
+        "p": "Dá para saber se é regularizável antes de gastar com projeto?",
+        "r": "É o papel do diagnóstico: apontar o que é possível antes da elaboração das peças."
+      },
+      {
+        "p": "Em quais cidades a Camila atende?",
+        "r": "Recife, João Pessoa e Aracaju. Informe a cidade do imóvel no formulário ou na conversa."
+      },
+      {
+        "p": "Quanto custa e quanto demora?",
+        "r": "Depende da situação do imóvel. O valor vem na proposta. O tempo de análise é do órgão público e o escritório não o controla."
+      }
+    ],
+    "momentos": [
+      "Construí ou ampliei sem aprovação",
+      "Os documentos não batem com o construído",
+      "Preciso de habite-se ou averbação",
+      "Recebi uma exigência",
+      "Não sei o que falta"
+    ]
+  },
+  {
+    "slug": "vistoria-entrega-imovel-joao-pessoa",
+    "publicado": true,
+    "momento": "Vai receber o imóvel",
+    "nome": "Vistoria técnica de entrega do imóvel",
+    "titulo": "Vistoria técnica de entrega de imóvel em João Pessoa",
+    "seoTitle": "Vistoria Técnica de Entrega de Imóvel em João Pessoa",
+    "seoDesc": "Vistoria técnica de entrega em João Pessoa, com atendimento em Recife e Aracaju: confira o imóvel antes de assinar o termo, com relatório.",
+    "problema": "A entrega está chegando. Assinar o termo sem conferir pode transformar um defeito visível em discussão.",
+    "beneficio": "A conferência é feita antes da sua assinatura: cada pendência é fotografada, descrita e organizada para constar por escrito.",
+    "botao": "Vistoria antes de receber",
+    "mensagem": "Olá Camila, vou receber um imóvel e quero uma vistoria técnica de entrega.",
+    "visual": {
+      "tipo": "foto",
+      "src": "/assets/img/vistoria/entrega.webp",
+      "largura": 1000,
+      "altura": 1250,
+      "alt": "Camila Luz, de costas, conversando com a equipe da construtora durante a vistoria de entrega de um apartamento",
+      "posicao": "50% 6%"
+    },
+    "paraQuem": [
+      "Quem tem a entrega das chaves marcada ou prestes a ser marcada",
+      "Quem quer chegar à entrega sabendo o que olhar",
+      "Quem não consegue separar acabamento aceitável de não conformidade",
+      "Quem apontou problemas na entrega e quer conferir os reparos antes de aceitar"
+    ],
+    "itensTitulo": "O que é conferido antes da assinatura.",
+    "itens": [
+      {
+        "t": "Documentos, antes da visita",
+        "d": "Planta, memorial descritivo e o que o contrato diz sobre acabamentos."
+      },
+      {
+        "t": "Planta e pontos",
+        "d": "Ambientes, tomadas, pontos de água e de luz conforme o projeto entregue a você."
+      },
+      {
+        "t": "Pisos, paredes e tetos",
+        "d": "Percussão para som cavo, planeza, prumo e nivelamento, pintura, rodapés e forro."
+      },
+      {
+        "t": "Portas, janelas e ferragens",
+        "d": "Operação, vedação, vidros e ferragens."
+      },
+      {
+        "t": "Instalações",
+        "d": "Tomadas, interruptores, iluminação e quadro; vazão, estanqueidade e escoamento, com água e energia ligadas."
+      },
+      {
+        "t": "Áreas molhadas e varanda",
+        "d": "Lâmina de água para caimento e estanqueidade em banheiros, cozinha, serviço e varanda."
+      }
+    ],
+    "entregaveis": [
+      {
+        "t": "Checklist de entrega",
+        "d": "Item por item, com a situação de cada um."
+      },
+      {
+        "t": "Registro fotográfico",
+        "d": "Fotos identificadas de cada apontamento."
+      },
+      {
+        "t": "Lista de pendências",
+        "d": "Pronta para ser registrada no documento da construtora."
+      },
+      {
+        "t": "Relatório técnico",
+        "d": "Checklist, fotos e não conformidades em um documento."
+      },
+      {
+        "t": "O que exigir antes de aceitar",
+        "d": "Orientação sobre o reparo de cada item apontado."
+      },
+      {
+        "t": "Revistoria (opcional)",
+        "d": "Conferência dos reparos antes do aceite final."
+      }
+    ],
+    "passos": [
+      {
+        "t": "Você chama no WhatsApp",
+        "d": "Informa o tipo de imóvel e a previsão de entrega."
+      },
+      {
+        "t": "Recebe a proposta",
+        "d": "Escopo, valor e prazo do relatório, antes de confirmar."
+      },
+      {
+        "t": "Vistoria na entrega",
+        "d": "Avise a construtora de que você irá acompanhado e combine o acesso."
+      },
+      {
+        "t": "Pendências por escrito",
+        "d": "Os apontamentos vão para o documento da construtora antes de qualquer aceite."
+      },
+      {
+        "t": "Relatório e revistoria",
+        "d": "Você recebe o relatório e, se quiser, a conferência dos reparos."
+      }
+    ],
+    "limites": [
+      "É inspeção visual com testes que não destroem nada. Defeito oculto pode não aparecer no dia.",
+      "Sem água ou energia ligadas, os testes ficam registrados como pendentes para a revistoria.",
+      "Não decide por você se assina ou recusa o termo. O relatório informa; a decisão é sua.",
+      "Não é assessoria jurídica: contrato, prazo e indenização não são serviços da Camila.",
+      "Não é laudo estrutural, nem vistoria de locação para imobiliária."
+    ],
+    "faq": [
+      {
+        "p": "Qual a diferença para a vistoria de imóvel novo?",
+        "r": "O momento. A vistoria de entrega acontece antes do aceite, para as pendências constarem por escrito. A vistoria de imóvel novo é para quem já está com as chaves."
+      },
+      {
+        "p": "A construtora já faz uma vistoria comigo. Preciso de outra?",
+        "r": "A da construtora é conduzida por quem está entregando. A vistoria técnica é uma conferência feita para você, com registro próprio."
+      },
+      {
+        "p": "Como os testes são feitos?",
+        "r": "Com inspeção visual e testes não destrutivos: percussão em piso e parede, planeza, prumo e nivelamento, lâmina de água nas áreas molhadas e na varanda, elétrica, hidráulica, portas e janelas, com referência em normas ABNT."
+      },
+      {
+        "p": "Posso levar uma profissional na entrega?",
+        "r": "Avise a construtora com antecedência e confirme as regras de agendamento e de acesso ao prédio."
+      },
+      {
+        "p": "Preciso assinar o termo no mesmo dia?",
+        "r": "Leia o termo antes e não deixe pendência sem registro escrito. Aceitar ou recusar é questão de contrato, e orientação jurídica não faz parte do serviço."
+      },
+      {
+        "p": "É a mesma vistoria que a imobiliária faz?",
+        "r": "Não. A vistoria de locação registra o estado do imóvel para inquilino e proprietário. Esta confere, do ponto de vista técnico, o que está sendo entregue a você."
+      },
+      {
+        "p": "Em quais cidades a Camila atende?",
+        "r": "Recife, João Pessoa e Aracaju. Informe a cidade do imóvel no formulário ou na conversa."
+      },
+      {
+        "p": "Quanto custa e quanto demora?",
+        "r": "Depende do tipo e do tamanho do imóvel. Valor e prazo vêm na proposta, antes de você confirmar."
+      }
+    ],
+    "momentos": [
+      "A entrega já está marcada",
+      "Aguardando a construtora marcar",
+      "Apontei problemas e quero conferir os reparos"
+    ],
+    "perguntaData": "Previsão da entrega",
+    "og": "/assets/img/hero.webp",
+    "amostra": true
+  },
+  {
+    "slug": "fiscalizacao-obra-reforma-joao-pessoa",
+    "publicado": false,
+    "nome": "Fiscalização de obra e reforma",
+    "validar": [
+      "Escopo e frequência de visitas",
+      "Onde termina a fiscalização e começa a gestão de implantação"
+    ]
+  },
+  {
+    "slug": "laudo-relatorio-tecnico-joao-pessoa",
+    "publicado": false,
+    "nome": "Laudo e relatório técnico",
+    "validar": [
+      "Tipos de laudo que Camila assina",
+      "O que fica fora do escopo"
+    ]
+  },
+  {
+    "slug": "vistoria-imovel-usado-joao-pessoa",
+    "publicado": false,
+    "nome": "Vistoria de imóvel usado antes da compra",
+    "validar": [
+      "Se o serviço é oferecido",
+      "Limites para estrutura e instalações antigas",
+      "Foto real da Camila em imóvel usado"
+    ]
+  },
+  {
+    "slug": "ambientacao-airbnb-joao-pessoa",
+    "publicado": false,
+    "nome": "Ambientação para Airbnb",
+    "validar": [
+      "Diferença para /solucoes/imoveis-para-locacao-e-airbnb, para as duas páginas não disputarem a mesma busca"
+    ]
+  },
+  {
+    "slug": "home-staging-joao-pessoa",
+    "publicado": false,
+    "nome": "Home staging",
+    "validar": [
+      "Se o serviço é oferecido",
+      "O que inclui e se há locação de mobiliário"
+    ]
+  }
+]

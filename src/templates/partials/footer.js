@@ -9,7 +9,7 @@ export function footer (site) {
       <div>
         <img src="/assets/img/marca/lockup-vertical-claro.webp" alt="${site.marca}" width="400" height="267" loading="lazy" class="w-[220px] h-auto mb-6">
         <p class="t-small text-cream/60 max-w-xs">
-          ${site.posicionamento} em ${site.cidade} — para residências, empresas e imóveis de investimento.
+          ${site.posicionamento} para residências, empresas e imóveis de investimento.
         </p>
       </div>
       <div>
@@ -23,7 +23,7 @@ export function footer (site) {
         <ul class="space-y-2.5 text-cream/80 t-small">
           <li><a href="https://wa.me/${site.contato.whatsapp}" target="_blank" rel="noopener" class="hover:text-sand transition-colors">WhatsApp ${site.contato.whatsappExibicao}</a></li>
           <li><a href="${site.contato.instagramUrl}" target="_blank" rel="noopener" class="hover:text-sand transition-colors">@${site.contato.instagram}</a></li>
-          <li>${site.cidade} · ${site.estado === 'PB' ? 'Paraíba' : site.estado}</li>
+          <li>Atendimento em ${site.regiao}</li>
         </ul>
       </div>
       <div>
@@ -36,7 +36,7 @@ export function footer (site) {
     </div>
     <div class="pt-6 border-t border-cream/15 flex flex-wrap items-center justify-between gap-3 text-[11px] text-cream/50 tracking-wider pr-0 lg:pr-24">
       <p>© ${ano} ${site.marca} · Todos os direitos reservados.</p>
-      <p>Arquiteta e urbanista${site.registro ? ' · ' + site.registro + (site.registroNumero ? ' ' + site.registroNumero : '') : ''} · ${site.cidade}</p>
+      <p>Arquiteta e urbanista${site.registro ? ' · ' + site.registro + (site.registroNumero ? ' ' + site.registroNumero : '') : ''}</p>
     </div>
   </div>
 </footer>`

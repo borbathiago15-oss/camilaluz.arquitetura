@@ -2,8 +2,8 @@ import { heroInterno, ctaFinal, cabecalhoSecao } from '../partials/blocos.js'
 
 export const meta = {
   rota: '/solucoes',
-  titulo: 'Soluções para o seu imóvel em João Pessoa | Camila Luz',
-  descricao: 'Sete frentes de trabalho para o seu imóvel em João Pessoa: arquitetura, interiores, vistoria, regularização, gestão de implantação, compras, Airbnb e corporativo.',
+  titulo: 'Soluções em Recife, João Pessoa e Aracaju | Camila Luz',
+  descricao: 'Frentes de trabalho em Recife, João Pessoa e Aracaju: arquitetura, interiores, vistoria, regularização, gestão de implantação, compras, Airbnb e corporativo.',
   og: '/assets/img/projetos/nb-01.webp'
 }
 
@@ -11,14 +11,14 @@ export function render ({ site, servicos }) {
   const card = s => `
       <article class="bg-cream border border-sand/60 p-0 overflow-hidden flex flex-col reveal">
         <div class="media aspect-[16/10]">
-          <img src="${s.imagem}" alt="${s.nome} — ${site.marca}" loading="lazy" decoding="async" class="w-full h-full object-cover">
+          <img src="${s.imagem}" alt="${s.imagemAlt || `${s.nome}, ${site.marca}`}" loading="lazy" decoding="async" class="w-full h-full object-cover">
         </div>
         <div class="p-8 lg:p-10 flex flex-col flex-1">
           <h3 class="t-h3 font-serif text-darkbrown mb-2">${s.nome}</h3>
           <p class="font-serif italic text-terracotta text-lg mb-5">${s.chamada}</p>
           <p class="t-small ink-70 mb-6">${s.resumo}</p>
           <ul class="t-small ink-60 space-y-2 mb-8 flex-1">
-            ${s.entregas.slice(0, 4).map(e => `<li class="flex gap-3"><span class="text-terracotta">—</span>${e}</li>`).join('\n            ')}
+            ${s.entregas.slice(0, 4).map(e => `<li class="flex gap-3"><span class="text-terracotta" aria-hidden="true">•</span>${e}</li>`).join('\n            ')}
           </ul>
           ${s.pagina
             ? `<a href="/solucoes/${s.slug}" class="btn btn-ghost self-start">Ver em detalhe</a>`
@@ -30,7 +30,7 @@ export function render ({ site, servicos }) {
 ${heroInterno({
   olho: 'Soluções',
   titulo: 'Do diagnóstico à operação do imóvel.',
-  lead: 'A Camila não vende apenas projetos. Cada frente abaixo pode ser contratada isolada ou combinada — conforme o que o seu imóvel precisa agora.',
+  lead: 'A Camila não vende apenas projetos. Cada frente abaixo pode ser contratada isolada ou combinada, conforme o que o seu imóvel precisa agora.',
   imagem: '/assets/img/projetos/nb-01.webp'
 })}
 

@@ -17,7 +17,7 @@ export function jsonLdDe (s, site) {
     name: s.nome,
     serviceType: s.nome,
     description: s.seoDesc,
-    areaServed: { '@type': 'City', name: site.cidade },
+    areaServed: site.cidadesAtendidas.map(name => ({ '@type': 'City', name })),
     provider: {
       '@type': 'ProfessionalService',
       name: site.marca,
@@ -29,9 +29,28 @@ export function jsonLdDe (s, site) {
   }
 }
 
-export function render ({ site, servico: s, outros, depoimentos }) {
+/* Atalhos para as páginas por intenção, na página-mãe do serviço. */
+const atalhos = paginas => `
+<section class="pt-20 lg:pt-24 px-6 lg:px-12">
+  <div class="max-w-content mx-auto">
+    <h2 class="t-h3 font-serif text-darkbrown mb-6">Escolha pelo seu momento</h2>
+    <ul class="grid sm:grid-cols-3 gap-px bg-sand/50 border border-sand/50">
+      ${paginas.map(p => `
+      <li class="bg-cream">
+        <a href="/${p.slug}" class="precisa block p-7 h-full">
+          <span class="eyebrow block mb-3">${p.momento}</span>
+          <span class="t-h3 font-serif text-darkbrown block">${p.titulo}</span>
+        </a>
+      </li>`).join('')}
+    </ul>
+    <p class="t-small ink-70 mt-5">Regularização aqui é técnica e documental. Usucapião e adjudicação compulsória não são serviços da Camila.</p>
+  </div>
+</section>`
+
+export function render ({ site, servico: s, outros, depoimentos, paginasLocais = [] }) {
   return `
 ${heroInterno({ olho: 'Solução', titulo: s.chamada, lead: s.resumo, imagem: s.imagem })}
+${s.paginasLocais && paginasLocais.length ? atalhos(paginasLocais) : ''}
 
 <section class="py-24 lg:py-32 px-6 lg:px-12">
   <div class="max-w-content mx-auto grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] gap-14 lg:gap-20 items-start">

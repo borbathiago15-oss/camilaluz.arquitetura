@@ -25,7 +25,7 @@ export function heroInterno ({ olho, titulo, lead, imagem, alt }) {
 </section>`
 }
 
-export function ctaFinal (site, { titulo, texto, botao = 'Falar com a Camila' } = {}) {
+export function ctaFinal (site, { titulo, texto, botao = 'Falar com a Camila', href } = {}) {
   return `
 <section class="px-6 lg:px-12 pb-12 lg:pb-14 pt-4">
   <div class="max-w-content mx-auto">
@@ -33,8 +33,8 @@ export function ctaFinal (site, { titulo, texto, botao = 'Falar com a Camila' } 
       <div class="max-w-3xl mx-auto text-center flex flex-col items-center">
         <img src="/assets/img/marca/monograma-claro-g.webp" alt="" aria-hidden="true" width="285" height="200" class="h-11 lg:h-12 w-auto mb-5 opacity-95">
         <h2 class="wipe t-h2 text-cream mb-4">${titulo || 'Conte o que você precisa.<br><em class="text-cream/80">Encontramos a melhor solução para o seu imóvel.</em>'}</h2>
-        <p class="t-lead text-cream/85 max-w-2xl mb-9">${texto || 'A primeira conversa é objetiva, gratuita e sem compromisso. Avaliamos o que faz sentido para o seu caso — e você decide se quer seguir.'}</p>
-        <a href="/contato" class="btn btn-cream">${botao}</a>
+        <p class="t-lead text-cream/85 max-w-2xl mb-9">${texto || 'A primeira conversa é objetiva, gratuita e sem compromisso. Avaliamos o que faz sentido para o seu caso e você decide se quer seguir.'}</p>
+        <a href="${href || '/contato'}"${href ? ' target="_blank" rel="noopener"' : ''} class="btn btn-cream">${botao}</a>
       </div>
     </div>
   </div>
@@ -53,14 +53,14 @@ export function gradeDepoimentos (depoimentos, { olho = '09 · Depoimentos', tit
           </div>
         </details>
         <footer class="mt-auto pt-6 border-t border-sand/70">
-          <p class="font-serif text-lg text-darkbrown leading-tight">${d.nome}</p>
+          <p class="font-serif text-lg text-darkbrown leading-tight">${d.perfil}</p>
           <p class="text-[10px] tracking-[.22em] uppercase text-terracotta mt-2">${d.papel}</p>
         </footer>
       </blockquote>`
   return `
 <section id="depoimentos" class="py-24 lg:py-32 px-6 lg:px-12 bg-warm">
   <div class="max-w-content mx-auto">
-    ${cabecalhoSecao({ olho, titulo, lead: 'Clientes corporativos, residenciais e investidores — nas palavras deles.', classe: 'mb-14' })}
+    ${cabecalhoSecao({ olho, titulo, lead: 'Clientes corporativos, residenciais e investidores, nas palavras deles.', classe: 'mb-14' })}
     <div class="casc grid sm:grid-cols-2 xl:grid-cols-4 gap-5 lg:gap-6 items-stretch">
 ${depoimentos.map(card).join('\n')}
     </div>
@@ -196,7 +196,7 @@ export function listaSolucoes (servicos, site, { olho = 'Soluções' } = {}) {
     ${cabecalhoSecao({
       olho,
       titulo: 'Muito além <em class="text-terracotta">do projeto.</em>',
-      lead: 'Oito frentes que cobrem o imóvel do diagnóstico à operação. Uma vistoria isolada vale tanto quanto a condução completa — você contrata o que precisa agora.',
+      lead: 'Oito frentes que cobrem o imóvel do diagnóstico à operação. Uma vistoria isolada vale tanto quanto a condução completa: você contrata o que precisa agora.',
       classe: 'mb-16'
     })}
 

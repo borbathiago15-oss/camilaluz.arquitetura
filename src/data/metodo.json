@@ -17,7 +17,7 @@
       "n": 3,
       "titulo": "Proposta personalizada",
       "o_que": "Apresentar escopo, etapas, investimento e o que será entregue.",
-      "voce_ganha": "Você aprova o que está contratando — sem escopo aberto e sem surpresa."
+      "voce_ganha": "Você aprova o que está contratando, sem escopo aberto e sem surpresa."
     },
     {
       "n": 4,
@@ -34,7 +34,7 @@
   ],
   "acompanhamento": {
     "titulo": "Você acompanha sem precisar cobrar",
-    "texto": "Cada projeto é conduzido com ferramentas digitais de acompanhamento: atividades, compras, fornecedores e aprovações ficam registrados e organizados ao longo do trabalho. Na prática, você sabe em que etapa está, o que já foi decidido e o que vem a seguir — sem precisar perguntar.",
+    "texto": "Cada projeto é conduzido com ferramentas digitais de acompanhamento: atividades, compras, fornecedores e aprovações ficam registrados e organizados ao longo do trabalho. Na prática, você sabe em que etapa está, o que já foi decidido e o que vem a seguir, sem precisar perguntar.",
     "itens": [
       {
         "t": "Atividades e etapas",
@@ -57,7 +57,7 @@
   "gestao": {
     "olho": "O diferencial",
     "titulo": "Projeto não se acompanha por memória.",
-    "lead": "A diferença entre uma obra que atrasa e uma obra que entrega raramente está no desenho. Está em quem controla atividade, compra, fornecedor, pendência e decisão — e deixa tudo registrado.",
+    "lead": "A diferença entre uma obra que atrasa e uma obra que entrega raramente está no desenho. Está em quem controla atividade, compra, fornecedor, pendência e decisão, deixando tudo registrado.",
     "controles": [
       {
         "n": "01",
@@ -77,7 +77,7 @@
       {
         "n": "04",
         "t": "Registro de evolução",
-        "d": "O andamento documentado com data e evidência — não com 'está quase pronto'."
+        "d": "O andamento documentado com data e evidência, não com 'está quase pronto'."
       },
       {
         "n": "05",
@@ -127,7 +127,7 @@
       ],
       "pendencias": [
         {
-          "t": "Ajuste de acabamento — ambiente 02",
+          "t": "Ajuste de acabamento: ambiente 02",
           "dono": "Fornecedor",
           "st": "aberta"
         },
@@ -155,11 +155,11 @@
     },
     "evidencias": {
       "titulo": "Acompanhar é estar presente",
-      "texto": "Visita, conferência e registro em cada etapa. O acompanhamento não é um relatório montado no escritório — é presença, anotação e correção antes de a etapa seguinte começar.",
-      "legenda": "Camila em projeto entregue, em João Pessoa.",
+      "texto": "Visita, conferência e registro em cada etapa. O acompanhamento não é um relatório montado no escritório: é presença, anotação e correção antes de a etapa seguinte começar.",
+      "legenda": "Camila em projeto entregue.",
       "foto": {
         "src": "/assets/img/camila-acompanhamento.webp",
-        "alt": "Camila Luz percorrendo um projeto entregue em João Pessoa durante a conferência final"
+        "alt": "Camila Luz percorrendo um projeto entregue durante a conferência final"
       }
     }
   }

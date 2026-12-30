@@ -4,6 +4,13 @@ Todo texto do site sai de `src/data/`. Nenhuma edição de conteúdo exige mexer
 
 ---
 
+## Regra de escrita: sem travessão
+
+Em texto que o cliente lê (página, título, descrição, texto alternativo de foto,
+pergunta frequente, mensagem de WhatsApp), não use travessão, meia-risca nem
+hífen solto como pontuação. Use vírgula, dois pontos, ponto e vírgula,
+parênteses ou uma nova frase. Hífen de palavra composta continua normal.
+
 ## `site.json` — marca e contato
 
 Telefone, Instagram, cidade e os três números do topo da home.
@@ -51,16 +58,18 @@ e entra no `sitemap.xml` sozinha.
 
 ```json
 {
-  "nome": "Nome do cliente",
-  "papel": "Corporativo · Nome do projeto",
+  "perfil": "Cliente corporativo",
+  "papel": "Escritório",
   "trecho": "O trecho curto que aparece no card.",
   "completo": ["Parágrafo 1.", "Parágrafo 2."]
 }
 ```
 
 `trecho` é o resumo visível; `completo` abre no "Ler completo".
-Os depoimentos também entram no JSON-LD da home, que é o que permite ao
-Google exibir avaliações no resultado de busca.
+**Sem identificação:** não publique nome de cliente nem de empresa, em nenhum
+campo nem dentro do texto. Se o trecho citar um nome, substitua por uma
+indicação entre colchetes, como `[da empresa]`. Os depoimentos não entram nos
+dados estruturados (JSON-LD).
 
 **Nunca escreva um depoimento que o cliente não disse.**
 Use as palavras dele, cortando se precisar — sem reescrever.
@@ -84,7 +93,7 @@ Alguns textos autorais vivem direto no template, porque são estruturais:
 | Texto | Arquivo |
 |---|---|
 | Título e subtítulo do hero da home | `src/templates/pages/index.js` |
-| Cards "O que você precisa resolver?" | `src/templates/pages/index.js` (lista `PRECISO`) |
+| Cards "Em que momento está o seu imóvel?" | `src/templates/pages/index.js` (listas `INTENCOES` e `OUTRAS`) |
 | Texto do "Sobre" | `src/templates/pages/sobre.js` |
 | Bloco "O que custa caro não é o projeto" | `src/templates/pages/sobre.js` |
 | Chamada final (CTA verde) | `src/templates/partials/blocos.js` |

@@ -2,8 +2,8 @@ import { heroInterno } from '../partials/blocos.js'
 
 export const meta = {
   rota: '/contato',
-  titulo: 'Fale com a Camila Luz | Arquitetura em João Pessoa',
-  descricao: 'Conte o que o seu imóvel precisa em João Pessoa: projeto, vistoria, regularização, ambientação, compras ou implantação. A conversa começa no WhatsApp.',
+  titulo: 'Contato | Arquitetura em Recife, João Pessoa e Aracaju',
+  descricao: 'Atendimento em Recife, João Pessoa e Aracaju: projeto, vistoria, regularização, ambientação, compras ou implantação. A conversa começa no WhatsApp.',
   og: '/assets/img/camila-entrega.webp'
 }
 
@@ -35,7 +35,7 @@ export function render ({ site, formulario }) {
 ${heroInterno({
   olho: 'Contato',
   titulo: 'Vamos encontrar a melhor solução para o seu imóvel?',
-  lead: 'Conte um pouco sobre o que você precisa. A Camila entende a sua necessidade e indica o melhor caminho — seja um serviço específico ou uma solução completa.',
+  lead: 'Conte um pouco sobre o que você precisa. A Camila entende a sua necessidade e indica o melhor caminho: um serviço específico ou uma solução completa.',
   imagem: '/assets/img/camila-entrega.webp'
 })}
 
@@ -79,7 +79,7 @@ ${heroInterno({
         <div>
           <p class="eyebrow mb-3 text-[10px]">Continuar no celular</p>
           <p class="t-small ink-70">
-            Aponte a câmera do celular e a conversa abre direto no WhatsApp da Camila —
+            Aponte a câmera do celular e a conversa abre direto no WhatsApp da Camila,
             sem precisar digitar o número.
           </p>
         </div>
@@ -89,7 +89,7 @@ ${heroInterno({
     <form id="form" data-wa="${site.contato.whatsapp}" class="reveal bg-warm p-8 lg:p-12 border border-sand/60" aria-labelledby="form-titulo">
       <p class="eyebrow mb-2">Conte o que você precisa</p>
       <h3 id="form-titulo" class="font-serif text-2xl lg:text-3xl text-darkbrown mb-3">Quatro campos obrigatórios.</h3>
-      <p class="t-small ink-60 mb-10">O resto é opcional — quanto mais você contar, mais objetiva é a resposta.</p>
+      <p class="t-small ink-60 mb-10">O resto é opcional: quanto mais você contar, mais objetiva é a resposta.</p>
 
       <div class="form-bloco">
         <p class="form-olho">01 · Sobre você</p>
@@ -129,7 +129,7 @@ ${selecao({ id: 'f-sit', nome: 'situacao', rotulo: 'Situação do imóvel', plac
           <div class="grid sm:grid-cols-2 gap-7">
             <div>
               <label for="f-local" class="rotulo">Cidade e bairro <span class="opc">(opcional)</span></label>
-              <input id="f-local" type="text" name="local" class="field" placeholder="João Pessoa, Altiplano">
+              <input id="f-local" type="text" name="local" class="field" placeholder="Cidade e bairro">
             </div>
 ${selecao({ id: 'f-org', nome: 'origem', rotulo: 'Como conheceu o escritório?', placeholder: 'Selecione', opcoes: formulario.origens })}
           </div>

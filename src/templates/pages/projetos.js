@@ -3,7 +3,7 @@ import { heroInterno, ctaFinal, cabecalhoSecao, gradeDepoimentos } from '../part
 export const meta = {
   rota: '/projetos',
   titulo: 'Portfólio de Arquitetura e Interiores | Camila Luz',
-  descricao: 'Portfólio de projetos residenciais, corporativos e de investimento entregues em João Pessoa pela arquiteta Camila Luz.',
+  descricao: 'Portfólio de projetos residenciais, corporativos e de investimento entregues pela arquiteta Camila Luz. Atendimento em Recife, João Pessoa e Aracaju.',
   og: '/assets/img/projetos/nb-03.webp'
 }
 
@@ -14,7 +14,7 @@ export function render ({ site, projetos, depoimentos }) {
   return `
 ${heroInterno({
   olho: 'Projetos',
-  titulo: 'Trabalhos entregues em João Pessoa.',
+  titulo: 'Trabalhos entregues.',
   lead: 'Residenciais, corporativos e imóveis de investimento. Clique em qualquer imagem para ampliar.',
   imagem: '/assets/img/projetos/nb-03.webp'
 })}
@@ -40,7 +40,7 @@ ${heroInterno({
         ${projetos.filter(p => p.categoria === cat).map(p => `
         <article class="bg-cream border border-sand/60 flex flex-col">
           <div class="media aspect-[4/5]">
-            <img src="${p.imagens[0]}" alt="${p.titulo} — projeto ${ROTULO[cat].toLowerCase()} em ${p.local}" loading="lazy" decoding="async" class="w-full h-full object-cover">
+            <img src="${p.imagens[0]}" alt="${p.titulo}, projeto ${ROTULO[cat].toLowerCase()} em ${p.local}" loading="lazy" decoding="async" class="w-full h-full object-cover">
           </div>
           <div class="p-7 flex flex-col flex-1">
             <p class="eyebrow mb-2">${p.local} · ${p.ano}</p>
