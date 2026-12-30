@@ -14,7 +14,7 @@ export function header (site, rotaAtual) {
   return `
 <header id="nav" class="fixed top-0 inset-x-0 z-50">
   <div class="max-w-content mx-auto px-6 lg:px-12 flex items-center justify-between py-4 lg:py-5">
-    <a href="/" class="flex items-center gap-3.5" aria-label="${site.marca} — página inicial">
+    <a href="/" class="flex items-center gap-3.5" aria-label="${site.marca}, página inicial">
       <img src="/assets/img/marca/monograma-cobre.webp" alt="${site.marca}" width="185" height="130" class="h-9 lg:h-10 w-auto logo-dark">
       <img src="/assets/img/marca/monograma-claro.webp" alt="" aria-hidden="true" width="185" height="130" class="h-9 lg:h-10 w-auto logo-light">
       <span class="hidden sm:block leading-none">

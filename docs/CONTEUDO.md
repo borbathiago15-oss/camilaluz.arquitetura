@@ -4,6 +4,13 @@ Todo texto do site sai de `src/data/`. Nenhuma edição de conteúdo exige mexer
 
 ---
 
+## Regra de escrita: sem travessão
+
+Em texto que o cliente lê (página, título, descrição, texto alternativo de foto,
+pergunta frequente, mensagem de WhatsApp), não use travessão, meia-risca nem
+hífen solto como pontuação. Use vírgula, dois pontos, ponto e vírgula,
+parênteses ou uma nova frase. Hífen de palavra composta continua normal.
+
 ## `site.json` — marca e contato
 
 Telefone, Instagram, cidade e os três números do topo da home.

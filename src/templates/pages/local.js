@@ -115,7 +115,7 @@ function formulario (p, site) {
 export function render ({ site, pagina: p, outras }) {
   const wa = linkWhatsapp(site, p.mensagem)
   const lista = itens => itens.map(i => `
-        <li class="flex gap-4 py-4"><span class="text-terracotta" aria-hidden="true">—</span><span class="t-small ink-70">${i}</span></li>`).join('')
+        <li class="flex gap-4 py-4"><span class="text-terracotta" aria-hidden="true">•</span><span class="t-small ink-70">${i}</span></li>`).join('')
 
   return `
 <section class="hero-interno relative overflow-hidden bg-darkbrown text-cream">
@@ -176,7 +176,7 @@ ${p.separacao ? `
       <div class="${n === 0 ? 'bg-warm border-terracotta' : 'bg-cream border-sand border-dashed'} border p-8 lg:p-10">
         <p class="eyebrow mb-3">${c.quem}</p>
         <h3 class="t-h3 font-serif text-darkbrown mb-4">${c.t}</h3>
-        <ul class="t-small ink-70 space-y-2">${c.itens.map(i => `<li class="flex gap-3"><span class="text-terracotta" aria-hidden="true">—</span>${i}</li>`).join('')}</ul>
+        <ul class="t-small ink-70 space-y-2">${c.itens.map(i => `<li class="flex gap-3"><span class="text-terracotta" aria-hidden="true">•</span>${i}</li>`).join('')}</ul>
       </div>`).join('')}
     </div>
   </div>

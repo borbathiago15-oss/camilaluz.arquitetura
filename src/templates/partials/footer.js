@@ -9,7 +9,7 @@ export function footer (site) {
       <div>
         <img src="/assets/img/marca/lockup-vertical-claro.webp" alt="${site.marca}" width="400" height="267" loading="lazy" class="w-[220px] h-auto mb-6">
         <p class="t-small text-cream/60 max-w-xs">
-          ${site.posicionamento} — para residências, empresas e imóveis de investimento.
+          ${site.posicionamento} para residências, empresas e imóveis de investimento.
         </p>
       </div>
       <div>

@@ -3,7 +3,7 @@ import { heroInterno, ctaFinal, cabecalhoSecao, gradeFormatos, blocoGestao } fro
 export const meta = {
   rota: '/como-trabalhamos',
   titulo: 'Como trabalhamos: formatos e método | Camila Luz',
-  descricao: 'Os formatos de contratação, as cinco etapas do atendimento e os sete controles de gestão que mantêm cada projeto no prazo — em Recife, João Pessoa e Aracaju.',
+  descricao: 'Os formatos de contratação, as cinco etapas do atendimento e os sete controles de gestão que mantêm cada projeto no prazo. Atendimento em Recife, João Pessoa e Aracaju.',
   og: '/assets/img/camila-projeto.webp'
 }
 
@@ -45,9 +45,9 @@ ${blocoGestao(metodo)}
   <div class="max-w-content mx-auto">
     ${cabecalhoSecao({ olho: 'Transformação', titulo: 'O antes e o depois <em class="text-terracotta">de um projeto.</em>', lead: 'Mesmo imóvel, percepção radicalmente diferente. Arraste o controle.', classe: 'mb-12' })}
     <div class="ba-wrapper shadow-[0_50px_110px_-50px_rgba(60,28,5,.75)]" id="ba1" style="aspect-ratio:16/10;">
-      <img src="/assets/img/transformacao-depois.webp" alt="Depois — ambiente após o projeto da ${site.marca}" loading="lazy" decoding="async" class="w-full h-full object-cover">
+      <img src="/assets/img/transformacao-depois.webp" alt="Depois: ambiente após o projeto da ${site.marca}" loading="lazy" decoding="async" class="w-full h-full object-cover">
       <div class="ba-img-after">
-        <img src="/assets/img/transformacao-antes.webp" alt="Antes — imóvel original, sem projeto" loading="lazy" decoding="async" class="w-full h-full object-cover">
+        <img src="/assets/img/transformacao-antes.webp" alt="Antes: imóvel original, sem projeto" loading="lazy" decoding="async" class="w-full h-full object-cover">
       </div>
       <div class="ba-handle"></div>
       <span class="ba-dica">Arraste</span>

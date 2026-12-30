@@ -52,7 +52,7 @@ export function render ({ site }) {
             para quem vai vivê-los.
           </p>
           <p>
-            Gosto de estar presente em cada etapa — do primeiro conceito aos últimos detalhes da obra.
+            Gosto de estar presente em cada etapa, do primeiro conceito aos últimos detalhes da obra.
             Acompanho escolhas, fornecedores, acabamentos, compras e execução, porque acredito que o
             projeto só está realmente pronto quando tudo aquilo que foi imaginado se transforma em realidade.
           </p>
@@ -61,7 +61,7 @@ export function render ({ site }) {
             para criar espaços atemporais, personalizados e possíveis.
           </p>
           <p class="font-serif italic text-darkbrown text-xl lg:text-[1.6rem] leading-snug pt-3">
-            Em ${site.regiao}, cuido de cada projeto como se fosse meu — com proximidade,
+            Em ${site.regiao}, cuido de cada projeto como se fosse meu, com proximidade,
             responsabilidade e atenção aos detalhes que fazem toda a diferença.
           </p>
         </div>
@@ -80,9 +80,9 @@ export function render ({ site }) {
     ${cabecalhoSecao({ olho: 'Antes de decidir', titulo: 'O que custa caro <em class="text-terracotta">não é o projeto.</em>', classe: 'mb-14' })}
     <div class="casc grid sm:grid-cols-3 gap-px bg-sand/50 border border-sand/50">
       ${[
-        ['Retrabalho', 'Decisão tomada na obra, sem projeto, costuma ser refeita — e a segunda vez sai do seu bolso.'],
+        ['Retrabalho', 'Decisão tomada na obra, sem projeto, costuma ser refeita. E a segunda vez sai do seu bolso.'],
         ['Susto no orçamento', 'Sem cronograma físico-financeiro amarrado a entregas, o custo só aparece depois que já foi gasto.'],
-        ['Documentação frágil', 'Pendência em prefeitura ou cartório compromete o patrimônio muito além da estética — na hora de vender, financiar ou alugar.']
+        ['Documentação frágil', 'Pendência em prefeitura ou cartório compromete o patrimônio muito além da estética, na hora de vender, financiar ou alugar.']
       ].map(([t, d], i) => `
       <div class="bg-cream p-8 lg:p-10">
         <p class="font-serif italic text-terracotta text-2xl mb-3">0${i + 1}</p>

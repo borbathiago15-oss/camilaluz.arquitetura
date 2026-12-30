@@ -49,7 +49,7 @@ export function render ({ site, servicos, projetos, depoimentos, metodo, formato
       </h1>
       <p class="t-lead text-cream/85 max-w-xl mb-7 sm:mb-9 hero-in">
         Arquitetura, interiores, vistoria, regularização, ambientação, compras e gestão de
-        implantação. Contrate uma frente só — ou a condução do imóvel do diagnóstico à entrega.
+        implantação. Contrate uma frente só ou a condução do imóvel, do diagnóstico à entrega.
       </p>
       <div class="flex flex-wrap gap-3 hero-in">
         <a href="/contato" class="btn btn-terra">Conte o que você precisa</a>
@@ -74,7 +74,7 @@ export function render ({ site, servicos, projetos, depoimentos, metodo, formato
 
 <section id="preciso" class="py-24 lg:py-32 px-6 lg:px-12">
   <div class="max-w-content mx-auto">
-    ${cabecalhoSecao({ olho: '01 · Por onde começar', titulo: 'Em que momento está o seu imóvel?', lead: 'Cada situação pede um caminho diferente. Comece pelo seu momento — a solução vem depois.', classe: 'mb-14' })}
+    ${cabecalhoSecao({ olho: '01 · Por onde começar', titulo: 'Em que momento está o seu imóvel?', lead: 'Cada situação pede um caminho diferente. Comece pelo seu momento; a solução vem depois.', classe: 'mb-14' })}
     ${INTENCOES.map(g => `
     <div class="mb-12">
       <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-5">
@@ -138,12 +138,12 @@ ${blocoGestao(metodo, { painel: false, olho: '05 · O diferencial' })}
 
 <section class="py-24 lg:py-32 px-6 lg:px-12 bg-warm">
   <div class="max-w-content mx-auto">
-    ${cabecalhoSecao({ olho: '06 · Projetos', titulo: 'Trabalhos entregues.', lead: 'Hotelaria, corporativo, residencial e imóveis de investimento — uma seleção do que foi entregue.', classe: 'mb-14' })}
+    ${cabecalhoSecao({ olho: '06 · Projetos', titulo: 'Trabalhos entregues.', lead: 'Hotelaria, corporativo, residencial e imóveis de investimento: uma seleção do que foi entregue.', classe: 'mb-14' })}
     <div class="pf-edit">
       ${amostra.map(p => `
       <a href="/projetos#${p.categoria}" class="card group block">
         <div class="media aspect-[4/5]">
-          <img src="${p.imagens[0]}" alt="${p.titulo} — ${p.categoria} em ${p.local}" loading="lazy" decoding="async" class="w-full h-full object-cover">
+          <img src="${p.imagens[0]}" alt="${p.titulo}, ${p.categoria} em ${p.local}" loading="lazy" decoding="async" class="w-full h-full object-cover">
         </div>
         <div class="pf-legenda">
           <h3 class="pf-titulo">${p.titulo}</h3>

@@ -40,7 +40,7 @@ ${heroInterno({
         ${projetos.filter(p => p.categoria === cat).map(p => `
         <article class="bg-cream border border-sand/60 flex flex-col">
           <div class="media aspect-[4/5]">
-            <img src="${p.imagens[0]}" alt="${p.titulo} — projeto ${ROTULO[cat].toLowerCase()} em ${p.local}" loading="lazy" decoding="async" class="w-full h-full object-cover">
+            <img src="${p.imagens[0]}" alt="${p.titulo}, projeto ${ROTULO[cat].toLowerCase()} em ${p.local}" loading="lazy" decoding="async" class="w-full h-full object-cover">
           </div>
           <div class="p-7 flex flex-col flex-1">
             <p class="eyebrow mb-2">${p.local} · ${p.ano}</p>
