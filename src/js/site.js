@@ -161,6 +161,17 @@
     window.open('https://wa.me/' + numero + '?text=' + encodeURIComponent(linhas.join('\n')), '_blank', 'noopener')
   })
 
+  /* ---------------- formulário curto das páginas de serviço ---------------- */
+  $$('form[data-wa-rapido]').forEach(f => f.addEventListener('submit', e => {
+    e.preventDefault()
+    const linhas = [f.dataset.intro, '']
+    $$('[data-rotulo]', f).forEach(c => {
+      const v = c.value.trim()
+      if (v) linhas.push('*' + c.dataset.rotulo + ':* ' + v)
+    })
+    window.open('https://wa.me/' + f.dataset.waRapido + '?text=' + encodeURIComponent(linhas.join('\n')), '_blank', 'noopener')
+  }))
+
   /* ---------------- títulos palavra a palavra ---------------- */
   function palavrear (raiz) {
     const nos = []

@@ -34,7 +34,7 @@ export function base ({ site, meta, corpo, jsonLd = null }) {
 <link rel="stylesheet" href="/assets/css/site.css">
 ${jsonLd ? `<script type="application/ld+json">\n${JSON.stringify(jsonLd, null, 2)}\n</script>` : ''}
 </head>
-<body class="bg-cream">
+<body class="bg-cream${meta.wa ? ' tem-barra' : ''}">
 <a href="#conteudo" class="pular">Pular para o conteúdo</a>
 <div id="progress" aria-hidden="true"></div>
 ${header(site, meta.rota)}
@@ -42,7 +42,7 @@ ${header(site, meta.rota)}
 ${corpo}
 </main>
 ${footer(site)}
-${whatsappFlutuante(site)}
+${whatsappFlutuante(site, meta.wa)}
 <script src="/assets/js/site.js" defer></script>
 </body>
 </html>`

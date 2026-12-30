@@ -19,7 +19,8 @@ const depoimentos = dados('depoimentos')
 const metodo = dados('metodo')
 const formatos = dados('formatos')
 const formulario = dados('formulario')
-const ctx = { site, servicos, projetos, depoimentos, metodo, formatos, formulario }
+const publicadas = dados('paginas-locais').filter(p => p.publicado)
+const ctx = { site, servicos, projetos, depoimentos, metodo, formatos, formulario, paginasLocais: publicadas }
 
 const DIST = join(raiz, 'dist')
 rmSync(DIST, { recursive: true, force: true })
@@ -36,6 +37,7 @@ const escrever = (rota, html) => {
 const negocio = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
+  '@id': `${site.dominio}/#negocio`,
   name: site.marca,
   description: `${site.posicionamento} em ${site.cidade}.`,
   url: site.dominio,
@@ -79,12 +81,27 @@ for (const s of servicos.filter(x => x.pagina)) {
   const html = base({
     site,
     meta: svc.metaDe(s, site),
-    corpo: svc.render({ site, servico: s, outros, depoimentos }),
+    corpo: svc.render({ site, servico: s, outros, depoimentos, paginasLocais: publicadas }),
     jsonLd: svc.jsonLdDe(s, site)
   })
   escrever(`/solucoes/${s.slug}`, html)
   rotas.push({ rota: `/solucoes/${s.slug}`, prioridade: '0.9' })
   console.log(`  ✓ /solucoes/${s.slug.padEnd(29 - 10)} ${(html.length / 1024).toFixed(0).padStart(4)} KB`)
+}
+
+/* ---------- páginas de serviço por intenção de busca ---------- */
+const local = await import('./src/templates/pages/local.js')
+for (const p of publicadas) {
+  local.validar(p)
+  const html = base({
+    site,
+    meta: local.metaDe(p, site),
+    corpo: local.render({ site, pagina: p, outras: publicadas.filter(x => x.slug !== p.slug) }),
+    jsonLd: local.jsonLdDe(p, site)
+  })
+  escrever(`/${p.slug}`, html)
+  rotas.push({ rota: `/${p.slug}`, prioridade: '0.9' })
+  console.log(`  ✓ /${p.slug}  ${(html.length / 1024).toFixed(0)} KB`)
 }
 
 /* ---------- estáticos ---------- */

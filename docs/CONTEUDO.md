@@ -84,7 +84,7 @@ Alguns textos autorais vivem direto no template, porque são estruturais:
 | Texto | Arquivo |
 |---|---|
 | Título e subtítulo do hero da home | `src/templates/pages/index.js` |
-| Cards "O que você precisa resolver?" | `src/templates/pages/index.js` (lista `PRECISO`) |
+| Cards "Em que momento está o seu imóvel?" | `src/templates/pages/index.js` (listas `INTENCOES` e `OUTRAS`) |
 | Texto do "Sobre" | `src/templates/pages/sobre.js` |
 | Bloco "O que custa caro não é o projeto" | `src/templates/pages/sobre.js` |
 | Chamada final (CTA verde) | `src/templates/partials/blocos.js` |

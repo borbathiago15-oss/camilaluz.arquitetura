@@ -76,6 +76,22 @@ Requer Node 18 ou superior.
 Serviços com `"pagina": true` em `servicos.json` ganham página própria
 automaticamente. Os demais aparecem na home e em `/solucoes`.
 
+### Páginas por intenção de busca (João Pessoa)
+
+| Rota | Momento do cliente |
+|---|---|
+| `/vistoria-imovel-novo-joao-pessoa` | Recebeu as chaves |
+| `/vistoria-entrega-imovel-joao-pessoa` | Vai receber o imóvel |
+| `/regularizacao-tecnica-imovel-joao-pessoa` | Precisa regularizar |
+
+Todo o conteúdo está em `src/data/paginas-locais.json`. As entradas com
+`"publicado": false` (fiscalização, laudo, imóvel usado, Airbnb, home staging)
+**não geram página**: só mude para `true` depois que a Camila validar o serviço
+e os campos forem preenchidos — o build falha se faltar algum.
+
+Não há analytics no site. O cliente chega no WhatsApp com uma mensagem que
+identifica a página de origem.
+
 ---
 
 ## Rota especial: `/wpp`

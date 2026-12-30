@@ -68,19 +68,20 @@
     "pagina": true,
     "nome": "Vistorias e Regularização",
     "chamada": "Receba seu imóvel sabendo exatamente o que está entregue.",
-    "resumo": "Vistoria de recebimento, identificação de não conformidades, relatório técnico e apoio nos processos de regularização imobiliária.",
-    "paraQuem": "Para quem vai receber um imóvel novo, comprar um usado ou precisa resolver pendências em prefeitura e cartório.",
+    "resumo": "Vistoria técnica de entrega do imóvel, identificação de não conformidades, relatório técnico e regularização técnica e documental.",
+    "paraQuem": "Para quem vai receber um imóvel novo, comprar um usado ou precisa resolver pendências técnicas e documentais do imóvel.",
+    "paginasLocais": true,
     "resolve": "Transforma 'parece que está tudo certo' em um documento técnico que você pode usar para cobrar a construtora ou decidir a compra.",
     "entregas": [
-      "Vistoria técnica de recebimento",
+      "Vistoria técnica de entrega do imóvel",
       "Identificação e registro de não conformidades",
       "Relatório técnico com evidências fotográficas",
       "Orientação sobre o que exigir da construtora",
-      "Apoio na regularização junto aos órgãos competentes",
+      "Regularização técnica e documental, com RRT quando aplicável",
       "Acompanhamento até a resolução das pendências"
     ],
     "seoTitle": "Vistoria e Regularização de Imóvel em João Pessoa",
-    "seoDesc": "Vistoria de recebimento de imóveis em João Pessoa com relatório técnico de não conformidades e apoio na regularização imobiliária.",
+    "seoDesc": "Vistoria técnica e regularização técnica de imóveis em João Pessoa: relatório de não conformidades, levantamento e documentos técnicos.",
     "imagem": "/assets/img/solucoes/vistoria-e-regularizacao.webp"
   },
   {

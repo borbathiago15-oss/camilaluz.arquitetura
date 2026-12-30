@@ -3,9 +3,13 @@
   "framework": null,
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/:caminho*", "has": [{ "type": "host", "value": "camilaluz.vercel.app" }], "destination": "https://www.camilaluzarquitetura.com.br/:caminho*", "permanent": true },
+    { "source": "/:caminho*", "has": [{ "type": "host", "value": "camila-luz-arquitetura.vercel.app" }], "destination": "https://www.camilaluzarquitetura.com.br/:caminho*", "permanent": true },
+    { "source": "/:caminho*", "has": [{ "type": "host", "value": "v0-camila-luz-arquitetura.vercel.app" }], "destination": "https://www.camilaluzarquitetura.com.br/:caminho*", "permanent": true },
+    { "source": "/:caminho+/index.html", "destination": "/:caminho+", "permanent": true },
     {
       "source": "/wpp",
       "destination": "https://wa.me/5579998298323?text=Ol%C3%A1%20Camila%2C%20vim%20pelo%20cart%C3%A3o%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto.",

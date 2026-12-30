@@ -4,19 +4,28 @@ import { marca } from '../partials/marcas.js'
 export const meta = {
   rota: '/',
   titulo: 'Arquitetura e Soluções Imobiliárias em João Pessoa | Camila Luz',
-  descricao: 'Arquitetura, interiores, vistoria, regularização, gestão de implantação e compras em João Pessoa. Da demanda pontual à condução completa do seu imóvel.',
+  descricao: 'Arquitetura, interiores, vistoria, regularização técnica, gestão de implantação e compras em João Pessoa. Do serviço pontual à condução completa do imóvel.',
   og: '/assets/img/hero.webp'
 }
 
-const PRECISO = [
-  { i: 'chave', t: 'Vou receber um imóvel novo', d: 'Vistoria de recebimento com relatório técnico das não conformidades.', r: '/solucoes/vistoria-e-regularizacao' },
-  { i: 'planta', t: 'Quero transformar meu espaço', d: 'Projeto de arquitetura e interiores, com ou sem obra.', r: '/solucoes/arquitetura-e-projetos' },
-  { i: 'poltrona', t: 'Moro de aluguel e quero mudar', d: 'Ambientação sem intervenção fixa — o investimento sai com você.', r: '/solucoes/ambientacao-e-interiores' },
-  { i: 'cronograma', t: 'Não tenho tempo de tocar a obra', d: 'Gestão da implantação: fornecedores, compras, prazos e execução.', r: '/solucoes/gestao-de-implantacao' },
-  { i: 'rendimento', t: 'Quero rentabilizar um imóvel', d: 'Preparação e ambientação para locação e curta temporada.', r: '/solucoes/imoveis-para-locacao-e-airbnb' },
-  { i: 'carimbo', t: 'Preciso resolver pendências', d: 'Regularização junto à prefeitura e ao cartório.', r: '/solucoes/vistoria-e-regularizacao' },
-  { i: 'corporativo', t: 'Minha empresa precisa de espaço', d: 'Escritórios, clínicas, consultórios e ambientes comerciais.', r: '/solucoes/solucoes-corporativas' },
-  { i: 'bussola', t: 'Só preciso de uma orientação', d: 'Consultoria técnica ou avaliação de proposta, sem contratar projeto.', r: '/contato' }
+/* Entrada por intenção: primeiro o momento do cliente, separado entre serviço pontual e solução completa. */
+const INTENCOES = [
+  { grupo: 'Serviço pontual', nota: 'Uma necessidade delimitada, com entrega própria.', colunas: 'lg:grid-cols-3', itens: [
+    { i: 'chave', t: 'Recebeu as chaves', d: 'Vistoria de imóvel novo, com fotos e relatório para cobrar a construtora.', r: '/vistoria-imovel-novo-joao-pessoa', a: 'Ver a vistoria' },
+    { i: 'bussola', t: 'Vai receber o imóvel', d: 'Vistoria técnica de entrega, antes de você assinar o termo.', r: '/vistoria-entrega-imovel-joao-pessoa', a: 'Ver a vistoria de entrega' },
+    { i: 'carimbo', t: 'Precisa regularizar', d: 'Regularização técnica e documental, com RRT quando aplicável.', r: '/regularizacao-tecnica-imovel-joao-pessoa', a: 'Ver a regularização técnica' }
+  ] },
+  { grupo: 'Solução completa', nota: 'Projeto e condução do imóvel, do diagnóstico à entrega.', colunas: 'lg:grid-cols-2', itens: [
+    { i: 'planta', t: 'Vai reformar', d: 'Projeto de arquitetura e interiores, com gestão da implantação se você quiser.', r: '/solucoes/arquitetura-e-projetos', a: 'Ver o projeto' },
+    { i: 'rendimento', t: 'Tem imóvel para alugar ou Airbnb', d: 'Preparação e ambientação para locação e curta temporada.', r: '/solucoes/imoveis-para-locacao-e-airbnb', a: 'Ver a preparação' }
+  ] }
+]
+
+const OUTRAS = [
+  ['Moro de aluguel e quero mudar', '/solucoes/ambientacao-e-interiores'],
+  ['Não tenho tempo de tocar a obra', '/solucoes/gestao-de-implantacao'],
+  ['Minha empresa precisa de espaço', '/solucoes/solucoes-corporativas'],
+  ['Só preciso de uma orientação', '/contato']
 ]
 
 export function render ({ site, servicos, projetos, depoimentos, metodo, formatos }) {
@@ -65,16 +74,26 @@ export function render ({ site, servicos, projetos, depoimentos, metodo, formato
 
 <section id="preciso" class="py-24 lg:py-32 px-6 lg:px-12">
   <div class="max-w-content mx-auto">
-    ${cabecalhoSecao({ olho: '01 · Por onde começar', titulo: 'O que você precisa resolver?', lead: 'Cada situação pede um caminho diferente. Comece pelo seu problema — a solução vem depois.', classe: 'mb-14' })}
-    <div class="casc grid sm:grid-cols-2 lg:grid-cols-4 gap-px bg-sand/50 border border-sand/50">
-      ${PRECISO.map(p => `
-      <a href="${p.r}" class="precisa bg-cream p-7 lg:p-8 block group">
-        <span class="precisa-marca">${marca(p.i)}</span>
-        <h3 class="t-h3 font-serif text-darkbrown mb-3">${p.t}</h3>
-        <p class="t-small ink-70 mb-6">${p.d}</p>
-        <span class="link-arrow">Ver solução <span aria-hidden="true">→</span></span>
-      </a>`).join('')}
-    </div>
+    ${cabecalhoSecao({ olho: '01 · Por onde começar', titulo: 'Em que momento está o seu imóvel?', lead: 'Cada situação pede um caminho diferente. Comece pelo seu momento — a solução vem depois.', classe: 'mb-14' })}
+    ${INTENCOES.map(g => `
+    <div class="mb-12">
+      <div class="flex flex-wrap items-baseline gap-x-4 gap-y-1 mb-5">
+        <p class="eyebrow">${g.grupo}</p>
+        <p class="t-small ink-70">${g.nota}</p>
+      </div>
+      <div class="casc grid ${g.colunas} gap-px bg-sand/50 border border-sand/50">
+        ${g.itens.map(p => `
+        <a href="${p.r}" class="precisa bg-cream p-7 lg:p-8 block group">
+          <span class="precisa-marca">${marca(p.i)}</span>
+          <h3 class="t-h3 font-serif text-darkbrown mb-3">${p.t}</h3>
+          <p class="t-small ink-70 mb-6">${p.d}</p>
+          <span class="link-arrow">${p.a} <span aria-hidden="true">→</span></span>
+        </a>`).join('')}
+      </div>
+    </div>`).join('')}
+    <ul class="flex flex-wrap gap-x-8 gap-y-1 reveal">
+      ${OUTRAS.map(([t, r]) => `<li><a href="${r}" class="link-arrow">${t} <span aria-hidden="true">→</span></a></li>`).join('\n      ')}
+    </ul>
   </div>
 </section>
 
