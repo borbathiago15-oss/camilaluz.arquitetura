@@ -89,6 +89,15 @@ Todo o conteúdo está em `src/data/paginas-locais.json`. As entradas com
 **não geram página**: só mude para `true` depois que a Camila validar o serviço
 e os campos forem preenchidos — o build falha se faltar algum.
 
+**Fotos de vistoria (pendentes).** As páginas de vistoria têm um espaço
+reservado até chegarem as fotos reais. Para trocar: salve o arquivo em
+`public/assets/img/vistoria/` (`imovel-novo.webp` e `entrega.webp`, 1000×1250)
+e preencha o `alt` em `paginas-locais.json`. Enquanto faltar foto, o build de
+**produção** falha de propósito (o preview funciona), para o espaço vazio não ir
+ao ar.
+
+Cidades atendidas: `cidadesAtendidas` e `regiao` em `src/data/site.json`.
+
 Não há analytics no site. O cliente chega no WhatsApp com uma mensagem que
 identifica a página de origem.
 

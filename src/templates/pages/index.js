@@ -4,7 +4,7 @@ import { marca } from '../partials/marcas.js'
 export const meta = {
   rota: '/',
   titulo: 'Arquitetura e Soluções Imobiliárias em João Pessoa | Camila Luz',
-  descricao: 'Arquitetura, interiores, vistoria, regularização técnica, gestão de implantação e compras em João Pessoa. Do serviço pontual à condução completa do imóvel.',
+  descricao: 'Arquitetura, vistoria, regularização técnica, interiores e gestão de implantação. Atendimento em Recife, João Pessoa e Aracaju.',
   og: '/assets/img/hero.webp'
 }
 
@@ -13,7 +13,7 @@ const INTENCOES = [
   { grupo: 'Serviço pontual', nota: 'Uma necessidade delimitada, com entrega própria.', colunas: 'lg:grid-cols-3', itens: [
     { i: 'chave', t: 'Recebeu as chaves', d: 'Vistoria de imóvel novo, com fotos e relatório para cobrar a construtora.', r: '/vistoria-imovel-novo-joao-pessoa', a: 'Ver a vistoria' },
     { i: 'bussola', t: 'Vai receber o imóvel', d: 'Vistoria técnica de entrega, antes de você assinar o termo.', r: '/vistoria-entrega-imovel-joao-pessoa', a: 'Ver a vistoria de entrega' },
-    { i: 'carimbo', t: 'Precisa regularizar', d: 'Regularização técnica e documental, com RRT quando aplicável.', r: '/regularizacao-tecnica-imovel-joao-pessoa', a: 'Ver a regularização técnica' }
+    { i: 'carimbo', t: 'Precisa regularizar', d: 'Regularização técnica e documental do imóvel construído.', r: '/regularizacao-tecnica-imovel-joao-pessoa', a: 'Ver a regularização técnica' }
   ] },
   { grupo: 'Solução completa', nota: 'Projeto e condução do imóvel, do diagnóstico à entrega.', colunas: 'lg:grid-cols-2', itens: [
     { i: 'planta', t: 'Vai reformar', d: 'Projeto de arquitetura e interiores, com gestão da implantação se você quiser.', r: '/solucoes/arquitetura-e-projetos', a: 'Ver o projeto' },
@@ -42,7 +42,7 @@ export function render ({ site, servicos, projetos, depoimentos, metodo, formato
   </div>
   <div id="hero-conteudo" class="relative w-full max-w-content mx-auto px-6 lg:px-12 pt-28 pb-14 sm:pt-32 sm:pb-24 lg:pb-14">
     <div class="max-w-3xl">
-      <span class="trust-badge mb-7 hero-in">${site.cidade} · ${site.estado === 'PB' ? 'Paraíba' : site.estado}</span>
+      <span class="trust-badge mb-7 hero-in">${site.cidadesAtendidas.join(' · ')}</span>
       <h1 class="t-display font-serif text-cream mb-6 hero-in">
         Seu imóvel precisa de uma solução.<br class="hidden sm:block">
         <em class="text-sand">Pontual ou completa.</em>

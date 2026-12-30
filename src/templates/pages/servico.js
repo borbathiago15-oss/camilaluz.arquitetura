@@ -17,7 +17,7 @@ export function jsonLdDe (s, site) {
     name: s.nome,
     serviceType: s.nome,
     description: s.seoDesc,
-    areaServed: { '@type': 'City', name: site.cidade },
+    areaServed: site.cidadesAtendidas.map(name => ({ '@type': 'City', name })),
     provider: {
       '@type': 'ProfessionalService',
       name: site.marca,
@@ -43,7 +43,7 @@ const atalhos = paginas => `
         </a>
       </li>`).join('')}
     </ul>
-    <p class="t-small ink-70 mt-5">Regularização aqui é técnica e documental. Usucapião e adjudicação compulsória são serviços de advogado e não são feitos pelo escritório.</p>
+    <p class="t-small ink-70 mt-5">Regularização aqui é técnica e documental. Usucapião e adjudicação compulsória não são serviços da Camila.</p>
   </div>
 </section>`
 

@@ -17,7 +17,7 @@ export function metaDe (p, site) {
     rota: `/${p.slug}`,
     titulo: `${p.seoTitle} | ${site.marcaCurta}`,
     descricao: p.seoDesc,
-    og: p.og || p.visual.src,
+    og: p.og || p.visual.src, // sem foto real ainda, cai na imagem padrão do site
     wa: { mensagem: p.mensagem, rotulo: p.botao }
   }
 }
@@ -35,6 +35,7 @@ export function jsonLdDe (p, site) {
         url: site.dominio,
         telephone: '+' + site.contato.whatsapp,
         image: site.dominio + '/assets/img/hero.webp',
+        areaServed: site.cidadesAtendidas.map(name => ({ '@type': 'City', name })),
         address: { '@type': 'PostalAddress', addressLocality: site.cidade, addressRegion: site.estado, addressCountry: 'BR' },
         sameAs: [site.contato.instagramUrl]
       },
@@ -45,7 +46,7 @@ export function jsonLdDe (p, site) {
         serviceType: p.nome,
         description: p.seoDesc,
         url,
-        areaServed: { '@type': 'City', name: site.cidade },
+        areaServed: site.cidadesAtendidas.map(name => ({ '@type': 'City', name })),
         provider: { '@id': negocio }
       },
       {
@@ -64,28 +65,14 @@ export function jsonLdDe (p, site) {
   }
 }
 
-const SITUACAO = {
-  conferido: ['Conferido', 'pin-resolvida'],
-  pendencia: ['Pendência', 'pin-aberta'],
-  revistoria: ['Rever', 'pin-aguardando']
-}
-
 function visual (v) {
-  if (v.tipo === 'modelo') {
+  if (v.tipo === 'foto-camila' && !v.src) {
     return `
-      <figure class="painel">
-        <div class="painel-col">
-          <p class="painel-olho">${v.titulo}</p>
-          <ul class="space-y-4">
-            ${v.linhas.map(l => `
-            <li class="flex items-center justify-between gap-4 border-b border-cream/10 pb-3">
-              <span class="t-small text-cream/85">${l.t}</span>
-              <span class="pin ${SITUACAO[l.s][1]}">${SITUACAO[l.s][0]}</span>
-            </li>`).join('')}
-          </ul>
-          <figcaption class="text-[12px] text-cream/70 italic mt-5">${v.aviso}</figcaption>
-        </div>
-      </figure>`
+      <div class="local-vaga" data-foto-pendente="${v.arquivo}">
+        <p class="eyebrow !text-sand mb-3">Espaço reservado</p>
+        <p class="font-serif text-2xl text-cream mb-3">Foto real de vistoria da Camila</p>
+        <p class="t-small text-cream/80">${v.pedido}.</p>
+      </div>`
   }
   return `
       <figure>
@@ -113,6 +100,7 @@ function formulario (p, site) {
     <form class="form-curto bg-warm p-8 lg:p-12 border border-sand/60"data-wa-rapido="${site.contato.whatsapp}" data-intro="${p.mensagem}" action="https://wa.me/${site.contato.whatsapp}" method="get" target="_blank" aria-label="Enviar o caso pelo WhatsApp">
       <input type="hidden" name="text" value="${p.mensagem}">
       <div class="grid sm:grid-cols-2 gap-7">
+        ${campo('l-cidade', 'cidade', 'Cidade do imóvel', (id, nome) => selecao([...site.cidadesAtendidas, 'Outra'])(id, nome).replace('<select', '<select data-rotulo="Cidade"'))}
         ${campo('l-imovel', 'imovel', 'Tipo de imóvel', (id, nome) => selecao(['Apartamento', 'Casa', 'Imóvel comercial', 'Outro'])(id, nome).replace('<select', '<select data-rotulo="Tipo de imóvel"'))}
         ${campo('l-momento', 'momento', 'Em que momento está', (id, nome) => selecao(p.momentos)(id, nome).replace('<select', '<select data-rotulo="Momento"'))}
         ${p.perguntaData ? campo('l-data', 'quando', `${p.perguntaData} <span class="opc">(opcional)</span>`, texto(p.perguntaData, 'Mês ou data aproximada')) : ''}
@@ -139,6 +127,7 @@ export function render ({ site, pagina: p, outras }) {
       <p class="t-small lg:text-lg text-cream/85 max-w-xl mb-7">${p.beneficio}</p>
       <a href="${wa}" target="_blank" rel="noopener" class="btn btn-cream w-full sm:w-auto justify-center">${p.botao}</a>
       <p class="text-cream/70 text-xs mt-4">Abre o WhatsApp ${site.contato.whatsappExibicao} com a mensagem pronta.</p>
+      <p class="text-sand text-sm mt-2">Atendimento em ${site.regiao}.</p>
     </div>
     <div>${visual(p.visual)}</div>
   </div>

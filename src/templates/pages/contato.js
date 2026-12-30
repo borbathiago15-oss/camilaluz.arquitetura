@@ -3,7 +3,7 @@ import { heroInterno } from '../partials/blocos.js'
 export const meta = {
   rota: '/contato',
   titulo: 'Fale com a Camila Luz | Arquitetura em João Pessoa',
-  descricao: 'Conte o que o seu imóvel precisa em João Pessoa: projeto, vistoria, regularização, ambientação, compras ou implantação. A conversa começa no WhatsApp.',
+  descricao: 'Atendimento em Recife, João Pessoa e Aracaju: projeto, vistoria, regularização, ambientação, compras ou implantação. A conversa começa no WhatsApp.',
   og: '/assets/img/camila-entrega.webp'
 }
 
@@ -129,7 +129,7 @@ ${selecao({ id: 'f-sit', nome: 'situacao', rotulo: 'Situação do imóvel', plac
           <div class="grid sm:grid-cols-2 gap-7">
             <div>
               <label for="f-local" class="rotulo">Cidade e bairro <span class="opc">(opcional)</span></label>
-              <input id="f-local" type="text" name="local" class="field" placeholder="João Pessoa, Altiplano">
+              <input id="f-local" type="text" name="local" class="field" placeholder="Cidade e bairro">
             </div>
 ${selecao({ id: 'f-org', nome: 'origem', rotulo: 'Como conheceu o escritório?', placeholder: 'Selecione', opcoes: formulario.origens })}
           </div>

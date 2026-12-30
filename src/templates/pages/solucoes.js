@@ -3,7 +3,7 @@ import { heroInterno, ctaFinal, cabecalhoSecao } from '../partials/blocos.js'
 export const meta = {
   rota: '/solucoes',
   titulo: 'Soluções para o seu imóvel em João Pessoa | Camila Luz',
-  descricao: 'Sete frentes de trabalho para o seu imóvel em João Pessoa: arquitetura, interiores, vistoria, regularização, gestão de implantação, compras, Airbnb e corporativo.',
+  descricao: 'Frentes de trabalho em Recife, João Pessoa e Aracaju: arquitetura, interiores, vistoria, regularização, gestão de implantação, compras, Airbnb e corporativo.',
   og: '/assets/img/projetos/nb-01.webp'
 }
 

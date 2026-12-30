@@ -3,7 +3,7 @@ import { heroInterno, ctaFinal, cabecalhoSecao, gradeDepoimentos } from '../part
 export const meta = {
   rota: '/projetos',
   titulo: 'Portfólio de Arquitetura e Interiores | Camila Luz',
-  descricao: 'Portfólio de projetos residenciais, corporativos e de investimento entregues em João Pessoa pela arquiteta Camila Luz.',
+  descricao: 'Portfólio de projetos residenciais, corporativos e de investimento entregues em João Pessoa e Aracaju pela arquiteta Camila Luz.',
   og: '/assets/img/projetos/nb-03.webp'
 }
 
@@ -14,7 +14,7 @@ export function render ({ site, projetos, depoimentos }) {
   return `
 ${heroInterno({
   olho: 'Projetos',
-  titulo: 'Trabalhos entregues em João Pessoa.',
+  titulo: 'Trabalhos entregues em João Pessoa e Aracaju.',
   lead: 'Residenciais, corporativos e imóveis de investimento. Clique em qualquer imagem para ampliar.',
   imagem: '/assets/img/projetos/nb-03.webp'
 })}

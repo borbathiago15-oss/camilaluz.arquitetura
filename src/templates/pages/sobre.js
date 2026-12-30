@@ -3,7 +3,7 @@ import { ctaFinal, cabecalhoSecao } from '../partials/blocos.js'
 export const meta = {
   rota: '/sobre',
   titulo: 'Camila Luz, arquiteta e urbanista em João Pessoa',
-  descricao: 'Camila Luz é arquiteta, urbanista e designer de interiores em João Pessoa. Conheça a visão de trabalho e o cuidado em cada etapa, do conceito à entrega.',
+  descricao: 'Camila Luz é arquiteta, urbanista e designer de interiores em João Pessoa. Atendimento em Recife, João Pessoa e Aracaju. Conheça o trabalho, do conceito à entrega.',
   og: '/assets/img/camila-retrato.webp'
 }
 
@@ -61,7 +61,7 @@ export function render ({ site }) {
             para criar espaços atemporais, personalizados e possíveis.
           </p>
           <p class="font-serif italic text-darkbrown text-xl lg:text-[1.6rem] leading-snug pt-3">
-            Em ${site.cidade}, cuido de cada projeto como se fosse meu — com proximidade,
+            Em ${site.regiao}, cuido de cada projeto como se fosse meu — com proximidade,
             responsabilidade e atenção aos detalhes que fazem toda a diferença.
           </p>
         </div>

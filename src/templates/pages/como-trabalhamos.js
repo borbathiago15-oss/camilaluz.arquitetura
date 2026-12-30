@@ -3,7 +3,7 @@ import { heroInterno, ctaFinal, cabecalhoSecao, gradeFormatos, blocoGestao } fro
 export const meta = {
   rota: '/como-trabalhamos',
   titulo: 'Como trabalhamos: formatos e método | Camila Luz',
-  descricao: 'Os formatos de contratação, as cinco etapas do atendimento e os sete controles de gestão que mantêm cada projeto no prazo — em João Pessoa.',
+  descricao: 'Os formatos de contratação, as cinco etapas do atendimento e os sete controles de gestão que mantêm cada projeto no prazo — em Recife, João Pessoa e Aracaju.',
   og: '/assets/img/camila-projeto.webp'
 }
 
